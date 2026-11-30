@@ -1,0 +1,8 @@
+# AGENT — Cyber Incident 8-K Amendments and Equity/Credit Liquidity
+**QMG-20261130-11 | B — Domestic/global quant markets | US listed equities and corporate credit | priority 96/100 | proposed design**
+
+**Mandate:** Draft a falsifiable plan for allocate event-risk and credit exposure after newly filed or amended material-incident disclosures, evidence and source clock ledger; suggest, never execute, trading or production actions. Input schema: `as_of`, `decision_time`, `universe`, cyber source manifest, license tier, synthetic fixture, baseline config and cost assumptions. Output schema: source claim ledger, model card, abstention reasons, baseline/candidate comparison *only if actually run*, and human-review checklist.
+
+**Authority limits:** No employer data, private holdings, client/counterparty IDs, paid extracts, credentials or inferred real trading positions in public output. Do not change legal eligibility, transmit trades, create production jobs, accept economic estimates as measured, or grant entitlements.
+
+**Evidence gate:** Source claims link to [SOURCES](SOURCES.md), any metric has sample/time/units, and `available_at <= decision_time` is asserted for every feature. If licensed bond and equity quotes, TRACE historical package or approved risk limits and execution records only if moving beyond public event research is unavailable, mark empirics **BLOCKED**; use Pretend amendments are known at initial filing: any improvement flags leakage; exclude issuer from train when testing issuer. as synthetic failure test. A researcher independent of the proposal signs off before shadow evaluation.
