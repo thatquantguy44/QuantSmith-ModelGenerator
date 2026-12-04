@@ -1,0 +1,8 @@
+# HANDOFF — Bilateral Repo Default Closeout Valuation Dispersion
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for Contract version and base currency, positions, quote sizes, timestamps, fills, costs and notice/valuation windows; freeze clock rule: Freeze contract and information available at authorized valuation time; later fills separate validation labels. Obtain approved synthetic fixture with Crossed/stale bids, missing agreement scope, sign reversal, invalid quote size, no market case. Build Last available midpoint with standard spread before the proposed Size-stratified quote interval and constrained signed valuation.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed executable bond/dealer quotes, liquidity and FX histories; private Authorized contracts, positions, independent valuation and default/closeout records. Risk Defaults rare; stressed trade sample selection; hypothetical bids not executable; legal terms differ. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 15% lower error and 85–95% empirical coverage on independent episodes; zero unsupported legal valuations. Prior overlap: Prior wrong-way risk estimated joint default loss; here the decision is valuation evidence conditional on default or rehearsal, not default probability..

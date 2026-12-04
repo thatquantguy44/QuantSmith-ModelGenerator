@@ -1,0 +1,8 @@
+# HANDOFF — Settlement Cancel/Replace Race Replay
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for Intent ID, version, submitted/acknowledged/cancelled/settled messages, amount, timestamps, terminal flags; freeze clock rule: Validate at message receipt; use ingestion time for knowledge and authoritative sequence for state; late events replayed without retrospective decisions. Obtain approved synthetic fixture with Cancel-after-fill, duplicate ack, reordered replacement, split settlement, disconnected endpoint. Build Latest message status plus manual retry before the proposed Deterministic finite-state event replay and idempotency keys.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed messaging schemas and sandbox venue simulator; private Approved historical settlement messages and reconciled final statuses. Risk Venue-specific cancellation semantics; lost acknowledgments; terminal state ambiguity. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate Zero duplicated economic obligations across seeded races; >=25% fewer false retries in adjudicated replay; p99 <=100ms prototype. Prior overlap: Prior settlement graph and partial delivery optimized financial scheduling; this validates cancel/replace message races and idempotency at individual instruction state..

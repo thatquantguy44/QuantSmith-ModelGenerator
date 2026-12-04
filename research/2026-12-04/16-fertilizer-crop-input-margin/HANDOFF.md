@@ -1,0 +1,8 @@
+# HANDOFF — Cross-Border Fertilizer Cost Shock and Crop Input Margin
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for World Bank fertilizer and crop price series, historical crop input coefficients, harvest/yield, FX, local basis and transport costs; freeze clock rule: Monthly public price vintage after release; pre-season nutrient weights; annual USDA values not current foreign application rates. Obtain approved synthetic fixture with Zero fertilizer exposure, outdated price survey rejected, exchange conversion, yield drought. Build Crop-price-only margin proxy before the proposed Structural input-output margin scenario with lagged procurement.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed local fertilizer/farmgate quotes and crop futures; private Approved procurement exposure or portfolio if shadow-tested. Risk World Bank benchmark differs from farmgate cost; annual weights, subsidies and currency distort pass-through. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 10% improvement with pre-season data; zero invented foreign nutrient quantities; no trading claim absent executable inputs. Prior overlap: Prior monsoon and water/crop basis addressed weather and yield; this studies nutrient cost pass-through and joint input margin, not rainfall..

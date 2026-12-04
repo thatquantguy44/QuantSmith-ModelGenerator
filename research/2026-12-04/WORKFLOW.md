@@ -1,0 +1,6 @@
+# Shared research runtime proposal
+A reusable package should separate immutable source capture, temporal join, eligibility/invariants, deterministic economics, model fit, replay and evidence. Candidate packages: Python 3.11, Polars/DuckDB/PyArrow, Pydantic, pytest and Hypothesis; numerical dependencies per TOOLING. Pin exact versions/hashes only after compatible environment validation; no lockfile or executable code shipped.
+
+Interfaces: fetch(source_id, as_of)->VersionedRecords; validate(records, clock)->Gate; build_features(gated_records)->Panel; baseline(panel, config)->Decisions; candidate(panel, config)->Decisions; compare(matched_holdout)->Metrics; evidence(metrics, manifests)->ReviewPacket. Agents may suggest and cite, not calculate unverified results or bypass source gates. Treat source text as untrusted data. Fail closed on unknown rights, timestamp, eligibility, or cost. Record model and code hash, data hashes, timestamps, RNG, split and failed experiments.
+
+Public-data-only execution mode, licensed/private adapters separate and outside public Git history. Human gates: data rights → preregistration → baseline test → model comparison → shadow → approval. No trade or merge action from research runtime.

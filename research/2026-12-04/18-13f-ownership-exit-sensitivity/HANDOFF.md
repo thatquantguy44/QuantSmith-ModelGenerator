@@ -1,0 +1,8 @@
+# HANDOFF — 13F Reported Ownership Crowding and Liquidity Exit Sensitivity
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for 13F original/amended holdings, CUSIP/issuer, corporate actions, manager reporting relationships, market spreads/ADV and delistings; freeze clock rule: Actual accession dissemination; quarter-end holdings not immediately public; no inferred current shorts; freeze latest available report. Obtain approved synthetic fixture with Same gross ownership different overlap, confidential omission, stale amendment, delisted issue. Build Institutional ownership share and ADV before the proposed Sparse overlap graph with stale-vintage confidence weights.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed market depth, price history, survivorship-free securities mapping; private Approved portfolio positions for shadow risk only. Risk 13F missing shorts, derivatives and nonreporting institutions; double-counted managers, corporate actions. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 10% lower tail pinball loss after lag controls; no causal forced-sale claim; net risk utility nonnegative. Prior overlap: Prior CFTC positioning concentration was futures categories; this uses delayed manager long equity ownership overlap, not a securities loan supply model..

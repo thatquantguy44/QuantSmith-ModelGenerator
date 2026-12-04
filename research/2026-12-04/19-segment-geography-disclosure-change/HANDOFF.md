@@ -1,0 +1,8 @@
+# HANDOFF — Segment Geography Disclosure Change Detector for Equity Risk
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for 10-K/20-F geography table, taxonomy contexts, amendments, reported totals, prior segment labels and definition passages; freeze clock rule: First public filing dissemination; prior as-of mapping frozen; later recast values only as new information. Obtain approved synthetic fixture with Recast prior year, mixed dimension, missing total, overlapping region, prompt injection in filing. Build Latest standardized geography tags with name matching before the proposed Evidence-span extraction and constrained revenue bridge with abstention.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed standardized geographic revenue and market factor data; private Approved analyst labels and exposure use cases; no proprietary data in public output. Risk Segment labels ambiguous, overlapping geography and customer location, reporting currency, issuer selection. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 98% precision; >=30% false-change reduction on blinded labeled filings; >=70% coverage; zero silently unbalanced tables. Prior overlap: Prior XBRL cash-conversion lineage handled financial-statement restatements; this specifically resolves geographic segment semantic mapping with mass-balance and abstention..
