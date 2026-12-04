@@ -1,0 +1,8 @@
+# HANDOFF — Collateral Reservation Conservation and Double-Pledge Proof
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for Settled quantity, reservation/pledge/release IDs, ownership, reuse rights, versions, acknowledgments, event times; freeze clock rule: Before accepting each proposed reservation; only confirmed prior settlement/release events can increase usable balance. Obtain approved synthetic fixture with Duplicate reserve, concurrent write, late release, partial cancellation and unknown rights must fail closed. Build End-of-day account balance reconciliation before the proposed Serializable event-sourced lot ledger and invariant checker.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed custody reference schemas if required; private Approved custody event stream, rights flags, reservation transaction logs. Risk Custody feeds may not expose lot rights; ambiguous acknowledgments; legal reuse must not be inferred. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate Zero unauthorized allocations across adversarial fixtures; >=30% lower false blocks on adjudicated cases; p99 <=100 ms prototype target. Prior overlap: Prior reuse-chain stress estimated network capacity; this is a transactional safety invariant for non-reusable owned lots, not contagion..

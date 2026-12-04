@@ -1,0 +1,8 @@
+# HANDOFF — Offshore Corporate Issuance Nationality Misclassification Risk
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for BIS IDS residence/nationality series, maturities, currencies, FX and credit spread proxies, country GDP and rates; freeze clock rule: Use public BIS vintage release, not reference quarter; next eligible local market decision. Obtain approved synthetic fixture with Offshore conduit scenario, currency valuation shock, zero denominator, no hedge assumption. Build Residence-only debt ratio and macro controls before the proposed Hierarchical panel local projection using residence-nationality gaps.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed corporate credit spreads, issuer guarantees and curve data; private Approved country exposure/risk budget if shadow tested. Risk Nationality is parent domicile not guarantee; FX denomination not unhedged exposure; aggregate face values. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 10% out-of-sample MAE improvement and robust results under FX valuation adjustment; no trade without executable spreads. Prior overlap: Prior EM external funding fragility used IIP and mismatch; this isolates BIS residence-versus-nationality classification error in corporate bond issuance, not net external balance..

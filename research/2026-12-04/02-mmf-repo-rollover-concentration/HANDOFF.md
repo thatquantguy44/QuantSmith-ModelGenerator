@@ -1,0 +1,8 @@
+# HANDOFF — Money-Fund Repo Counterparty Rollover Concentration
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for N-MFP repo holdings, fund family, reported counterparty, maturity, collateral category, fund assets and release timestamp; freeze clock rule: Use first public accession or later bulk download timestamp; monthly planning only, no real-time rollover prediction. Obtain approved synthetic fixture with Treat missing family as unknown; simulate same gross maturity with two different concentrations; remove overlapping funds. Build Total maturing reported repo dollars by bucket before the proposed Family-clustered rollover regression plus concentration stress.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed fund flow and bilateral repo market data; private Approved funding counterparty maturity and renewal logs. Risk Sparse snapshots omit intervening trades; fund family links imperfect; repo amounts may be reported at different granularity. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 10% MAE improvement; 90% nominal stress interval coverage checked; no unsupported fund-level renewal prediction. Prior overlap: Prior repo maturity survival modeled own book mismatches; this models external money-fund investor concentration and rollover correlation..

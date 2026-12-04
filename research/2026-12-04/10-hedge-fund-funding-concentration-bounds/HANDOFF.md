@@ -1,0 +1,8 @@
+# HANDOFF — Hedge-Fund Financing Concentration Partial-Identification Monitor
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for OFR Form PF aggregate leverage/counterparty metrics, SCOOS credit terms, sponsored repo aggregates, stress target; freeze clock rule: Only monthly/quarterly public release vintage; no bilateral reconstruction or current-position claims. Obtain approved synthetic fixture with Two latent allocations with same marginals; wide-bound negative control; missing segment. Build Trailing aggregate gross leverage percentile before the proposed Linear/conic partial-identification bounds and stress flag.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed aggregate dealer financing and market stress data; private None for public monitoring; approved anonymized aggregates only for internal validation. Risk Aggregate definitions change, rare events, mixed frequency and ecological fallacy. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 10pp better stress recall at same alert rate over independent holdout episodes or classify inconclusive; no point exposures. Prior overlap: Prior default-fund risk and wrong-way risk were entity-specific loss models; this deliberately bounds what aggregate public financing disclosures can identify..

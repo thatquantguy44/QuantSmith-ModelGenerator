@@ -1,0 +1,8 @@
+# HANDOFF — Declared Disaster Exposure and Property Insurer Earnings Jump Risk
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for FEMA declarations/assistance, insurer disclosed geographic premiums, reported catastrophe loss and announcement times, options prices if licensed; freeze clock rule: Use first publication snapshot, not incident date; hold exposure weights from pre-event filing; label outcomes only after insurer report. Obtain approved synthetic fixture with Zero exposure state, amendment lag, duplicate declaration, severity absent, delisted insurer. Build Nationwide event count plus trailing loss ratio before the proposed Exposure-weighted hierarchical event classifier.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed insurer catastrophe exposures, reinsurance terms and options history; private Approved portfolio positions only if shadowed; no individual insured records. Risk Administrative declaration selection, geographic exposure incomplete, policy coverage/reinsurance unknown. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 10% Brier improvement; no declaration-to-insured-loss causal assumption; no trading claim without quotes. Prior overlap: Prior municipal insurance withdrawal addressed municipal tax base; this focuses insurer event-level earnings and disclosed exposure, not municipal credit..

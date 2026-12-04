@@ -1,0 +1,25 @@
+# Cumulative novelty screen
+Reviewed indexes for Nov 12 (15 ideas), Nov 13, 16, 20, 23, 27 and unmerged Nov 30 (20 each): 135 prior concept entries. Main archive and PR #8 draft branch inspected. Title/decision-level conceptual screen only, not a paper-level literature search or proof of originality. The closest known overlap and substantive distinction for every new proposal:
+
+- **01 Index Reconstitution Borrow-Imbalance Event Study**: Earlier ETF basket shock estimated creation/redemption supply; here the treatment is announced index migration and passive ownership, not basket settlement. Prior forward reservation addressed committed term demand.
+- **02 Money-Fund Repo Counterparty Rollover Concentration**: Prior repo maturity survival modeled own book mismatches; this models external money-fund investor concentration and rollover correlation.
+- **03 Collateral Reservation Conservation and Double-Pledge Proof**: Prior reuse-chain stress estimated network capacity; this is a transactional safety invariant for non-reusable owned lots, not contagion.
+- **04 Fund Securities-Lending Yield Opportunity Attribution**: Prior beneficial-owner revenue-sharing optimized contracts and selection bias corrected observed fees; this estimates peer fund-level attribution and uncertainty from public filings.
+- **05 Treasury Tax-Flow Reserve Drain and Repo Tail Alerts**: Prior calendar arbitrage and issuance-dealer capacity used dates or issuance supply; this uses released realized fiscal cash-flow surprises, not advance quarter-end funding.
+- **06 Bilateral Repo Default Closeout Valuation Dispersion**: Prior wrong-way risk estimated joint default loss; here the decision is valuation evidence conditional on default or rehearsal, not default probability.
+- **07 Legal-Parent Concentration Limits under Ownership Uncertainty**: Prior cross-book identity reconciler matched transaction identities; this is uncertainty-aware legal group limit aggregation, not matching trades or haircut clusters.
+- **08 Matched-Book Security-Specific Quantity Gap Control**: Prior maturity mismatch tracked cash maturity ladder; this controls share-level directional inventory gap independent of repo tenor.
+- **09 Settlement Cancel/Replace Race Replay**: Prior settlement graph and partial delivery optimized financial scheduling; this validates cancel/replace message races and idempotency at individual instruction state.
+- **10 Hedge-Fund Financing Concentration Partial-Identification Monitor**: Prior default-fund risk and wrong-way risk were entity-specific loss models; this deliberately bounds what aggregate public financing disclosures can identify.
+- **11 Euro-Area Bank Lending Standards and SME Equity Credit Sensitivity**: Prior European bank refinancing concerned banks' own liability maturity; this concerns credit supply to nonfinancial borrowers and their equity risk.
+- **12 US Inventory-Sales Disagreement and Earnings Margin Compression**: Prior XBRL cash conversion was issuer accounting/restatement lineage; this is released aggregate inventory-vs-sales and forward margin dynamics.
+- **13 Offshore Corporate Issuance Nationality Misclassification Risk**: Prior EM external funding fragility used IIP and mismatch; this isolates BIS residence-versus-nationality classification error in corporate bond issuance, not net external balance.
+- **14 US Regional Propane Inventory Segmentation and Location Basis**: Prior oil crack spreads and airline fuel linked refined product supply; this is propane regional inventory segmentation and location basis, not crude/refined margin.
+- **15 Japan Board Independence Transition and Capital Allocation Persistence**: Prior Japan buyback credibility focused announced repurchase completion; this tests board independence transitions and long-term operating capital allocation.
+- **16 Cross-Border Fertilizer Cost Shock and Crop Input Margin**: Prior monsoon and water/crop basis addressed weather and yield; this studies nutrient cost pass-through and joint input margin, not rainfall.
+- **17 Global Bank Ultimate-Risk Transfer Divergence**: Prior EM IIP fragility modeled external balance; this evaluates bank risk-transfer geography across consolidated claims, distinct from sovereign funding and corporate IDS issuance.
+- **18 13F Reported Ownership Crowding and Liquidity Exit Sensitivity**: Prior CFTC positioning concentration was futures categories; this uses delayed manager long equity ownership overlap, not a securities loan supply model.
+- **19 Segment Geography Disclosure Change Detector for Equity Risk**: Prior XBRL cash-conversion lineage handled financial-statement restatements; this specifically resolves geographic segment semantic mapping with mass-balance and abstention.
+- **20 Declared Disaster Exposure and Property Insurer Earnings Jump Risk**: Prior municipal insurance withdrawal addressed municipal tax base; this focuses insurer event-level earnings and disclosed exposure, not municipal credit.
+
+No earlier folder modified. Any full semantic or literature duplicate discovered later must be recorded before implementation.

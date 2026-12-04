@@ -1,0 +1,8 @@
+# HANDOFF — Index Reconstitution Borrow-Imbalance Event Study
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for Membership list vintage, old/new weights, historical float, shares on loan, available shares, fee, eligible locate requests, prices; freeze clock rule: At 08:00 ET use previous disseminated membership lists and prior-close loan snapshots; December 4 evening update unavailable this morning; decision before market open. Obtain approved synthetic fixture with Placebo announcements; reverse signed flow; exclude final-list edits from earlier runs. Build Trailing 20-session utilization by security before the proposed Local matched event panel with signed flow proxy and pretrend tests.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed historical index weights, AUM estimates, market and stock-loan data; private Authorized locate/fill and owner availability history. Risk Index eligibility endogeneity and float changes; AUM proxies not actual flows; sparse independent events. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 10% lower MAE on held-out reconstitutions and noninferior eligible fill rate; zero inventory violations. Prior overlap: Earlier ETF basket shock estimated creation/redemption supply; here the treatment is announced index migration and passive ownership, not basket settlement. Prior forward reservation addressed committed term demand..

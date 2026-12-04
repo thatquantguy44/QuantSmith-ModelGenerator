@@ -1,0 +1,8 @@
+# HANDOFF — Treasury Tax-Flow Reserve Drain and Repo Tail Alerts
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for Daily TGA receipts/outlays, H.4.1 reserve vintages, OFR repo rates, policy/calendar controls, bid/ask proxy; freeze clock rule: DTS ordinarily next-business-day by 16:00 ET; H.4.1 Thursday afternoon; OFR cleared/tri-party lags; next available session only. Obtain approved synthetic fixture with Shift release forward illegally and require rejection; holiday lag; placebo unrelated cash categories. Build Calendar dummy plus lagged spread quantile before the proposed Quantile regression with flow surprise relative to rolling seasonal expectation.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed executable secured funding quotes and intraday reserve proxies; private Approved funding buffer costs and executed trades. Risk Treasury cash flows endogenous to debt management; reserve data weekly, not intraday; calendar confounding. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 10% lower held-out pinball loss and coverage within ±3 percentage points; risk alert only if tradability unverified. Prior overlap: Prior calendar arbitrage and issuance-dealer capacity used dates or issuance supply; this uses released realized fiscal cash-flow surprises, not advance quarter-end funding..

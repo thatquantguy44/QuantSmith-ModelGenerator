@@ -1,0 +1,8 @@
+# HANDOFF — Japan Board Independence Transition and Capital Allocation Persistence
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for JPX board composition reports, original publication time, ownership, financials, capex, delisting records, local returns; freeze clock rule: First visible report after nightly update; archive historical versions, never reconstruct from latest-only search; next local session. Obtain approved synthetic fixture with Future director disclosure placebo, unchanged boards, delisted companies, translation mismatch. Build Lagged ROIC and industry medians before the proposed Staggered matched event study with pretrend diagnostics.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed Japanese financials, corporate action and market return history; private None beyond approved research portfolio for shadow decisions. Risk Reverse causality; company self-selection, translation lag, JPX latest-version search bias. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 10% MAE gain and acceptable pretrends; no causal claim under failed overlap or identification. Prior overlap: Prior Japan buyback credibility focused announced repurchase completion; this tests board independence transitions and long-term operating capital allocation..

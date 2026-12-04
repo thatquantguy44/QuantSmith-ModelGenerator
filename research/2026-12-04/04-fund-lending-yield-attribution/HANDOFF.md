@@ -1,0 +1,8 @@
+# HANDOFF — Fund Securities-Lending Yield Opportunity Attribution
+Status: proposal only; owner/reviewer unassigned. No implementation, training, backtest, license clearance or production results.
+
+**Next step:** Verify exact fields and availability for Fund holdings and NAV, actual reported lending revenue from applicable annual filings, fund type, fee sharing if disclosed, closures; freeze clock rule: Annual filing first-public time; holdings snapshots only as publicly available before forecast; validate matching fiscal period and units. Obtain approved synthetic fixture with Delisted funds, zero-report versus missing, fiscal year shift, no-holdings counterfactual. Build Style median lending revenue per NAV before the proposed Hierarchical partial pooling and composition-adjusted residuals.
+
+**BLOCKED:** public proxies may not contain actual decision data; licensed Licensed fee/utilization market panel and fund classifications; private Owner-authorized lendability, fees and split detail for adjudication. Risk Unobserved restrictions and revenue conventions; N-CEN schema gap; reporting selection and survivorship. No numeric performance, ROI or capacity estimate supported by empirical evidence.
+
+**Reproducibility:** pin code/data/config versions, release timestamps, timezone, split, RNG and solver tolerance. Retain failure ledger. Objective gate 10% MAE improvement in held-out fund families; no attribution to fee or utilization without actual supporting data. Prior overlap: Prior beneficial-owner revenue-sharing optimized contracts and selection bias corrected observed fees; this estimates peer fund-level attribution and uncertainty from public filings..
