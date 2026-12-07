@@ -1,0 +1,4 @@
+# Design validation
+Generated exactly 20 distinct directories, 14 required Markdown documents each and six shared files. Generator checks unique paths, exact category split and complete file-name sets. Formula ROI is computed from stated costs/benefits/delays, not market observations.
+BLOCKED: dataset pulls, exact data rights, dependencies/locks, empirical tests, source-level coverage, exhaustive academic novelty, actual execution economics and production approval. No CI, numerical model tests or deployed software claimed. Source pages checked only; negative fixtures are designs, not executed tests. Public-only links/synthetic cases; no private records.
+A08 explicitly blocked by prospective policy timing. All other empirical gates pending data. Independently review equations/units and regulatory assumptions.

@@ -1,0 +1,6 @@
+# ROADMAP — B15 — US Chapter 11 DIP Priority and Recovery Waterfall
+Weeks 1–2: source/rights audit and decision definition (US distressed corporate credit); Only orders/documents publicly available by valuation date; distinguish motion from granted order; labels mature after actual distribution.. Stop if unavailable data prevents a meaningful comparator.
+Weeks 3–4: implement Leverage and industry median recovery and synthetic fixture (motion denied, same-rank pro rata, sealed document absent); sign off AC-01/02.
+Weeks 5–8: candidate Evidence-extracted legal-priority waterfall and scenario bounds, frozen holdout and stress RECAP coverage selection; recoveries delayed; legal interpretation requires specialist.; advance only if ≥10% lower MAE, ≥98% priority extraction precision on adjudicated sample; no inferred missing order.
+Weeks 9–12 or later: evaluate recovery MAE pp, interval coverage, extraction precision and capacity (Research sample 100 cases target; paid docket data and licensed bond histories gate scaling.); independent reviewer checks feasibility and cost.
+Launch scenario 9 months, illustrative not delivery commitment. Shadow-only until approvals; no live deployment promised.

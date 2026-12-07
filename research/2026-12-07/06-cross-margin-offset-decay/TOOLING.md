@@ -1,0 +1,5 @@
+# TOOLING — A06 — Treasury Cash–Futures Cross-Margin Offset Decay
+Proposed Python packages: numpy,cvxpy,scipy. Select pinned versions after compatibility, license, security and solver tests; no dependencies installed.
+Domain module `qmg.research.cross_margin_offset_decay`: contracts.py validates positions, DV01, contract expiry, margin estimates by scenario, eligible account/version, liquidity buffers; adapter.py enforces Only published method and authorized calculator snapshots available at decision; stress before roll, not hindsight parameters.; baseline.py implements Static offset haircut and DV01 hedge; model.py implements Scenario offset decay surface and constrained hedge; eval.py checks peak shortfall ES, margin prediction error, residual DV01; cli.py read-only research entry.
+Shared `qmg_core.pit`, `qmg_core.sources`, `qmg_core.economics`, `qmg_core.eval`, `qmg_core.ledger`. API proposal `validate(events,as_of)` → typed errors; `replay(config,fixture)` → versioned metrics.
+Specific negative test: roll into new contract with different duration and offset revoked. No credentials, proprietary data or automated actions. Proposed, not implemented.

@@ -1,0 +1,6 @@
+# ROADMAP — B12 — Korean Semiconductor Export Unit-Value versus Volume Cycle
+Weeks 1–2: source/rights audit and decision definition (South Korea / Asia semiconductor equities); First preliminary/revised release separately; HS mapping and segment weights fixed before period; no subsequent final data in early forecast.. Stop if unavailable data prevents a meaningful comparator.
+Weeks 3–4: implement Lagged margins plus total semiconductor export growth and synthetic fixture (HS recode or kg versus units; initial and final vintages differ); sign off AC-01/02.
+Weeks 5–8: candidate Fixed-basket index decomposition and MIDAS panel, frozen holdout and stress Unit values are not transaction prices; quality changes and memory mix confound.; advance only if ≥10% lower MAE and stable sign under unit/mix sensitivity; halt if quantity coverage insufficient.
+Weeks 9–12 or later: evaluate margin MAE pp, direction accuracy, product coverage and capacity (Monthly sector monitor; no daily signal; use licensed prices for trading scenario.); independent reviewer checks feasibility and cost.
+Launch scenario 5 months, illustrative not delivery commitment. Shadow-only until approvals; no live deployment promised.

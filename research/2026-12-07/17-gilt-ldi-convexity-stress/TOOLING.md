@@ -1,0 +1,5 @@
+# TOOLING — B17 — UK Gilt LDI Nonlinear Duration-Liquidity Feedback
+Proposed Python packages: numpy,scipy,simpy. Select pinned versions after compatibility, license, security and solver tests; no dependencies installed.
+Domain module `qmg.research.gilt_ldi_convexity_stress`: contracts.py validates nominal/real gilt curves, swap DV01 proxies, stress buffer scenarios, market depth and historical liquidity; adapter.py enforces BoE curves only after published following-day update; no use of same-day future public curve; stress scenarios use as-of exposures.; baseline.py implements Linear duration shock with fixed liquidity cost; model.py implements Piecewise threshold feedback simulation; eval.py checks tail exceedance calibration, stress yield error, sensitivity; cli.py read-only research entry.
+Shared `qmg_core.pit`, `qmg_core.sources`, `qmg_core.economics`, `qmg_core.eval`, `qmg_core.ledger`. API proposal `validate(events,as_of)` → typed errors; `replay(config,fixture)` → versioned metrics.
+Specific negative test: negative cash, illiquid sale cap, nonconvergent feedback. No credentials, proprietary data or automated actions. Proposed, not implemented.

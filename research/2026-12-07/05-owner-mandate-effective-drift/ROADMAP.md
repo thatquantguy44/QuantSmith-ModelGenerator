@@ -1,0 +1,6 @@
+# ROADMAP — A05 — Beneficial-Owner Lending Mandate Effective-Date Drift
+Weeks 1–2: source/rights audit and decision definition (Global agent securities lending); Evaluate at origination and every effective rule transition using only received signed versions; future effective amendments are not retroactive.. Stop if unavailable data prevents a meaningful comparator.
+Weeks 3–4: implement Latest mandate snapshot applied to all loans and synthetic fixture (future-dated restriction with grandfathered legacy loan; ambiguous exception); sign off AC-01/02.
+Weeks 5–8: candidate Bitemporal rules and transition replay, frozen holdout and stress Text is not legal approval; missing grandfather clause means escalation.; advance only if 100% seeded unauthorized cases detected; ≥25% fewer false flags; every decision cites rule version.
+Weeks 9–12 or later: evaluate seeded violation recall, false flags, rule provenance completeness and capacity (Pilot synthetic mandates and read-only reports; reviewer throughput capped; counsel confirms mappings.); independent reviewer checks feasibility and cost.
+Launch scenario 4 months, illustrative not delivery commitment. Shadow-only until approvals; no live deployment promised.

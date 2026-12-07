@@ -1,0 +1,6 @@
+# ROADMAP — A10 — Counterparty Credit-Line Capacity Allocation under Loan Demand
+Weeks 1–2: source/rights audit and decision definition (Global institutional securities lending); At request arrival only approved current limits and observed quote; include rejects, cancellations and future-demand uncertainty.. Stop if unavailable data prevents a meaningful comparator.
+Weeks 3–4: implement Highest net fee per security then hard credit cap and synthetic fixture (line reduced before quote expiry, concurrent requests, no eligible capacity); sign off AC-01/02.
+Weeks 5–8: candidate Constrained LP/MILP with dual credit shadow prices, frozen holdout and stress Marginal exposure not always additive; conservative approved approximation then exact check.; advance only if ≥5% higher cost-adjusted contribution with zero incremental limit breaches; noninferior fill rate.
+Weeks 9–12 or later: evaluate net contribution USD, credit usage, fill rate, opportunity regret and capacity (One approved counterparty cohort; capacity bounded by limits/stock; include capital, lost fills and relationship costs.); independent reviewer checks feasibility and cost.
+Launch scenario 6 months, illustrative not delivery commitment. Shadow-only until approvals; no live deployment promised.

@@ -1,0 +1,6 @@
+# ROADMAP — A08 — Prospective Loan Transparency and Fee Dispersion Study
+Weeks 1–2: source/rights audit and decision definition (US equity securities lending); Freeze eligibility and outcome definition before actual event; public dissemination deferred beyond 24-month horizon under verified order; no pre-event results claimed.. Stop if unavailable data prevents a meaningful comparator.
+Weeks 3–4: implement Matched pre-event fee-dispersion panel and synthetic fixture (placebo date, rule scope revision, no public feed, delayed publication); sign off AC-01/02.
+Weeks 5–8: candidate Prospective difference-in-differences with event-time effects, frozen holdout and stress Policy timing may change; spillovers and vendor coverage changes invalidate controls.; advance only if BLOCKED empirical until actual release and ≥6 months comparable pre/post history; then ≥10% decline and noninferior participation.
+Weeks 9–12 or later: evaluate dispersion ratio, pre-trend test, coverage, participation and capacity (Only pilot design and data readiness inside 24 months; no trading/fee uplift credited.); independent reviewer checks feasibility and cost.
+Launch scenario 24 months, illustrative not delivery commitment. Empirical launch BLOCKED until actual public dissemination and comparable post-period; no 24-month benefit credited.

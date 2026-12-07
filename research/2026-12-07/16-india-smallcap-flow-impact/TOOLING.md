@@ -1,0 +1,5 @@
+# TOOLING — B16 — India Small-Cap Mutual Fund Flow Pressure and Exit Costs
+Proposed Python packages: polars,statsmodels,linearmodels. Select pinned versions after compatibility, license, security and solver tests; no dependencies installed.
+Domain module `qmg.research.india_smallcap_flow_impact`: contracts.py validates AMFI release category flows, fund-level flows/AUM, lagged disclosed holdings, ADV, quotes, fees; adapter.py enforces Only published monthly reports and previously available holdings; fund-level missingness not imputed from aggregate as fact.; baseline.py implements ADV/volatility-only liquidity risk; model.py implements Flow-weighted pressure quantile panel; eval.py checks pinball loss, tail alert recall, realized slippage; cli.py read-only research entry.
+Shared `qmg_core.pit`, `qmg_core.sources`, `qmg_core.economics`, `qmg_core.eval`, `qmg_core.ledger`. API proposal `validate(events,as_of)` → typed errors; `replay(config,fixture)` → versioned metrics.
+Specific negative test: flow release after month end; dissolved fund; stale holdings. No credentials, proprietary data or automated actions. Proposed, not implemented.

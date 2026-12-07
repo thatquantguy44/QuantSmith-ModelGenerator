@@ -1,0 +1,6 @@
+# ROADMAP — B20 — US Corporate Defined-Benefit Pension Discount-Rate Exposure
+Weeks 1–2: source/rights audit and decision definition (US listed corporates / credit and equity); At filing accession; do not use later amended note; current yield scenario not realized future cash flow; holdout next annual contribution.. Stop if unavailable data prevents a meaningful comparator.
+Weeks 3–4: implement Funded ratio and trailing contributions and synthetic fixture (multiple plans, negative funded status, duration absent, non-US plan mix); sign off AC-01/02.
+Weeks 5–8: candidate Disclosure-based duration/asset stress and panel forecast, frozen holdout and stress Discount-rate sensitivity disclosure incomplete; funding regulation and sponsor discretion confound.; advance only if ≥10% lower MAE and ≥98% verified numeric field precision; separate contributions from accounting expense.
+Weeks 9–12 or later: evaluate contribution MAE USD scaled by assets, stress ranking, extraction accuracy and capacity (Annual risk research first; public accounting not position-level hedge; no trading assumed.); independent reviewer checks feasibility and cost.
+Launch scenario 5 months, illustrative not delivery commitment. Shadow-only until approvals; no live deployment promised.
