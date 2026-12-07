@@ -1,0 +1,6 @@
+# ROADMAP — A01 — SFT Netting-Opinion Expiry and Exposure Bounds
+Weeks 1–2: source/rights audit and decision definition (US / Canada / cross-border); Before every limit check, only signed opinions received by t; never backfill a subsequently approved opinion.. Stop if unavailable data prevents a meaningful comparator.
+Weeks 3–4: implement Static counterparty netting flag and synthetic fixture (expired opinion with future-dated renewal; two affiliates under separate agreements); sign off AC-01/02.
+Weeks 5–8: candidate Bitemporal scope evaluator with conservative scenario partitions, frozen holdout and stress Legal opinions are not interchangeable across jurisdictions; labels require counsel.; advance only if 100% seeded invalid offsets caught; ≥20% fewer false escalations on adjudicated holdout; zero unauthorized netting.
+Weeks 9–12 or later: evaluate unsupported-offset recall, false escalation rate, exposure bound width and capacity (Synthetic 10k trades/500 sets; cap reviewer queue; no automatic capital recognition.); independent reviewer checks feasibility and cost.
+Launch scenario 4 months, illustrative not delivery commitment. Shadow-only until approvals; no live deployment promised.

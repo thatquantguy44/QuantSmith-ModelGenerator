@@ -1,0 +1,6 @@
+# ROADMAP — B13 — US Intangible Capital Depreciation Identification Bounds
+Weeks 1–2: source/rights audit and decision definition (US equities); At EDGAR accession availability; annual/quarterly units align; estimates trained only past data; preserve missing R&D as missing.. Stop if unavailable data prevents a meaningful comparator.
+Weeks 3–4: implement Standard book-to-market and fixed-depreciation intangible factor and synthetic fixture (R&D omitted versus zero; acquired intangible double count; delisted company); sign off AC-01/02.
+Weeks 5–8: candidate Partial-identification rank intervals and abstention, frozen holdout and stress Existing intangible factors are established; proposed novelty is uncertainty bounds, not capitalization itself.; advance only if ≥5% ROIC MAE improvement vs fixed model, rank coverage ≥60%; net return reported not assumed.
+Weeks 9–12 or later: evaluate ROIC MAE, rank stability, coverage, net turnover-adjusted return and capacity (Quarterly analysis; limit trade to liquid universe and turnover budget; licensed delisting history required.); independent reviewer checks feasibility and cost.
+Launch scenario 5 months, illustrative not delivery commitment. Shadow-only until approvals; no live deployment promised.

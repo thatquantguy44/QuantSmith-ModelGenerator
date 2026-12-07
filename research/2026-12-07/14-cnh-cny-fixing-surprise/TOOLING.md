@@ -1,0 +1,5 @@
+# TOOLING — B14 — China RMB Fixing Surprise and Offshore Hedge Basis
+Proposed Python packages: statsmodels,numpy,cvxpy. Select pinned versions after compatibility, license, security and solver tests; no dependencies installed.
+Domain module `qmg.research.cnh_cny_fixing_surprise`: contracts.py validates official central parity, prior CNY close, basket currencies, CNH/CNY quotes, forward points, holidays; adapter.py enforces Expectation frozen before fixing; trading decision only after actual publication and executable offshore quote; align local clocks.; baseline.py implements Prior-close basis and fixed hedge; model.py implements Release-aligned residual + error-correction hedge; eval.py checks hedge RMSE, cost-adjusted tracking error, tail loss; cli.py read-only research entry.
+Shared `qmg_core.pit`, `qmg_core.sources`, `qmg_core.economics`, `qmg_core.eval`, `qmg_core.ledger`. API proposal `validate(events,as_of)` → typed errors; `replay(config,fixture)` → versioned metrics.
+Specific negative test: holiday mismatch, inverted quote sign, revised expectation. No credentials, proprietary data or automated actions. Proposed, not implemented.

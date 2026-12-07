@@ -1,0 +1,6 @@
+# ROADMAP — B18 — South African PGM Powertrain-Mix Demand and Relative Margin
+Weeks 1–2: source/rights audit and decision definition (South Africa / global autos / platinum and palladium); Use only observed historical EV data released at t; projections explicit scenario, never actual; annual report release vintages.. Stop if unavailable data prevents a meaningful comparator.
+Weeks 3–4: implement Aggregate car sales and trailing PGM prices and synthetic fixture (EV projection misclassified as realized; zero tailpipe catalyst for BEV but other uses separate); sign off AC-01/02.
+Weeks 5–8: candidate Physical demand accounting with scenario ranges, frozen holdout and stress Unknown catalyst loadings and recycled supply; metal prices endogenous.; advance only if ≥10% lower margin MAE; rank stability across loading bounds; if not, publish scenario only.
+Weeks 9–12 or later: evaluate margin MAE, demand interval coverage, sensitivity and capacity (Quarterly/annual scenario tool; commodity hedges require licensed price/depth and contract basis.); independent reviewer checks feasibility and cost.
+Launch scenario 7 months, illustrative not delivery commitment. Shadow-only until approvals; no live deployment promised.
