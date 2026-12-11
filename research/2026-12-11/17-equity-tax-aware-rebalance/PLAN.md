@@ -1,0 +1,8 @@
+# PLAN — Tax-Aware Multi-Account Equity Rebalancing Under Wash-Sale Constraints
+Proposed for US taxable portfolios with global equity exposures. No implementation yet.
+1. Adapter: account × lot × daily trade: basis, holdings, purchases within review window, exposure mapping, tax assumptions; preserve original records and create immutable availability timestamp. Before proposed rebalance using approved current and prior trades; future purchases controlled by explicit policy, not known future prices.
+2. Normalize identifiers, units and missing fields; reject clock or entitlement failures. Create synthetic fixture matching the stated grain.
+3. Implement baseline Periodic rebalance + separate loss harvesting and candidate Mixed-integer multi-account optimizer with identical feasible states and cost assumptions. Advanced alternative: Multi-period stochastic tax deferral valuation with tracking-risk budget; only proceed if ablation warrants complexity.
+4. Replay/evaluate on rolling chronological holdouts; stress Substantially identical classification legally uncertain; household/account scope incomplete; deferred tax not permanent alpha.
+5. Decision review: After-tax terminal liquidation value, tracking error, violations; ≥10% cost improvement and zero seeded prohibited cases.
+Proposed functions load_asof(cutoff), normalize(rows), baseline(state), candidate(state), compare(results). Use cvxpy,ortools,polars,decimal. Map source/clock→REQ-001; comparator→REQ-002; model→REQ-003; metrics→REQ-004; immutable provenance→NFR-001. Inference stays read-only; reviewer approves any later shadow integration.
