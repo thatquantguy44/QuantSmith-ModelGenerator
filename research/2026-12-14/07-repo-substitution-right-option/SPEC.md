@@ -6,7 +6,7 @@ A — Securities finance | US and European repo | ID 07
 Quoted financing rates may ignore the value of a contractual future substitution right. Price a substitution right at origination, not choose individual swaps after inception. Option premium improves realized total economics forecast 10% versus ignoring rights.
 H0: no material improvement against same rate for optional and nonoptional deals at equal feasible cost/risk.
 ## Formulation
-`O=E[min_a C_hold−C_a] with no-action available; USD cost difference discounted across allowable times; substitute only if coverage, eligibility and consent satisfied.`
+`O=E[C_hold−min_a C_a] with no-action available (same scenario and feasible action set); USD cost difference discounted across allowable times; substitute only if coverage, eligibility and consent satisfied.`
 ## Data contract
 agreement right and notice period, eligible collateral state, forward carry, substitution fee and observed quotes; freeze initial information before trade. Required metadata: source_id, entity/instrument ID, effective_at, published_at, received_at, available_at=max(publication, authorized receipt), vintage_id, unit, license. Unknown time => quarantine.
 ## Requirements

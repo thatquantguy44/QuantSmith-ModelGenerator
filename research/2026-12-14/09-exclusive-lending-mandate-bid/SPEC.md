@@ -6,7 +6,7 @@ A — Securities finance | US and European fund lending | ID 09
 A guaranteed exclusivity payment can exceed uncertain feasible lending profit. Estimate risk-adjusted maximum bid for a defined exclusive mandate. Downside-aware bid rules reduce loss-making mandates 10% at comparable participation.
 H0: no material improvement against trailing average revenue less flat buffer at equal feasible cost/risk.
 ## Formulation
-`max_b E[R−K−b]−λES_95(b+K−R); R/K/b=USD revenue, operating cost, guaranteed bid; participation and owner restrictions hard constraints; b≤risk budget.`
+`max_b p_win(b)·(E[R−K−b | win,b]−λES_95(b+K−R | win,b)); R/K/b=USD revenue, operating cost, guaranteed bid; p_win is bounded award probability estimated only from approved bid outcomes, not assumed known. Include no-bid with value zero; owner restrictions hard constraints; 0≤b≤risk budget. If competition is unidentified, report break-even bid bounds rather than an optimal bid.`
 ## Data contract
 public fund reports, mandate terms, historical loan opportunity and revenue, guarantee/fees; bid clock prior to award. Required metadata: source_id, entity/instrument ID, effective_at, published_at, received_at, available_at=max(publication, authorized receipt), vintage_id, unit, license. Unknown time => quarantine.
 ## Requirements

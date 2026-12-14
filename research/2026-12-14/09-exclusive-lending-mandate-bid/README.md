@@ -6,7 +6,7 @@ A — Securities finance | US and European fund lending | ID 09
 
 Problem: A guaranteed exclusivity payment can exceed uncertain feasible lending profit. Decision/value: Estimate risk-adjusted maximum bid for a defined exclusive mandate. H1: Downside-aware bid rules reduce loss-making mandates 10% at comparable participation.
 
-Formulation: max_b E[R−K−b]−λES_95(b+K−R); R/K/b=USD revenue, operating cost, guaranteed bid; participation and owner restrictions hard constraints; b≤risk budget.
+Formulation: max_b p_win(b)·(E[R−K−b | win,b]−λES_95(b+K−R | win,b)); R/K/b=USD revenue, operating cost, guaranteed bid; p_win is bounded award probability estimated only from approved bid outcomes, not assumed known. Include no-bid with value zero; owner restrictions hard constraints; 0≤b≤risk budget. If competition is unidentified, report break-even bid bounds rather than an optimal bid.
 
 Data/time: public fund reports, mandate terms, historical loan opportunity and revenue, guarantee/fees; bid clock prior to award. Baseline: trailing average revenue less flat buffer. Candidate: hierarchical cash-flow simulation. Advanced: distributionally robust bid cap under demand and recall shocks. Gate: ≥10% reduction in loss-making simulated awards; participation within 5pp. Risk: selection of won mandates and unknown competing bids. Difficulty/feasibility: high/medium. Publication direction: Risk-adjusted valuation of exclusive lending franchise. Novelty: Not owner fee-share mechanism: upfront guarantee/auction bid and downside.
 

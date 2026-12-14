@@ -84,7 +84,7 @@ Sources: [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-p
 
 Problem: Quoted financing rates may ignore the value of a contractual future substitution right. Decision/value: Price a substitution right at origination, not choose individual swaps after inception. H1: Option premium improves realized total economics forecast 10% versus ignoring rights.
 
-Formulation: O=E[min_a C_hold−C_a] with no-action available; USD cost difference discounted across allowable times; substitute only if coverage, eligibility and consent satisfied.
+Formulation: O=E[C_hold−min_a C_a] with no-action available (same scenario and feasible action set); USD cost difference discounted across allowable times; substitute only if coverage, eligibility and consent satisfied.
 
 Data/time: agreement right and notice period, eligible collateral state, forward carry, substitution fee and observed quotes; freeze initial information before trade. Baseline: same rate for optional and nonoptional deals. Candidate: scenario option value with constrained exercise. Advanced: least-squares Monte Carlo and robust eligibility scenarios. Gate: ≥10% lower cost forecast MAE; option value≥0 under free exercise. Risk: counterfactual quotes sparse; rights may be conditional or costly. Difficulty/feasibility: high/medium. Publication direction: Embedded collateral options. Novelty: Not prior lot-level substitution optimizer: ex ante right valuation and quote.
 
@@ -110,7 +110,7 @@ Sources: [ICMA collateral management FAQ](https://www.icmagroup.org/market-pract
 
 Problem: A guaranteed exclusivity payment can exceed uncertain feasible lending profit. Decision/value: Estimate risk-adjusted maximum bid for a defined exclusive mandate. H1: Downside-aware bid rules reduce loss-making mandates 10% at comparable participation.
 
-Formulation: max_b E[R−K−b]−λES_95(b+K−R); R/K/b=USD revenue, operating cost, guaranteed bid; participation and owner restrictions hard constraints; b≤risk budget.
+Formulation: max_b p_win(b)·(E[R−K−b | win,b]−λES_95(b+K−R | win,b)); R/K/b=USD revenue, operating cost, guaranteed bid; p_win is bounded award probability estimated only from approved bid outcomes, not assumed known. Include no-bid with value zero; owner restrictions hard constraints; 0≤b≤risk budget. If competition is unidentified, report break-even bid bounds rather than an optimal bid.
 
 Data/time: public fund reports, mandate terms, historical loan opportunity and revenue, guarantee/fees; bid clock prior to award. Baseline: trailing average revenue less flat buffer. Candidate: hierarchical cash-flow simulation. Advanced: distributionally robust bid cap under demand and recall shocks. Gate: ≥10% reduction in loss-making simulated awards; participation within 5pp. Risk: selection of won mandates and unknown competing bids. Difficulty/feasibility: high/medium. Publication direction: Risk-adjusted valuation of exclusive lending franchise. Novelty: Not owner fee-share mechanism: upfront guarantee/auction bid and downside.
 

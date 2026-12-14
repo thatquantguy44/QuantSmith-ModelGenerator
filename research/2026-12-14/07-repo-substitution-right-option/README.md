@@ -6,7 +6,7 @@ A — Securities finance | US and European repo | ID 07
 
 Problem: Quoted financing rates may ignore the value of a contractual future substitution right. Decision/value: Price a substitution right at origination, not choose individual swaps after inception. H1: Option premium improves realized total economics forecast 10% versus ignoring rights.
 
-Formulation: O=E[min_a C_hold−C_a] with no-action available; USD cost difference discounted across allowable times; substitute only if coverage, eligibility and consent satisfied.
+Formulation: O=E[C_hold−min_a C_a] with no-action available (same scenario and feasible action set); USD cost difference discounted across allowable times; substitute only if coverage, eligibility and consent satisfied.
 
 Data/time: agreement right and notice period, eligible collateral state, forward carry, substitution fee and observed quotes; freeze initial information before trade. Baseline: same rate for optional and nonoptional deals. Candidate: scenario option value with constrained exercise. Advanced: least-squares Monte Carlo and robust eligibility scenarios. Gate: ≥10% lower cost forecast MAE; option value≥0 under free exercise. Risk: counterfactual quotes sparse; rights may be conditional or costly. Difficulty/feasibility: high/medium. Publication direction: Embedded collateral options. Novelty: Not prior lot-level substitution optimizer: ex ante right valuation and quote.
 

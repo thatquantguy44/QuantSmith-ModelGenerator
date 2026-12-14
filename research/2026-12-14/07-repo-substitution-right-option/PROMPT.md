@@ -9,7 +9,7 @@ DECISION: Price a substitution right at origination, not choose individual swaps
 HYPOTHESIS: Option premium improves realized total economics forecast 10% versus ignoring rights.
 AS_OF={{AS_OF_UTC}} SOURCES={{APPROVED_IDS}} COSTS={{COST_CONFIG}} HOLDOUT={{FROZEN_SPLIT}} LIMITS={{APPROVED_CONSTRAINTS}}
 INPUTS: agreement right and notice period, eligible collateral state, forward carry, substitution fee and observed quotes; freeze initial information before trade.
-FORMULATION: O=E[min_a C_hold−C_a] with no-action available; USD cost difference discounted across allowable times; substitute only if coverage, eligibility and consent satisfied.
+FORMULATION: O=E[C_hold−min_a C_a] with no-action available (same scenario and feasible action set); USD cost difference discounted across allowable times; substitute only if coverage, eligibility and consent satisfied.
 BASELINE: same rate for optional and nonoptional deals
 CANDIDATE: scenario option value with constrained exercise
 ADVANCED: least-squares Monte Carlo and robust eligibility scenarios
