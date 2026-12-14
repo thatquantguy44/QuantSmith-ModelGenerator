@@ -1,0 +1,5 @@
+# ROADMAP — Thai Tourism Forward Bookings and Baht Receipt Risk
+B — Domestic/global quant | Thailand EM FX | ID 17
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect BOT booking/occupancy release, arrivals, receipts, FX and tourism season; first release timestamp, quarter ahead target., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture booking spike with cancellations and unavailable receipt vintage and baseline seasonal arrivals and FX history; gate AC-01/02. Phase 2 (weeks 5–10): candidate mixed-frequency distributed lag, ablate hierarchical regional booking state-space and quantile FX model, freeze holdout; gate ≥10% receipts RMSE reduction; FX Brier noninferior. Phase 3 (before month 5 assumed launch): independent replay, risk and review; no deployment until approved. Risk bookings not realized stays; receipt data release vintages needed; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

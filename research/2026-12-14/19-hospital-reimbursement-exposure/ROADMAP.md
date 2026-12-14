@@ -1,0 +1,5 @@
+# ROADMAP — US Hospital Reimbursement Exposure and Credit Margins
+B — Domestic/global quant | US healthcare credit/equities | ID 19
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect CMS cost report publication, facility-to-issuer history, rule effective dates and releases, financials; freeze exposure prior to rule announcement., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture facility sold before effective date; duplicate hospital and baseline consolidated payer mix and trailing margin; gate AC-01/02. Phase 2 (weeks 5–10): candidate facility exposure panel and scenario regression, ablate hierarchical measurement-error panel with ownership changes, freeze holdout; gate ≥10% margin MAE improvement; ≥98% mapping precision. Phase 3 (before month 6 assumed launch): independent replay, risk and review; no deployment until approved. Risk CMS annual reports lag, payment mix and case severity; actual rule tables unverified; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

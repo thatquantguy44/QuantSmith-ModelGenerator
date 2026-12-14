@@ -1,0 +1,6 @@
+# TOOLING — US Hospital Reimbursement Exposure and Credit Margins
+B — Domestic/global quant | US healthcare credit/equities | ID 19
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: duckdb,polars,statsmodels; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.hospital_reimbursement_exposure: contracts.py for CMS cost report publication, facility-to-issuer history, rule effective dates and releases, financials; freeze exposure prior to rule announcement.; baseline.py for consolidated payer mix and trailing margin; model.py for facility exposure panel and scenario regression; eval.py for ≥10% margin MAE improvement; ≥98% mapping precision; fixtures.py for facility sold before effective date; duplicate hospital. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Facility-to-issuer regulated price transmission.

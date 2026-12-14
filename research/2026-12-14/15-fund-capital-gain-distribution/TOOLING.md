@@ -1,0 +1,6 @@
+# TOOLING — Mutual Fund Capital-Gain Distribution Tax Drag Nowcast
+B — Domestic/global quant | US taxable fund allocation | ID 15
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: polars,statsmodels,pymc; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.fund_capital_gain_distribution: contracts.py for fund filings, announced estimates and dates, distribution outcomes, NAV, turnover; use only public announcements available before allocation.; baseline.py for prior-year distribution yield; model.py for hierarchical two-part distribution-size model; eval.py for ≥10% lower MAE and calibrated 80% interval coverage; no leakage; fixtures.py for announcement after decision; zero distribution fund. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Fund distribution forecasting and after-tax implementation.

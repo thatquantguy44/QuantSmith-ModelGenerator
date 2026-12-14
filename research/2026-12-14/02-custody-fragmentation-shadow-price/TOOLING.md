@@ -1,0 +1,6 @@
+# TOOLING — Custody Account Inventory Fragmentation Shadow Price
+A — Securities finance | US and EU custody | ID 02
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: ortools,networkx,simpy,polars; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.custody_fragmentation_shadow_price: contracts.py for account/security balance, permitted transfer path, cutoff, settlement confirmation and obligation; as-of before daily transfer window.; baseline.py for aggregate security FIFO with reactive transfer; model.py for time-expanded min-cost flow; eval.py for ≥10% net cost reduction; no unauthorized transfers or new misses; fixtures.py for same CUSIP in segregated account; late transfer. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Inventory fragmentation and constrained network flows.

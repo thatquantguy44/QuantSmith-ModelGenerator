@@ -1,0 +1,6 @@
+# TOOLING — Euro Sovereign Greenium Liquidity-Matched Twin Curve
+B — Domestic/global quant | Germany/France euro rates | ID 14
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: scipy,cvxpy,statsmodels; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.euro_sovereign_greenium: contracts.py for bond issuance terms, point-in-time quotes and sizes, liquidity, matched universe; decision after synchronized executable quotes.; baseline.py for nearest-maturity conventional bond yield difference; model.py for duration/key-rate constrained matching regression; eval.py for ≥10% lower holdout RMSE and positive after-cost paper value before execution; fixtures.py for missing twin, stale bid or mismatch duration. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Matched sovereign environmental-label pricing; builds on Banque de France study.

@@ -1,0 +1,5 @@
+# ROADMAP — Indonesia Nickel Intermediate-to-Class-1 Conversion Bottleneck
+B — Domestic/global quant | Indonesia/global metals | ID 12
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect annual USGS production vintage, project start/ramp announcements, grade inventory, spreads; after actual release only., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture zero conversion capacity despite abundant ore and baseline total mined nickel growth; gate AC-01/02. Phase 2 (weeks 5–10): candidate physical flow balance with constrained conversion, ablate network flow with uncertain ramp and substitution elasticity, freeze holdout; gate ≥10% lower holdout spread or margin MAE; mass-balance error≤1%. Phase 3 (before month 7 assumed launch): independent replay, risk and review; no deployment until approved. Risk grade definitions and capacity ramp actuals unavailable; no immediate supply assumption; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

@@ -1,0 +1,6 @@
+# TOOLING — SFT Confirmation Unit and Quotation Semantics Validator
+A — Securities finance | US and international SFT | ID 08
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: pydantic,pint,z3-solver,hypothesis; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.sft_confirmation_unit_validator: contracts.py for paired confirmation fields and versioned schema plus approved convention definitions; validate at receipt before booking.; baseline.py for string/field equality; model.py for typed units and dimensional normalization; eval.py for 100% seeded unit error detection; ≥25% lower false breaks; fixtures.py for 100 bp vs 1%; price per 100 vs per 1; haircut vs initial margin. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Dimensional correctness of financial data contracts.

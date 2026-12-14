@@ -1,0 +1,5 @@
+# ROADMAP — Coffee Crop-Year Revision and Calendar Carry
+B — Domestic/global quant | Brazil/Vietnam/global coffee | ID 18
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect USDA report prior and current released vintages, crop year, export and inventory, futures quotes; December 16 release unavailable today; use actual release clock., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture unreleased report and revised crop-year mapping and baseline seasonal spread and lagged inventories; gate AC-01/02. Phase 2 (weeks 5–10): candidate release-event local projections, ablate state-space marketed supply with crop-year scenarios, freeze holdout; gate ≥10% lower holdout MAE; positive after-cost paper economics required for trading. Phase 3 (before month 7 assumed launch): independent replay, risk and review; no deployment until approved. Risk Brazil/Vietnam grades differ, two reports/year limits effective n; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

@@ -1,0 +1,5 @@
+# ROADMAP — Euro Sovereign Greenium Liquidity-Matched Twin Curve
+B — Domestic/global quant | Germany/France euro rates | ID 14
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect bond issuance terms, point-in-time quotes and sizes, liquidity, matched universe; decision after synchronized executable quotes., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture missing twin, stale bid or mismatch duration and baseline nearest-maturity conventional bond yield difference; gate AC-01/02. Phase 2 (weeks 5–10): candidate duration/key-rate constrained matching regression, ablate state-space liquidity and clientele decomposition, freeze holdout; gate ≥10% lower holdout RMSE and positive after-cost paper value before execution. Phase 3 (before month 6 assumed launch): independent replay, risk and review; no deployment until approved. Risk selection and liquidity confounding; greenium not causal without identification; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

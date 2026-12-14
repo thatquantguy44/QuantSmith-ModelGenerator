@@ -1,0 +1,5 @@
+# ROADMAP — Mutual Fund Capital-Gain Distribution Tax Drag Nowcast
+B — Domestic/global quant | US taxable fund allocation | ID 15
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect fund filings, announced estimates and dates, distribution outcomes, NAV, turnover; use only public announcements available before allocation., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture announcement after decision; zero distribution fund and baseline prior-year distribution yield; gate AC-01/02. Phase 2 (weeks 5–10): candidate hierarchical two-part distribution-size model, ablate interval forecast with flows and embedded gains uncertainty, freeze holdout; gate ≥10% lower MAE and calibrated 80% interval coverage; no leakage. Phase 3 (before month 5 assumed launch): independent replay, risk and review; no deployment until approved. Risk holdings market value not tax basis; tax treatment varies; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

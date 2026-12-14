@@ -1,0 +1,5 @@
+# ROADMAP — Daylight Overdraft Cost Attribution for SFT Settlement
+A — Securities finance | US Fedwire-linked settlement | ID 05
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect timestamped payment and securities settlement cash flows, collateralized capacity, approved tariff; compute after events, optimize before next queue cutoff., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture offsetting credits arrive before versus after debit and baseline pro rata gross payment amount; gate AC-01/02. Phase 2 (weeks 5–10): candidate time-ordered path reconstruction and marginal counterfactual, ablate sampled Shapley allocation with event feasible scenarios, freeze holdout; gate reconcile total cost within 1%; ≥5% reduction in simulated controllable fee. Phase 3 (before month 5 assumed launch): independent replay, risk and review; no deployment until approved. Risk actual intraday pricing policy and legal eligibility not established by historical page; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

@@ -1,0 +1,6 @@
+# TOOLING — Coffee Crop-Year Revision and Calendar Carry
+B — Domestic/global quant | Brazil/Vietnam/global coffee | ID 18
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: statsmodels,numpy,polars; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.coffee_crop_revision_carry: contracts.py for USDA report prior and current released vintages, crop year, export and inventory, futures quotes; December 16 release unavailable today; use actual release clock.; baseline.py for seasonal spread and lagged inventories; model.py for release-event local projections; eval.py for ≥10% lower holdout MAE; positive after-cost paper economics required for trading; fixtures.py for unreleased report and revised crop-year mapping. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Vintage commodity balance and calendar spreads.

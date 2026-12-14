@@ -1,0 +1,5 @@
+# ROADMAP — Index Dispersion Hedge under Correlation-Skew Asymmetry
+B — Domestic/global quant | US equity index options | ID 16
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect index and constituent option bid/ask, weights, realized returns, strike/tenor, corporate actions; synchronized quotes before hedge., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture non-PSD correlation and missing component quote and baseline ATM correlation hedge with constant weights; gate AC-01/02. Phase 2 (weeks 5–10): candidate skew-slice correlation stress and constrained hedge, ablate PSD scenario covariance and robust vega allocation, freeze holdout; gate ≥10% lower 95% ES with carry within 5%; no arbitrage violations. Phase 3 (before month 8 assumed launch): independent replay, risk and review; no deployment until approved. Risk index and component skew mismatch, quote depth, historical membership; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

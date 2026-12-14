@@ -1,0 +1,6 @@
+# TOOLING — Canadian Lumber Producer Price Pass-Through to US Builders
+B — Domestic/global quant | Canada/US equities and lumber | ID 20
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: polars,statsmodels,pymc; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.canada_lumber_builder_margin: contracts.py for StatCan monthly IPPI vintages, US builder filings/contract inputs, FX and lumber quotes; decision after release and before earnings.; baseline.py for spot lumber price change and prior margin; model.py for distributed lag with firm exposure; eval.py for ≥10% margin MAE improvement with holdout issuer coverage≥70%; fixtures.py for index base change and CAD conversion orientation. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Cross-border input price pass-through and margins.

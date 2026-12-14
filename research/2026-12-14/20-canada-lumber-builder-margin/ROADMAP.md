@@ -1,0 +1,5 @@
+# ROADMAP — Canadian Lumber Producer Price Pass-Through to US Builders
+B — Domestic/global quant | Canada/US equities and lumber | ID 20
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect StatCan monthly IPPI vintages, US builder filings/contract inputs, FX and lumber quotes; decision after release and before earnings., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture index base change and CAD conversion orientation and baseline spot lumber price change and prior margin; gate AC-01/02. Phase 2 (weeks 5–10): candidate distributed lag with firm exposure, ablate partial identification of contract pass-through and regime change, freeze holdout; gate ≥10% margin MAE improvement with holdout issuer coverage≥70%. Phase 3 (before month 6 assumed launch): independent replay, risk and review; no deployment until approved. Risk index broad product mix, tariffs and contract timing confound causality; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

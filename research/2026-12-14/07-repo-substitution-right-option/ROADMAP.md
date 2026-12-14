@@ -1,0 +1,5 @@
+# ROADMAP — Repo Collateral Substitution Right Option Premium
+A — Securities finance | US and European repo | ID 07
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect agreement right and notice period, eligible collateral state, forward carry, substitution fee and observed quotes; freeze initial information before trade., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture no eligible replacement and prohibited substitution and baseline same rate for optional and nonoptional deals; gate AC-01/02. Phase 2 (weeks 5–10): candidate scenario option value with constrained exercise, ablate least-squares Monte Carlo and robust eligibility scenarios, freeze holdout; gate ≥10% lower cost forecast MAE; option value≥0 under free exercise. Phase 3 (before month 7 assumed launch): independent replay, risk and review; no deployment until approved. Risk counterfactual quotes sparse; rights may be conditional or costly; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

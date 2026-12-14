@@ -1,0 +1,5 @@
+# ROADMAP — Custody Account Inventory Fragmentation Shadow Price
+A — Securities finance | US and EU custody | ID 02
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect account/security balance, permitted transfer path, cutoff, settlement confirmation and obligation; as-of before daily transfer window., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture same CUSIP in segregated account; late transfer and baseline aggregate security FIFO with reactive transfer; gate AC-01/02. Phase 2 (weeks 5–10): candidate time-expanded min-cost flow, ablate robust multi-period flow with uncertain settlement duration, freeze holdout; gate ≥10% net cost reduction; no unauthorized transfers or new misses. Phase 3 (before month 5 assumed launch): independent replay, risk and review; no deployment until approved. Risk account segregation and collateral rights cannot be inferred; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

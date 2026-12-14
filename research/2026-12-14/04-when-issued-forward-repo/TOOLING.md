@@ -1,0 +1,6 @@
+# TOOLING — When-Issued Treasury Forward-Start Repo Allocation Risk
+A — Securities finance | US Treasury primary market | ID 04
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: numpy,scipy,cvxpy; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.when_issued_forward_repo: contracts.py for auction announcement and result release, own bid/allocation, forward repo quote, issue-day inventory; decision strictly before result.; baseline.py for fixed fraction of requested auction size; model.py for empirical quantile allocation with asymmetric losses; eval.py for ≥10% cost reduction; fill rate noninferiority within 2pp; fixtures.py for zero award and failed replacement quote. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Primary-market award uncertainty and secured commitments.

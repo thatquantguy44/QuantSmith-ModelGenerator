@@ -1,0 +1,5 @@
+# ROADMAP — Repo Novation Leg-Level Exposure Transition
+A — Securities finance | US Treasury repo | ID 01
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect leg_id, original counterparty, CCP acceptance, effective guarantee, collateral and rejection events; action before exposure report using received and effective clocks., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture end leg accepted while start leg is not; late reversal and baseline trade-level cleared flag; gate AC-01/02. Phase 2 (weeks 5–10): candidate event-sourced leg guarantee state machine, ablate SMT verification of permissible transitions, freeze holdout; gate zero seeded premature offsets; ≥20% fewer false alerts at unchanged recall. Phase 3 (before month 4 assumed launch): independent replay, risk and review; no deployment until approved. Risk novation terms differ by product; unmatched acceptance cannot imply guarantee; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

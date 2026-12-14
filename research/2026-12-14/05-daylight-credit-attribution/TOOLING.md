@@ -1,0 +1,6 @@
+# TOOLING — Daylight Overdraft Cost Attribution for SFT Settlement
+A — Securities finance | US Fedwire-linked settlement | ID 05
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: numpy,polars,simpy; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.daylight_credit_attribution: contracts.py for timestamped payment and securities settlement cash flows, collateralized capacity, approved tariff; compute after events, optimize before next queue cutoff.; baseline.py for pro rata gross payment amount; model.py for time-ordered path reconstruction and marginal counterfactual; eval.py for reconcile total cost within 1%; ≥5% reduction in simulated controllable fee; fixtures.py for offsetting credits arrive before versus after debit. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Marginal liquidity cost attribution.
