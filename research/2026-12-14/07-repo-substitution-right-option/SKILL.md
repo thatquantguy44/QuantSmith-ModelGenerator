@@ -1,11 +1,11 @@
+---
+name: repo-substitution-right-option
+description: "Research procedure for Repo Collateral Substitution Right Option Premium"
+---
 # SKILL — Repo Collateral Substitution Right Option Premium
 A — Securities finance | US and European repo | ID 07
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: repo-substitution-right-option
-description: Research procedure for Repo Collateral Substitution Right Option Premium
----
 Trigger: Price a substitution right at origination, not choose individual swaps after inception.
 1. Confirm hypothesis and authorized clock/fields: agreement right and notice period, eligible collateral state, forward carry, substitution fee and observed quotes; freeze initial information before trade..
 2. Register sources and units; build fixture no eligible replacement and prohibited substitution.

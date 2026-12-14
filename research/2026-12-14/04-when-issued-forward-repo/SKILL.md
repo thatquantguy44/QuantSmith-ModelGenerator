@@ -1,11 +1,11 @@
+---
+name: when-issued-forward-repo
+description: "Research procedure for When-Issued Treasury Forward-Start Repo Allocation Risk"
+---
 # SKILL — When-Issued Treasury Forward-Start Repo Allocation Risk
 A — Securities finance | US Treasury primary market | ID 04
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: when-issued-forward-repo
-description: Research procedure for When-Issued Treasury Forward-Start Repo Allocation Risk
----
 Trigger: Set feasible forward-start repo quantity before auction allocation is known.
 1. Confirm hypothesis and authorized clock/fields: auction announcement and result release, own bid/allocation, forward repo quote, issue-day inventory; decision strictly before result..
 2. Register sources and units; build fixture zero award and failed replacement quote.

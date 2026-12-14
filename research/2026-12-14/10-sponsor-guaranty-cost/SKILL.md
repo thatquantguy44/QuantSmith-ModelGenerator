@@ -1,11 +1,11 @@
+---
+name: sponsor-guaranty-cost
+description: "Research procedure for Sponsored Repo Contingent Guaranty Cost Allocation"
+---
 # SKILL — Sponsored Repo Contingent Guaranty Cost Allocation
 A — Securities finance | US centrally cleared Treasury repo | ID 10
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: sponsor-guaranty-cost
-description: Research procedure for Sponsored Repo Contingent Guaranty Cost Allocation
----
 Trigger: Estimate attributable contingent guarantee cost for pricing, not legal exposure recognition.
 1. Confirm hypothesis and authorized clock/fields: sponsor agreement, member rules, positions, stress loss and approved resource costs; decision before pricing from then-current terms..
 2. Register sources and units; build fixture two offsetting trades and guarantee termination.

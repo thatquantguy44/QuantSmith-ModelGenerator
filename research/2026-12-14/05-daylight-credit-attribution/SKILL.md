@@ -1,11 +1,11 @@
+---
+name: daylight-credit-attribution
+description: "Research procedure for Daylight Overdraft Cost Attribution for SFT Settlement"
+---
 # SKILL — Daylight Overdraft Cost Attribution for SFT Settlement
 A — Securities finance | US Fedwire-linked settlement | ID 05
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: daylight-credit-attribution
-description: Research procedure for Daylight Overdraft Cost Attribution for SFT Settlement
----
 Trigger: Assign scarce intraday credit costs to financing settlement obligations.
 1. Confirm hypothesis and authorized clock/fields: timestamped payment and securities settlement cash flows, collateralized capacity, approved tariff; compute after events, optimize before next queue cutoff..
 2. Register sources and units; build fixture offsetting credits arrive before versus after debit.

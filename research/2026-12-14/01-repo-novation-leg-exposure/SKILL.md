@@ -1,11 +1,11 @@
+---
+name: repo-novation-leg-exposure
+description: "Research procedure for Repo Novation Leg-Level Exposure Transition"
+---
 # SKILL — Repo Novation Leg-Level Exposure Transition
 A — Securities finance | US Treasury repo | ID 01
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: repo-novation-leg-exposure
-description: Research procedure for Repo Novation Leg-Level Exposure Transition
----
 Trigger: Recognize exposure only after the applicable leg-level guarantee event.
 1. Confirm hypothesis and authorized clock/fields: leg_id, original counterparty, CCP acceptance, effective guarantee, collateral and rejection events; action before exposure report using received and effective clocks..
 2. Register sources and units; build fixture end leg accepted while start leg is not; late reversal.

@@ -1,11 +1,11 @@
+---
+name: etf-collateral-lookthrough
+description: "Research procedure for ETF Collateral Look-Through Issuer Concentration"
+---
 # SKILL — ETF Collateral Look-Through Issuer Concentration
 A — Securities finance | US and European noncash collateral | ID 03
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: etf-collateral-lookthrough
-description: Research procedure for ETF Collateral Look-Through Issuer Concentration
----
 Trigger: Evaluate collateral concentration subject to contractual look-through rules.
 1. Confirm hypothesis and authorized clock/fields: fund holding vintage and disclosure time, collateral lots, issuer mapping, approved limits; decide before acceptance; stale holdings remain intervals..
 2. Register sources and units; build fixture two ETFs share issuer; unknown residual all in capped issuer.

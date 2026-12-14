@@ -1,11 +1,11 @@
+---
+name: exclusive-lending-mandate-bid
+description: "Research procedure for Exclusive Securities-Lending Mandate Bid Valuation"
+---
 # SKILL — Exclusive Securities-Lending Mandate Bid Valuation
 A — Securities finance | US and European fund lending | ID 09
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: exclusive-lending-mandate-bid
-description: Research procedure for Exclusive Securities-Lending Mandate Bid Valuation
----
 Trigger: Estimate risk-adjusted maximum bid for a defined exclusive mandate.
 1. Confirm hypothesis and authorized clock/fields: public fund reports, mandate terms, historical loan opportunity and revenue, guarantee/fees; bid clock prior to award..
 2. Register sources and units; build fixture zero eligible demand; owner recall stress.

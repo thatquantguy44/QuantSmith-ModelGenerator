@@ -1,11 +1,11 @@
+---
+name: sft-confirmation-unit-validator
+description: "Research procedure for SFT Confirmation Unit and Quotation Semantics Validator"
+---
 # SKILL — SFT Confirmation Unit and Quotation Semantics Validator
 A — Securities finance | US and international SFT | ID 08
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: sft-confirmation-unit-validator
-description: Research procedure for SFT Confirmation Unit and Quotation Semantics Validator
----
 Trigger: Reject ambiguous units before downstream valuation or matching.
 1. Confirm hypothesis and authorized clock/fields: paired confirmation fields and versioned schema plus approved convention definitions; validate at receipt before booking..
 2. Register sources and units; build fixture 100 bp vs 1%; price per 100 vs per 1; haircut vs initial margin.

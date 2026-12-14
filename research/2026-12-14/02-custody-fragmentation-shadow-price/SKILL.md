@@ -1,11 +1,11 @@
+---
+name: custody-fragmentation-shadow-price
+description: "Research procedure for Custody Account Inventory Fragmentation Shadow Price"
+---
 # SKILL — Custody Account Inventory Fragmentation Shadow Price
 A — Securities finance | US and EU custody | ID 02
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: custody-fragmentation-shadow-price
-description: Research procedure for Custody Account Inventory Fragmentation Shadow Price
----
 Trigger: Decide whether to preposition holdings across authorized same-market accounts.
 1. Confirm hypothesis and authorized clock/fields: account/security balance, permitted transfer path, cutoff, settlement confirmation and obligation; as-of before daily transfer window..
 2. Register sources and units; build fixture same CUSIP in segregated account; late transfer.

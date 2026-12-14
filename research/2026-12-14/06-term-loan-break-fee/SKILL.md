@@ -1,11 +1,11 @@
+---
+name: term-loan-break-fee
+description: "Research procedure for Fixed-Term Securities Loan Break-Fee Pricing"
+---
 # SKILL — Fixed-Term Securities Loan Break-Fee Pricing
 A — Securities finance | US and UK equity lending | ID 06
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: term-loan-break-fee
-description: Research procedure for Fixed-Term Securities Loan Break-Fee Pricing
----
 Trigger: Quote term fee and authorized break premium versus open lending.
 1. Confirm hypothesis and authorized clock/fields: signed term, break schedule, quote date, fee and return completion histories; estimate only from contracts available at quote..
 2. Register sources and units; build fixture nonbreakable term and zero-break-fee contract.
