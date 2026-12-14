@@ -1,11 +1,11 @@
+---
+name: canada-lumber-builder-margin
+description: "Research procedure for Canadian Lumber Producer Price Pass-Through to US Builders"
+---
 # SKILL — Canadian Lumber Producer Price Pass-Through to US Builders
 B — Domestic/global quant | Canada/US equities and lumber | ID 20
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: canada-lumber-builder-margin
-description: Research procedure for Canadian Lumber Producer Price Pass-Through to US Builders
----
 Trigger: Estimate lagged input price pass-through and hedge budget for builders.
 1. Confirm hypothesis and authorized clock/fields: StatCan monthly IPPI vintages, US builder filings/contract inputs, FX and lumber quotes; decision after release and before earnings..
 2. Register sources and units; build fixture index base change and CAD conversion orientation.

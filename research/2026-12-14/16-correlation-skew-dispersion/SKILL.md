@@ -1,11 +1,11 @@
+---
+name: correlation-skew-dispersion
+description: "Research procedure for Index Dispersion Hedge under Correlation-Skew Asymmetry"
+---
 # SKILL — Index Dispersion Hedge under Correlation-Skew Asymmetry
 B — Domestic/global quant | US equity index options | ID 16
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: correlation-skew-dispersion
-description: Research procedure for Index Dispersion Hedge under Correlation-Skew Asymmetry
----
 Trigger: Choose bounded dispersion hedge given correlation-skew and executable option costs.
 1. Confirm hypothesis and authorized clock/fields: index and constituent option bid/ask, weights, realized returns, strike/tenor, corporate actions; synchronized quotes before hedge..
 2. Register sources and units; build fixture non-PSD correlation and missing component quote.

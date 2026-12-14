@@ -1,11 +1,11 @@
+---
+name: hospital-reimbursement-exposure
+description: "Research procedure for US Hospital Reimbursement Exposure and Credit Margins"
+---
 # SKILL — US Hospital Reimbursement Exposure and Credit Margins
 B — Domestic/global quant | US healthcare credit/equities | ID 19
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: hospital-reimbursement-exposure
-description: Research procedure for US Hospital Reimbursement Exposure and Credit Margins
----
 Trigger: Map reimbursement sensitivity to issuer downside and bond watchlists.
 1. Confirm hypothesis and authorized clock/fields: CMS cost report publication, facility-to-issuer history, rule effective dates and releases, financials; freeze exposure prior to rule announcement..
 2. Register sources and units; build fixture facility sold before effective date; duplicate hospital.

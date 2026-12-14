@@ -1,11 +1,11 @@
+---
+name: thai-tourism-booking-fx
+description: "Research procedure for Thai Tourism Forward Bookings and Baht Receipt Risk"
+---
 # SKILL — Thai Tourism Forward Bookings and Baht Receipt Risk
 B — Domestic/global quant | Thailand EM FX | ID 17
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: thai-tourism-booking-fx
-description: Research procedure for Thai Tourism Forward Bookings and Baht Receipt Risk
----
 Trigger: Assess next-quarter THB risk using booking signal rather than total arrivals alone.
 1. Confirm hypothesis and authorized clock/fields: BOT booking/occupancy release, arrivals, receipts, FX and tourism season; first release timestamp, quarter ahead target..
 2. Register sources and units; build fixture booking spike with cancellations and unavailable receipt vintage.

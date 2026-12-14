@@ -1,11 +1,11 @@
+---
+name: supplier-finance-working-capital
+description: "Research procedure for Supplier-Finance Adjusted Working-Capital Quality"
+---
 # SKILL — Supplier-Finance Adjusted Working-Capital Quality
 B — Domestic/global quant | US equities and credit | ID 11
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: supplier-finance-working-capital
-description: Research procedure for Supplier-Finance Adjusted Working-Capital Quality
----
 Trigger: Flag cash conversion improvement that depends on supplier finance.
 1. Confirm hypothesis and authorized clock/fields: filings/accession, AP, COGS, disclosed obligations and classification, cash flows; first dissemination then next session..
 2. Register sources and units; build fixture obligation outside AP; amended filing arrives later.

@@ -1,11 +1,11 @@
+---
+name: coffee-crop-revision-carry
+description: "Research procedure for Coffee Crop-Year Revision and Calendar Carry"
+---
 # SKILL — Coffee Crop-Year Revision and Calendar Carry
 B — Domestic/global quant | Brazil/Vietnam/global coffee | ID 18
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: coffee-crop-revision-carry
-description: Research procedure for Coffee Crop-Year Revision and Calendar Carry
----
 Trigger: Test whether first-release crop revisions improve spread risk forecasts.
 1. Confirm hypothesis and authorized clock/fields: USDA report prior and current released vintages, crop year, export and inventory, futures quotes; December 16 release unavailable today; use actual release clock..
 2. Register sources and units; build fixture unreleased report and revised crop-year mapping.

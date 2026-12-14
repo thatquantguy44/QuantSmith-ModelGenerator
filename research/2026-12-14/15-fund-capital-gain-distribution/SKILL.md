@@ -1,11 +1,11 @@
+---
+name: fund-capital-gain-distribution
+description: "Research procedure for Mutual Fund Capital-Gain Distribution Tax Drag Nowcast"
+---
 # SKILL — Mutual Fund Capital-Gain Distribution Tax Drag Nowcast
 B — Domestic/global quant | US taxable fund allocation | ID 15
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: fund-capital-gain-distribution
-description: Research procedure for Mutual Fund Capital-Gain Distribution Tax Drag Nowcast
----
 Trigger: Estimate distribution risk before taxable allocations; no personalized tax advice.
 1. Confirm hypothesis and authorized clock/fields: fund filings, announced estimates and dates, distribution outcomes, NAV, turnover; use only public announcements available before allocation..
 2. Register sources and units; build fixture announcement after decision; zero distribution fund.

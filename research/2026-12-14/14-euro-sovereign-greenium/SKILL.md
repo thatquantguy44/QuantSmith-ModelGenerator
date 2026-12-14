@@ -1,11 +1,11 @@
+---
+name: euro-sovereign-greenium
+description: "Research procedure for Euro Sovereign Greenium Liquidity-Matched Twin Curve"
+---
 # SKILL — Euro Sovereign Greenium Liquidity-Matched Twin Curve
 B — Domestic/global quant | Germany/France euro rates | ID 14
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: euro-sovereign-greenium
-description: Research procedure for Euro Sovereign Greenium Liquidity-Matched Twin Curve
----
 Trigger: Evaluate relative-value hedge only after matching conventional sovereign twins.
 1. Confirm hypothesis and authorized clock/fields: bond issuance terms, point-in-time quotes and sizes, liquidity, matched universe; decision after synchronized executable quotes..
 2. Register sources and units; build fixture missing twin, stale bid or mismatch duration.

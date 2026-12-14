@@ -1,11 +1,11 @@
+---
+name: spain-hotel-revpar-mix
+description: "Research procedure for Spain Hotel Occupancy–Room-Rate Mix Earnings Nowcast"
+---
 # SKILL — Spain Hotel Occupancy–Room-Rate Mix Earnings Nowcast
 B — Domestic/global quant | Spain and European hotel equities | ID 13
 **Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
 
----
-name: spain-hotel-revpar-mix
-description: Research procedure for Spain Hotel Occupancy–Room-Rate Mix Earnings Nowcast
----
 Trigger: Estimate local operating revenue and earnings sensitivity from fixed-mix hotel data.
 1. Confirm hypothesis and authorized clock/fields: INE regional/category ADR, room occupancy/RevPAR, issuer location mix, financials; use vintage published monthly after release..
 2. Register sources and units; build fixture zero occupancy, category reweighting with unchanged rates.
