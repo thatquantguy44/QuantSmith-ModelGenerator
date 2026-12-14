@@ -1,0 +1,6 @@
+# TOOLING — Supplier-Finance Adjusted Working-Capital Quality
+B — Domestic/global quant | US equities and credit | ID 11
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: duckdb,polars,statsmodels,pydantic; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.supplier_finance_working_capital: contracts.py for filings/accession, AP, COGS, disclosed obligations and classification, cash flows; first dissemination then next session.; baseline.py for reported DPO and cash flow trend; model.py for evidence-backed adjustment with logistic panel; eval.py for ≥10% lower Brier; ≥98% extraction precision on adjudicated spans; fixtures.py for obligation outside AP; amended filing arrives later. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Working capital measurement and disclosure NLP.

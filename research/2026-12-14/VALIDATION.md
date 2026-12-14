@@ -1,0 +1,2 @@
+# Validation scope
+Generated paths checked for unique 20 folders, 14 required files each and six shared docs. ROI formula applied consistently; all hypothetical. Source pages retrieved, exact availability and licensing not certified. All implementation, empirical evaluation, dependencies, tests, legal interpretations, paper novelty and deployment BLOCKED pending independent evidence. Synthetic design can proceed after review. No code, models, trading or private records committed. Remote changed-file verification follows PR creation; this file does not assert its outcome.

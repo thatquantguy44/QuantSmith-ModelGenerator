@@ -1,0 +1,6 @@
+# TOOLING — ETF Collateral Look-Through Issuer Concentration
+A — Securities finance | US and European noncash collateral | ID 03
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: scipy,cvxpy,polars; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.etf_collateral_lookthrough: contracts.py for fund holding vintage and disclosure time, collateral lots, issuer mapping, approved limits; decide before acceptance; stale holdings remain intervals.; baseline.py for direct instrument issuer classification; model.py for sparse exposure matrix with missing-weight bounds; eval.py for 100% seeded breach recall; ≥15% fewer false positives; reconcile weights; fixtures.py for two ETFs share issuer; unknown residual all in capped issuer. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Concentration partial identification for collateral.

@@ -1,0 +1,5 @@
+# ROADMAP — Sponsored Repo Contingent Guaranty Cost Allocation
+A — Securities finance | US centrally cleared Treasury repo | ID 10
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect sponsor agreement, member rules, positions, stress loss and approved resource costs; decision before pricing from then-current terms., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture two offsetting trades and guarantee termination and baseline flat basis-point surcharge; gate AC-01/02. Phase 2 (weeks 5–10): candidate marginal scenario expected loss, ablate cooperative-game allocation of nonlinear contingent liquidity cost, freeze holdout; gate ≥10% lower heldout stress cost MAE; reconciled portfolio charge within 1%. Phase 3 (before month 8 assumed launch): independent replay, risk and review; no deployment until approved. Risk rare stress and rule interpretation; no assumed guarantee scope; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

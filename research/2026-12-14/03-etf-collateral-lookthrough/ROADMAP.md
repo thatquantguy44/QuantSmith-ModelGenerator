@@ -1,0 +1,5 @@
+# ROADMAP — ETF Collateral Look-Through Issuer Concentration
+A — Securities finance | US and European noncash collateral | ID 03
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect fund holding vintage and disclosure time, collateral lots, issuer mapping, approved limits; decide before acceptance; stale holdings remain intervals., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture two ETFs share issuer; unknown residual all in capped issuer and baseline direct instrument issuer classification; gate AC-01/02. Phase 2 (weeks 5–10): candidate sparse exposure matrix with missing-weight bounds, ablate robust linear program across uncertain holdings, freeze holdout; gate 100% seeded breach recall; ≥15% fewer false positives; reconcile weights. Phase 3 (before month 4 assumed launch): independent replay, risk and review; no deployment until approved. Risk fund holdings lag, derivatives and cash complicate look-through; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

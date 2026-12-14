@@ -1,0 +1,5 @@
+# ROADMAP — When-Issued Treasury Forward-Start Repo Allocation Risk
+A — Securities finance | US Treasury primary market | ID 04
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect auction announcement and result release, own bid/allocation, forward repo quote, issue-day inventory; decision strictly before result., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture zero award and failed replacement quote and baseline fixed fraction of requested auction size; gate AC-01/02. Phase 2 (weeks 5–10): candidate empirical quantile allocation with asymmetric losses, ablate distributionally robust stochastic programming, freeze holdout; gate ≥10% cost reduction; fill rate noninferiority within 2pp. Phase 3 (before month 7 assumed launch): independent replay, risk and review; no deployment until approved. Risk public auction results do not reveal own awards; endogenous bids; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

@@ -1,0 +1,6 @@
+# TOOLING — Index Dispersion Hedge under Correlation-Skew Asymmetry
+B — Domestic/global quant | US equity index options | ID 16
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: numpy,scipy,cvxpy; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.correlation_skew_dispersion: contracts.py for index and constituent option bid/ask, weights, realized returns, strike/tenor, corporate actions; synchronized quotes before hedge.; baseline.py for ATM correlation hedge with constant weights; model.py for skew-slice correlation stress and constrained hedge; eval.py for ≥10% lower 95% ES with carry within 5%; no arbitrage violations; fixtures.py for non-PSD correlation and missing component quote. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Asymmetric correlation hedge and dispersion implementation.

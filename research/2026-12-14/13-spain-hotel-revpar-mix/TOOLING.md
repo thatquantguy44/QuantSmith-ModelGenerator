@@ -1,0 +1,6 @@
+# TOOLING — Spain Hotel Occupancy–Room-Rate Mix Earnings Nowcast
+B — Domestic/global quant | Spain and European hotel equities | ID 13
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: polars,statsmodels,pymc; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.spain_hotel_revpar_mix: contracts.py for INE regional/category ADR, room occupancy/RevPAR, issuer location mix, financials; use vintage published monthly after release.; baseline.py for national overnight stay growth; model.py for fixed-weight decomposition and distributed lag panel; eval.py for ≥10% lower revenue MAE; reconcile reported RevPAR where comparable; fixtures.py for zero occupancy, category reweighting with unchanged rates. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Tourism price/quantity aggregation and earnings.

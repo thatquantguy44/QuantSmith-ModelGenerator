@@ -1,0 +1,5 @@
+# ROADMAP — Spain Hotel Occupancy–Room-Rate Mix Earnings Nowcast
+B — Domestic/global quant | Spain and European hotel equities | ID 13
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect INE regional/category ADR, room occupancy/RevPAR, issuer location mix, financials; use vintage published monthly after release., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture zero occupancy, category reweighting with unchanged rates and baseline national overnight stay growth; gate AC-01/02. Phase 2 (weeks 5–10): candidate fixed-weight decomposition and distributed lag panel, ablate hierarchical region/category state-space with capacity changes, freeze holdout; gate ≥10% lower revenue MAE; reconcile reported RevPAR where comparable. Phase 3 (before month 4 assumed launch): independent replay, risk and review; no deployment until approved. Risk bed occupancy not room occupancy; changing portfolio mix; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

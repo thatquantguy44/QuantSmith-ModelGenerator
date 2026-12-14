@@ -1,0 +1,5 @@
+# ROADMAP — Supplier-Finance Adjusted Working-Capital Quality
+B — Domestic/global quant | US equities and credit | ID 11
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect filings/accession, AP, COGS, disclosed obligations and classification, cash flows; first dissemination then next session., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture obligation outside AP; amended filing arrives later and baseline reported DPO and cash flow trend; gate AC-01/02. Phase 2 (weeks 5–10): candidate evidence-backed adjustment with logistic panel, ablate partial identification and survival model for financing unwind, freeze holdout; gate ≥10% lower Brier; ≥98% extraction precision on adjudicated spans. Phase 3 (before month 4 assumed launch): independent replay, risk and review; no deployment until approved. Risk disclosure classification and accounting overlap; do not subtract unknown balances; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

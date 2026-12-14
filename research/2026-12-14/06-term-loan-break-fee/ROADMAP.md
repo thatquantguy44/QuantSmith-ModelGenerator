@@ -1,0 +1,5 @@
+# ROADMAP — Fixed-Term Securities Loan Break-Fee Pricing
+A — Securities finance | US and UK equity lending | ID 06
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect signed term, break schedule, quote date, fee and return completion histories; estimate only from contracts available at quote., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture nonbreakable term and zero-break-fee contract and baseline fixed-term premium using historical mean life; gate AC-01/02. Phase 2 (weeks 5–10): candidate competing-risk survival with contract payoff, ablate joint fee and termination hazard with real-option valuation, freeze holdout; gate ≥10% lower net contribution MAE; calibrated termination Brier. Phase 3 (before month 7 assumed launch): independent replay, risk and review; no deployment until approved. Risk termination right, recall and borrower behavior endogenous; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

@@ -1,0 +1,6 @@
+# TOOLING — Repo Collateral Substitution Right Option Premium
+A — Securities finance | US and European repo | ID 07
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: numpy,scipy,cvxpy; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.repo_substitution_right_option: contracts.py for agreement right and notice period, eligible collateral state, forward carry, substitution fee and observed quotes; freeze initial information before trade.; baseline.py for same rate for optional and nonoptional deals; model.py for scenario option value with constrained exercise; eval.py for ≥10% lower cost forecast MAE; option value≥0 under free exercise; fixtures.py for no eligible replacement and prohibited substitution. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Embedded collateral options.

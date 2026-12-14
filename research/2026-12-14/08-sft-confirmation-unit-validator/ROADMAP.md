@@ -1,0 +1,5 @@
+# ROADMAP — SFT Confirmation Unit and Quotation Semantics Validator
+A — Securities finance | US and international SFT | ID 08
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect paired confirmation fields and versioned schema plus approved convention definitions; validate at receipt before booking., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture 100 bp vs 1%; price per 100 vs per 1; haircut vs initial margin and baseline string/field equality; gate AC-01/02. Phase 2 (weeks 5–10): candidate typed units and dimensional normalization, ablate SMT equivalence plus evidence-assisted schema mapping, freeze holdout; gate 100% seeded unit error detection; ≥25% lower false breaks. Phase 3 (before month 3 assumed launch): independent replay, risk and review; no deployment until approved. Risk normalization cannot override ambiguous legal terms; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

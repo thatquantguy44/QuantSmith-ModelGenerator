@@ -1,0 +1,5 @@
+# ROADMAP — Exclusive Securities-Lending Mandate Bid Valuation
+A — Securities finance | US and European fund lending | ID 09
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Phase 0 (weeks 1–2): inspect public fund reports, mandate terms, historical loan opportunity and revenue, guarantee/fees; bid clock prior to award., confirm rights; stop on missing critical source/clock. Phase 1 (weeks 3–4): synthetic fixture zero eligible demand; owner recall stress and baseline trailing average revenue less flat buffer; gate AC-01/02. Phase 2 (weeks 5–10): candidate hierarchical cash-flow simulation, ablate distributionally robust bid cap under demand and recall shocks, freeze holdout; gate ≥10% reduction in loss-making simulated awards; participation within 5pp. Phase 3 (before month 8 assumed launch): independent replay, risk and review; no deployment until approved. Risk selection of won mandates and unknown competing bids; fail or inconclusive findings retained. Schedule illustrative, no owner assigned.

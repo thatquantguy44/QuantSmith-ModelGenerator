@@ -1,0 +1,6 @@
+# TOOLING — Repo Novation Leg-Level Exposure Transition
+A — Securities finance | US Treasury repo | ID 01
+**Design only. Implementation and empirical evaluation BLOCKED pending data access and review.**
+
+Suggested packages: duckdb,polars,z3-solver,hypothesis; exact versions, transitive dependencies and hashes to be pinned in implementation after tests. No packages installed here.
+Proposed shared adapters: qmg_core.sources.register(source_id,license), qmg_core.pit.snapshot(as_of), qmg_core.units.validate(record), qmg_core.evals.compare(paired). Domain package qmg.research.repo_novation_leg_exposure: contracts.py for leg_id, original counterparty, CCP acceptance, effective guarantee, collateral and rejection events; action before exposure report using received and effective clocks.; baseline.py for trade-level cleared flag; model.py for event-sourced leg guarantee state machine; eval.py for zero seeded premature offsets; ≥20% fewer false alerts at unchanged recall; fixtures.py for end leg accepted while start leg is not; late reversal. Separate licensed/private connectors; no credentials or vendor payloads in repo. Log numerical tolerances and memory. Reuse opportunity: Formal verification of financial exposure states.
