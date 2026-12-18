@@ -1,0 +1,2 @@
+# Validation
+Design-only batch. Generated exactly 20 numbered folders, 14 required files each and 6 batch files; validate uniqueness and nonempty content before commit, then verify PR file listing. No code, test execution, CI, actual license review, paper-level novelty or financial returns. Source pages retrieved; exact panels and as-of vintages remain unverified. Priority scores and thresholds editorial. ROI calculated from stated assumptions; no investment/trade action. Public synthetic examples and source links only. Human review required.
