@@ -1,0 +1,13 @@
+# 09 — Treasury Reopening Settlement Supply Shock to Specialness
+
+**A — Securities finance | US Treasury repo | Priority 89/100 | Proposal only**
+
+1. Source: - [Public foundation](https://www.treasurydirect.gov/auctions/when-auctions-happen/schedule-auction-reopenings/) — Reopening increases outstanding amount under existing CUSIP; auction and issue dates differ.
+   - [Public foundation](https://www.treasurydirect.gov/auctions/announcements-data-results/announcement-results-press-releases/) — Historical auction announcements/results archive; bidder categories need field verification.
+   - [Public foundation](https://www.financialresearch.gov/short-term-funding-monitor/datasets/repo/) — Preliminary 3pm ET; cleared usually one-day lag, triparty two; confidentiality suppression.
+2. Freeze decision snapshot: Future settlement calendar known at announcement; accepted amount only after result; settlement completion not assumed before issue. Validate CUSIP, announcement/result/issue timestamps, offered/accepted par, outstanding float, GC and specific repo quote.
+3. Register H1 A settlement-phase reopening model reduces five-day specialness MAE by 10% over age, tenor and lagged specialness alone. before holdout.
+4. Baseline Age/tenor fixed effects and trailing specialness; then Matched event panel with local projections; challenger Staggered event study and partial pooling only on development set.
+5. Evaluate MAE, pretrend/placebo, net spread after bid/ask and fees, run Anticipation, unscheduled reopening, simultaneous buybacks, no quote, compare same rights/feasibility and costs.
+6. Report confidence intervals, failures, Illustrative only: 24-month all-in research/engineering/data/maintenance cost $145k; launch month 7; annual net operating benefit $100k, assumption $500m hypothetical financed exposure × 2 bp net annual decision value. Benefit after direct execution frictions but before project costs. Base ROI = (annual benefit × (24−delay)/12 − cost)/cost = -2.3%; 50% realization -51.1%; zero benefit −100%; break-even annual benefit $102.4k. Not measured P&L or forecast; validate actual eligible volume, adoption, costs and overlap before approval.
+7. Reviewer approves further research or archives negative result. No automatic execution. BLOCKED for empirical validation: CUSIP repo executable quotes and float reference; Approved financing limits and realized execution costs. No entitlement, data licence, code, dependency lock, model fit, test, shadow run or production deployment verified. Synthetic fixtures may be constructed separately; no financial inference from them.

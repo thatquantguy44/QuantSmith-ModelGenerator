@@ -1,0 +1,9 @@
+# 20 — Bilateral Portfolio Position Valuation Residual and Flow Bounds
+
+**B — Domestic/global quant | Global developed/emerging equity and bond allocation | Priority 88/100 | Proposal only**
+
+## Architecture
+Raw source adapter → immutable revision ledger → domain feature/constraint builder → Raw position change and lagged position → Valuation-adjusted bounded residual panel → Hierarchical holdings return decomposition with interval uncertainty challenger → independent evaluator. Domain fields: holder_economy, issuer_economy, asset_class, position, valuation_currency, release_vintage, return proxies. Each record also carries source_id, version, observed_at, published_at, available_at, ingested_at, rights_scope, hash and units. available_at = latest of legitimate release, authorized availability and ingestion (or documented historical reconstruction); require <= decision_at. Unknown release times => exclude or conservative documented upper bound. Store append-only revisions, dead/delisted entities and rejected/failed records; never backfill future labels.
+Domain join: Use semiannual/annual observations only after IMF publication; December 2025 availability update Oct 7 2026; returns within reference window known at report publication.
+Use numpy, scipy, statsmodels, polars behind typed interfaces; batch input keyed by stable domain IDs and decision timestamp, not latest snapshot. Exclude records with uncertain rights. Output decision_id, predicted_target/interval or action proposal, eligible capacity, reason, baseline delta, cost estimate and evidence refs.
+Alternative: retain Raw position change and lagged position if candidate fails; report negative evidence, do not add complexity to rescue holdout. Key risks: Mirror double counting, FX sign, missing positions, offshore residence versus nationality. Review domain math with independent validator before collecting private records.

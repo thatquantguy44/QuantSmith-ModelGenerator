@@ -1,0 +1,6 @@
+# 01 — SFT Settlement Clock Ambiguity and False-Fail Classification
+
+**A — Securities finance | US securities finance / cross-border message feeds | Priority 97/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.settlement_clock_ambiguity.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=settlement-clock-ambiguity; decision_at ISO-8601 UTC; domain_keys and units for message_id, service, message_type, source_zone, offset, fold, local_time, business_date, received_at, finality_at, cutoff_version; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing At each receipt compare only known cutoff notices and confirmed finality messages; later extensions become new versions.
+Example future command (not executable today): python -m qmg.run --project settlement-clock-ambiguity --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and DST fold/gap, offset disagreement, Sunday funds business date, late cutoff notice. No trading API.

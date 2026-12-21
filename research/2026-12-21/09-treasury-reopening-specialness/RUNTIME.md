@@ -1,0 +1,6 @@
+# 09 — Treasury Reopening Settlement Supply Shock to Specialness
+
+**A — Securities finance | US Treasury repo | Priority 89/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.treasury_reopening_specialness.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=treasury-reopening-specialness; decision_at ISO-8601 UTC; domain_keys and units for CUSIP, announcement/result/issue timestamps, offered/accepted par, outstanding float, GC and specific repo quote; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Future settlement calendar known at announcement; accepted amount only after result; settlement completion not assumed before issue.
+Example future command (not executable today): python -m qmg.run --project treasury-reopening-specialness --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Anticipation, unscheduled reopening, simultaneous buybacks, no quote. No trading API.

@@ -1,0 +1,9 @@
+# 01 — SFT Settlement Clock Ambiguity and False-Fail Classification
+
+**A — Securities finance | US securities finance / cross-border message feeds | Priority 97/100 | Proposal only**
+
+## Architecture
+Raw source adapter → immutable revision ledger → domain feature/constraint builder → Naive local date plus fixed cutoff → Typed temporal validator with interval classification → Property-based replay with tzdb and versioned schedule automaton challenger → independent evaluator. Domain fields: message_id, service, message_type, source_zone, offset, fold, local_time, business_date, received_at, finality_at, cutoff_version. Each record also carries source_id, version, observed_at, published_at, available_at, ingested_at, rights_scope, hash and units. available_at = latest of legitimate release, authorized availability and ingestion (or documented historical reconstruction); require <= decision_at. Unknown release times => exclude or conservative documented upper bound. Store append-only revisions, dead/delisted entities and rejected/failed records; never backfill future labels.
+Domain join: At each receipt compare only known cutoff notices and confirmed finality messages; later extensions become new versions.
+Use zoneinfo, tzdata, hypothesis, pydantic behind typed interfaces; batch input keyed by stable domain IDs and decision timestamp, not latest snapshot. Exclude records with uncertain rights. Output decision_id, predicted_target/interval or action proposal, eligible capacity, reason, baseline delta, cost estimate and evidence refs.
+Alternative: retain Naive local date plus fixed cutoff if candidate fails; report negative evidence, do not add complexity to rescue holdout. Key risks: DST fold/gap, offset disagreement, Sunday funds business date, late cutoff notice. Review domain math with independent validator before collecting private records.

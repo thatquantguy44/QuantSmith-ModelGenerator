@@ -1,0 +1,6 @@
+# 13 — Japan Foreign Securities Flow Holiday and Sign Harmonization
+
+**B — Domestic/global quant | Japan FX and global rates | Priority 95/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.japan_investor_flow_holiday.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=japan-investor-flow-holiday; decision_at ISO-8601 UTC; domain_keys and units for report_date, period_start/end, transaction category, flow JPY, sign regime, holiday count, FX observations; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Weekly release after official publication, Dec 17 report available; never use later revisions or full current-week prices.
+Example future command (not executable today): python -m qmg.run --project japan-investor-flow-holiday --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Pre-2014 sign inversion, holiday shortened week, revision, investor coverage changes. No trading API.

@@ -1,0 +1,2 @@
+# Validation state
+Generation checks: exactly 20 unique numbered folders, 14 required files per folder, 6 shared Markdown files, 286 new paths, no paths outside research/2026-12-21. Economic scenarios use explicit launch delay; 50% and zero benefit cases. These are content/structure checks only. BLOCKED: empirical data rights, exact historical coverage, code, dependency locks, backtests, independent mathematical review and production approval. PR file count must be verified after commit. No automatic merge.

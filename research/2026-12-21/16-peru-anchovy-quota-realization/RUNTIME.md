@@ -1,0 +1,6 @@
+# 16 — Peru Anchovy Quota Realization and Fishmeal Feed-Cost Risk
+
+**B — Domestic/global quant | Peru fisheries / global aquaculture equities | Priority 92/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.peru_anchovy_quota_realization.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=peru-anchovy-quota-realization; decision_at ISO-8601 UTC; domain_keys and units for season, region, quota_version, closure notice time, catch tonnes, yield, fishmeal price, importer exposure; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Use original quota/closure announcements and released catches; no subsequent closure or final catch in features.
+Example future command (not executable today): python -m qmg.run --project peru-anchovy-quota-realization --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Quota change, juvenile closure, unit mismatch, missing catch not zero. No trading API.

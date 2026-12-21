@@ -1,0 +1,6 @@
+# 18 — American Option Dividend Assignment Liquidity Risk
+
+**B — Domestic/global quant | US equity options | Priority 90/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.option_dividend_assignment.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=option-dividend-assignment; decision_at ISO-8601 UTC; domain_keys and units for contract_id, style, strike, expiry, multiplier, spot, dividend announcement/version, executable quote, exercise/assignment outcome; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Dividend only after announced; option quotes before cutoff; actual assignment delivered later used only as outcome.
+Example future command (not executable today): python -m qmg.run --project option-dividend-assignment --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and European exercise style, special dividend adjustment, early exercise despite OTM, correlated assignment. No trading API.

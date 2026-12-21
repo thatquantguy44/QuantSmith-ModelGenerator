@@ -1,0 +1,6 @@
+# 17 — Canadian Grain Rail Car-Cycle Congestion and Prairie Basis
+
+**B — Domestic/global quant | Canada grain / rail equities | Priority 91/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.canada_grain_car_cycle.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=canada-grain-car-cycle; decision_at ISO-8601 UTC; domain_keys and units for crop_week, reported car cycles, cars in service or proxy, load factor, shipments, stocks, regional cash prices; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Use published weekly/monthly reports; Dec 16 week 18 release is eligible; never interpolate unpublished weeks backward.
+Example future command (not executable today): python -m qmg.run --project canada-grain-car-cycle --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Weather disruption, double-counted cars, cycle zero, crop-year rollover. No trading API.

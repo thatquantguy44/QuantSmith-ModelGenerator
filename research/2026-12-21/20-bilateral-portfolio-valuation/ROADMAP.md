@@ -1,0 +1,9 @@
+# 20 — Bilateral Portfolio Position Valuation Residual and Flow Bounds
+
+**B — Domestic/global quant | Global developed/emerging equity and bond allocation | Priority 88/100 | Proposal only**
+
+Phase 0 (weeks 1–2): validate source scope and target, Use semiannual/annual observations only after IMF publication; December 2025 availability update Oct 7 2026; returns within reference window known at report publication. Gate: obtain rights and document data clock or stop empirical track.
+Phase 1 (weeks 3–6): synthetic fixtures for Mirror double counting, FX sign, missing positions, offshore residence versus nationality; baseline Raw position change and lagged position, unit/constraint review.
+Phase 2 (weeks 7–12): implement Valuation-adjusted bounded residual panel; matched walk-forward experiments when labels approved; assess Position forecast MAE, interval coverage, aggregation reconciliation.
+Phase 3 (months 4–6): advanced challenger only if primary passes; shadow decision-only review. Go gate: Valuation-aware residual improves next-report-period external equity/debt exposure forecast MAE by 10% versus raw position changes.
+Phase 4: independent risk/operations acceptance and economic signoff; illustrative launch month 6 is scenario, not delivery commitment. Illustrative only: 24-month all-in research/engineering/data/maintenance cost $130k; launch month 6; annual net operating benefit $85k, assumption $425m hypothetical monitored international exposure × 2 bp annual decision benefit. Benefit after direct execution frictions but before project costs. Base ROI = (annual benefit × (24−delay)/12 − cost)/cost = -1.9%; 50% realization -51.0%; zero benefit −100%; break-even annual benefit $86.7k. Not measured P&L or forecast; validate actual eligible volume, adoption, costs and overlap before approval.

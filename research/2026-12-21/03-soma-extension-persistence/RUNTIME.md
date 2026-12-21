@@ -1,0 +1,6 @@
+# 03 — SOMA Loan Extension Persistence and Scarcity Duration
+
+**A — Securities finance | US Treasury securities lending | Priority 95/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.soma_extension_persistence.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=soma-extension-persistence; decision_at ISO-8601 UTC; domain_keys and units for CUSIP, operation_type, accepted_par, extension_par, extension_fee, released_at, GC/specific repo rate; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Only after operation results disseminate; exclude exercises and use licensed quotes timestamped before prediction; later labels withheld.
+Example future command (not executable today): python -m qmg.run --project soma-extension-persistence --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Exercise mixed into extensions, zero amounts, missing quotes not zero. No trading API.

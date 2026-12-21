@@ -1,0 +1,12 @@
+# 04 — Shared Settlement-Agent Concentration Stress
+
+**A — Securities finance | US cleared and bilateral repo | Priority 94/100 | Proposal only**
+
+1. Source: - [Public foundation](https://www.frbservices.org/resources/financial-services/fedwire-securities-resources/fedwire-securities-service-schedule-fedpayments-manager-securities-hours-availability/) — Fedwire publishes message-specific cutoffs and may extend them; historic extensions must be separately archived.
+   - [Public foundation](https://dtcclearning.com/products-and-services/fixed-income-clearing/clearing-fund-management-cfm.html) — FICC deposit/withdrawal/substitution interface is documented; member records are not public.
+2. Freeze decision snapshot: Agent mappings must be known and authorized before stress date; incident outcomes are labels. Validate obligation_id, confirmed_agent_id, route_share, notional, capacity, service_status, delay_label.
+3. Register H1 Improve recall of observed delayed obligations by 10 percentage points at a fixed alert budget over counterparty-only concentration, with no invented agent links. before holdout.
+4. Baseline Counterparty notional HHI; then Bipartite confirmed-dependency stress; challenger Robust flow under correlated capacity outages only on development set.
+5. Evaluate Delay recall at fixed alert rate, weighted delays, route cost, run Missing agent mapping, double-counted routes, capacity breach, compare same rights/feasibility and costs.
+6. Report confidence intervals, failures, Illustrative only: 24-month all-in research/engineering/data/maintenance cost $155k; launch month 7; annual net operating benefit $100k, assumption 400 avoided delayed obligations × $250 net processing/contingency cost/year. Benefit after direct execution frictions but before project costs. Base ROI = (annual benefit × (24−delay)/12 − cost)/cost = -8.6%; 50% realization -54.3%; zero benefit −100%; break-even annual benefit $109.4k. Not measured P&L or forecast; validate actual eligible volume, adoption, costs and overlap before approval.
+7. Reviewer approves further research or archives negative result. No automatic execution. BLOCKED for empirical validation: Public service/provider documentation, licensed reference entity data; Approved settlement route map, incident history and alternative access. No entitlement, data licence, code, dependency lock, model fit, test, shadow run or production deployment verified. Synthetic fixtures may be constructed separately; no financial inference from them.

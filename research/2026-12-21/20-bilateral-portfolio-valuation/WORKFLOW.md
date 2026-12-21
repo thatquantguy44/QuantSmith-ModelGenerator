@@ -1,0 +1,12 @@
+# 20 — Bilateral Portfolio Position Valuation Residual and Flow Bounds
+
+**B — Domestic/global quant | Global developed/emerging equity and bond allocation | Priority 88/100 | Proposal only**
+
+1. Source: - [Public foundation](https://data.imf.org/en/Datasets/PIP) — Former CPIS: bilateral portfolio positions by equity/debt type; December 2025 availability update Oct 7 2026; positions not flows.
+   - [Public foundation](https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/) — Weekly designated-investor data; Dec 17 2026 release listed; sign convention reversed from Jan 2014.
+2. Freeze decision snapshot: Use semiannual/annual observations only after IMF publication; December 2025 availability update Oct 7 2026; returns within reference window known at report publication. Validate holder_economy, issuer_economy, asset_class, position, valuation_currency, release_vintage, return proxies.
+3. Register H1 Valuation-aware residual improves next-report-period external equity/debt exposure forecast MAE by 10% versus raw position changes. before holdout.
+4. Baseline Raw position change and lagged position; then Valuation-adjusted bounded residual panel; challenger Hierarchical holdings return decomposition with interval uncertainty only on development set.
+5. Evaluate Position forecast MAE, interval coverage, aggregation reconciliation, run Mirror double counting, FX sign, missing positions, offshore residence versus nationality, compare same rights/feasibility and costs.
+6. Report confidence intervals, failures, Illustrative only: 24-month all-in research/engineering/data/maintenance cost $130k; launch month 6; annual net operating benefit $85k, assumption $425m hypothetical monitored international exposure × 2 bp annual decision benefit. Benefit after direct execution frictions but before project costs. Base ROI = (annual benefit × (24−delay)/12 − cost)/cost = -1.9%; 50% realization -51.0%; zero benefit −100%; break-even annual benefit $86.7k. Not measured P&L or forecast; validate actual eligible volume, adoption, costs and overlap before approval.
+7. Reviewer approves further research or archives negative result. No automatic execution. BLOCKED for empirical validation: Country total return indices, sovereign bond duration and FX; Approved country exposure and decision usage. No entitlement, data licence, code, dependency lock, model fit, test, shadow run or production deployment verified. Synthetic fixtures may be constructed separately; no financial inference from them.

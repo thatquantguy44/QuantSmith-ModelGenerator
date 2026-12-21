@@ -1,0 +1,6 @@
+# 06 — Cash-Collateral Reinvestment Downgrade Liquidation Policy
+
+**A — Securities finance | US agency securities lending | Priority 92/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.cash_reinvestment_downgrade.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=cash-reinvestment-downgrade; decision_at ISO-8601 UTC; domain_keys and units for holding_id, rating event, policy version, position, executable quotes, liquidity needs, approved deadline; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Rating action and rule version must be known at decision; executable bid/offer at sale, not future realized price.
+Example future command (not executable today): python -m qmg.run --project cash-reinvestment-downgrade --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Mandatory immediate sale, gap risk, no bids, unavailable exemption. No trading API.

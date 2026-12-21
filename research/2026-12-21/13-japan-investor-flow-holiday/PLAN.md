@@ -1,0 +1,9 @@
+# 13 — Japan Foreign Securities Flow Holiday and Sign Harmonization
+
+**B — Domestic/global quant | Japan FX and global rates | Priority 95/100 | Proposal only**
+
+## Architecture
+Raw source adapter → immutable revision ledger → domain feature/constraint builder → Raw weekly net flow plus lagged RV → Calendar-normalized robust regression → Hierarchical mixed-frequency investor-type model where available challenger → independent evaluator. Domain fields: report_date, period_start/end, transaction category, flow JPY, sign regime, holiday count, FX observations. Each record also carries source_id, version, observed_at, published_at, available_at, ingested_at, rights_scope, hash and units. available_at = latest of legitimate release, authorized availability and ingestion (or documented historical reconstruction); require <= decision_at. Unknown release times => exclude or conservative documented upper bound. Store append-only revisions, dead/delisted entities and rejected/failed records; never backfill future labels.
+Domain join: Weekly release after official publication, Dec 17 report available; never use later revisions or full current-week prices.
+Use polars, statsmodels, exchange-calendars behind typed interfaces; batch input keyed by stable domain IDs and decision timestamp, not latest snapshot. Exclude records with uncertain rights. Output decision_id, predicted_target/interval or action proposal, eligible capacity, reason, baseline delta, cost estimate and evidence refs.
+Alternative: retain Raw weekly net flow plus lagged RV if candidate fails; report negative evidence, do not add complexity to rescue holdout. Key risks: Pre-2014 sign inversion, holiday shortened week, revision, investor coverage changes. Review domain math with independent validator before collecting private records.

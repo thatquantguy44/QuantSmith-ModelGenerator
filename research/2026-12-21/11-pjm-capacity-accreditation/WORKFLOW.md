@@ -1,0 +1,13 @@
+# 11 — PJM Capacity Accreditation and Generator Earnings Exposure
+
+**B — Domestic/global quant | US power equities and credit | Priority 97/100 | Proposal only**
+
+1. Source: - [Public foundation](https://www.pjm.com/markets-and-operations/rpm.aspx) — Capacity auction parameters and delivery-year materials; generator-specific economics need separate evidence.
+   - [Public foundation](https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/) — December 9 announcement: 2029/30 auction closed Dec 15; results scheduled Dec 22 after 4pm ET, excluded at Dec 21 cutoff.
+   - [Public foundation](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) — Public submission and XBRL APIs; custom disclosures need evidence extraction.
+2. Freeze decision snapshot: Freeze public preauction inputs Dec 21; Dec 22 after 4pm ET scheduled result excluded. Only apply to future delivery year, never current revenue. Validate plant_id, zone, accreditation, delivery_year, auction price, commitment evidence, filing acceptance time.
+3. Register H1 Accredited-capacity scenarios improve next-year contracted capacity revenue MAE by 10% over nameplate MW × zonal price. before holdout.
+4. Baseline Nameplate MW × zonal clearing price; then Accreditation-adjusted revenue bridge; challenger Scenario optimization of performance penalties, hedges and resource retirements only on development set.
+5. Evaluate Revenue MAE, interval coverage, mapping precision>=98%, run Auction result leak, missing award, nameplate/accredited mix, double count contracts, compare same rights/feasibility and costs.
+6. Report confidence intervals, failures, Illustrative only: 24-month all-in research/engineering/data/maintenance cost $120k; launch month 4; annual net operating benefit $120k, assumption $600m hypothetical monitored utility exposure × 2 bp net annual decision value. Benefit after direct execution frictions but before project costs. Base ROI = (annual benefit × (24−delay)/12 − cost)/cost = +66.7%; 50% realization -16.7%; zero benefit −100%; break-even annual benefit $72.0k. Not measured P&L or forecast; validate actual eligible volume, adoption, costs and overlap before approval.
+7. Reviewer approves further research or archives negative result. No automatic execution. BLOCKED for empirical validation: Plant-level accreditation, price histories and security returns; Approved exposure mapping and portfolio risk limits. No entitlement, data licence, code, dependency lock, model fit, test, shadow run or production deployment verified. Synthetic fixtures may be constructed separately; no financial inference from them.
