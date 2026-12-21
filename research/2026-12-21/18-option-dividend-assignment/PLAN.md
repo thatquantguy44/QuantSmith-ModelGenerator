@@ -1,0 +1,9 @@
+# 18 — American Option Dividend Assignment Liquidity Risk
+
+**B — Domestic/global quant | US equity options | Priority 90/100 | Proposal only**
+
+## Architecture
+Raw source adapter → immutable revision ledger → domain feature/constraint builder → ITM and days-to-expiry threshold → Dividend-adjusted tree plus calibrated hazard → Hierarchical clustered assignment distribution and robust liquidity buffer challenger → independent evaluator. Domain fields: contract_id, style, strike, expiry, multiplier, spot, dividend announcement/version, executable quote, exercise/assignment outcome. Each record also carries source_id, version, observed_at, published_at, available_at, ingested_at, rights_scope, hash and units. available_at = latest of legitimate release, authorized availability and ingestion (or documented historical reconstruction); require <= decision_at. Unknown release times => exclude or conservative documented upper bound. Store append-only revisions, dead/delisted entities and rejected/failed records; never backfill future labels.
+Domain join: Dividend only after announced; option quotes before cutoff; actual assignment delivered later used only as outcome.
+Use numpy, scipy, statsmodels behind typed interfaces; batch input keyed by stable domain IDs and decision timestamp, not latest snapshot. Exclude records with uncertain rights. Output decision_id, predicted_target/interval or action proposal, eligible capacity, reason, baseline delta, cost estimate and evidence refs.
+Alternative: retain ITM and days-to-expiry threshold if candidate fails; report negative evidence, do not add complexity to rescue holdout. Key risks: European exercise style, special dividend adjustment, early exercise despite OTM, correlated assignment. Review domain math with independent validator before collecting private records.

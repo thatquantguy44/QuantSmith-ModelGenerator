@@ -1,0 +1,6 @@
+# 12 — Australian Building Approval-to-Commencement Conversion and Supplier Demand
+
+**B — Domestic/global quant | Australian equities and macro | Priority 96/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.australia_approval_conversion.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=australia-approval-conversion; decision_at ISO-8601 UTC; domain_keys and units for region, building_type, approval_count, commencements, completion_count, release_version, issuer geography; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Monthly approvals and quarterly building activity only at first release; Sep-quarter activity scheduled Jan 13 2027 excluded.
+Example future command (not executable today): python -m qmg.run --project australia-approval-conversion --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Revised approvals, inconsistent units, incomplete quarter, seasonal change. No trading API.

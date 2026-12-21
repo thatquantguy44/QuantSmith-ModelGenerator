@@ -1,0 +1,9 @@
+# 17 — Canadian Grain Rail Car-Cycle Congestion and Prairie Basis
+
+**B — Domestic/global quant | Canada grain / rail equities | Priority 91/100 | Proposal only**
+
+## Architecture
+Raw source adapter → immutable revision ledger → domain feature/constraint builder → Seasonal basis and regional inventory model → Physical throughput proxy and error correction → Queueing/state-space model with uncertain available fleet challenger → independent evaluator. Domain fields: crop_week, reported car cycles, cars in service or proxy, load factor, shipments, stocks, regional cash prices. Each record also carries source_id, version, observed_at, published_at, available_at, ingested_at, rights_scope, hash and units. available_at = latest of legitimate release, authorized availability and ingestion (or documented historical reconstruction); require <= decision_at. Unknown release times => exclude or conservative documented upper bound. Store append-only revisions, dead/delisted entities and rejected/failed records; never backfill future labels.
+Domain join: Use published weekly/monthly reports; Dec 16 week 18 release is eligible; never interpolate unpublished weeks backward.
+Use polars, statsmodels, scipy behind typed interfaces; batch input keyed by stable domain IDs and decision timestamp, not latest snapshot. Exclude records with uncertain rights. Output decision_id, predicted_target/interval or action proposal, eligible capacity, reason, baseline delta, cost estimate and evidence refs.
+Alternative: retain Seasonal basis and regional inventory model if candidate fails; report negative evidence, do not add complexity to rescue holdout. Key risks: Weather disruption, double-counted cars, cycle zero, crop-year rollover. Review domain math with independent validator before collecting private records.

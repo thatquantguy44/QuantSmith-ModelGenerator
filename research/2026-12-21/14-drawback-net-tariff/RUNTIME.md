@@ -1,0 +1,6 @@
+# 14 — US Duty Drawback Lag and Net Tariff Exposure
+
+**B — Domestic/global quant | US import/export industrial equities | Priority 94/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.drawback_net_tariff.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=drawback-net-tariff; decision_at ISO-8601 UTC; domain_keys and units for HTS code, tariff rate, import/export aggregates, issuer disclosure, eligible program, refund filing/payment evidence; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Use tariff rules effective and published by decision, original trade releases and filing acceptance; later refunds labels.
+Example future command (not executable today): python -m qmg.run --project drawback-net-tariff --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Ineligible tariff, duplicate claims, retroactive tariff revisions, export not qualifying. No trading API.

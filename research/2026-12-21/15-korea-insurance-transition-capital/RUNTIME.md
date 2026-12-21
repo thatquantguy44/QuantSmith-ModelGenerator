@@ -1,0 +1,6 @@
+# 15 — Korea Insurer K-ICS Transitional-Capital Dependence
+
+**B — Domestic/global quant | Korean insurance equities and credit | Priority 93/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.korea_insurance_transition_capital.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=korea-insurance-transition-capital; decision_at ISO-8601 UTC; domain_keys and units for insurer_id, available_capital, required_capital, relief type and amount, disclosure date, capital action; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Use Dec 10 release for Sep-end ratios only after publication; approved transition schedule frozen by vintage.
+Example future command (not executable today): python -m qmg.run --project korea-insurance-transition-capital --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Mix before/after relief, denominator zero, retroactive phase-out knowledge. No trading API.

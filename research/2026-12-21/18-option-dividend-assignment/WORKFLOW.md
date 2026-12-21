@@ -1,0 +1,12 @@
+# 18 — American Option Dividend Assignment Liquidity Risk
+
+**B — Domestic/global quant | US equity options | Priority 90/100 | Proposal only**
+
+1. Source: - [Public foundation](https://www.optionseducation.org/optionsoverview/exercising-options) — American-style contracts may be exercised before expiration; dividend and broker cutoff matter.
+   - [Public foundation](https://www.optionseducation.org/referencelibrary/faq/options-assignment) — Assignment is not deterministically inferable from moneyness; clearing and firm allocation differ.
+2. Freeze decision snapshot: Dividend only after announced; option quotes before cutoff; actual assignment delivered later used only as outcome. Validate contract_id, style, strike, expiry, multiplier, spot, dividend announcement/version, executable quote, exercise/assignment outcome.
+3. Register H1 Dividend-aware exercise hazard cuts unexpected assignment cash-flow RMSE by 10% at fixed hedge carry versus moneyness rule. before holdout.
+4. Baseline ITM and days-to-expiry threshold; then Dividend-adjusted tree plus calibrated hazard; challenger Hierarchical clustered assignment distribution and robust liquidity buffer only on development set.
+5. Evaluate Brier, cash-flow RMSE, ES breach, carry, run European exercise style, special dividend adjustment, early exercise despite OTM, correlated assignment, compare same rights/feasibility and costs.
+6. Report confidence intervals, failures, Illustrative only: 24-month all-in research/engineering/data/maintenance cost $145k; launch month 7; annual net operating benefit $100k, assumption $500m hypothetical option-related liquidity exposure × 2 bp net annual value. Benefit after direct execution frictions but before project costs. Base ROI = (annual benefit × (24−delay)/12 − cost)/cost = -2.3%; 50% realization -51.1%; zero benefit −100%; break-even annual benefit $102.4k. Not measured P&L or forecast; validate actual eligible volume, adoption, costs and overlap before approval.
+7. Reviewer approves further research or archives negative result. No automatic execution. BLOCKED for empirical validation: Historical option surfaces and dividends; Approved assignment and inventory records plus liquidity budget. No entitlement, data licence, code, dependency lock, model fit, test, shadow run or production deployment verified. Synthetic fixtures may be constructed separately; no financial inference from them.

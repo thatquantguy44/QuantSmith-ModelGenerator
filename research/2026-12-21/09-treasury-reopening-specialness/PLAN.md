@@ -1,0 +1,9 @@
+# 09 — Treasury Reopening Settlement Supply Shock to Specialness
+
+**A — Securities finance | US Treasury repo | Priority 89/100 | Proposal only**
+
+## Architecture
+Raw source adapter → immutable revision ledger → domain feature/constraint builder → Age/tenor fixed effects and trailing specialness → Matched event panel with local projections → Staggered event study and partial pooling challenger → independent evaluator. Domain fields: CUSIP, announcement/result/issue timestamps, offered/accepted par, outstanding float, GC and specific repo quote. Each record also carries source_id, version, observed_at, published_at, available_at, ingested_at, rights_scope, hash and units. available_at = latest of legitimate release, authorized availability and ingestion (or documented historical reconstruction); require <= decision_at. Unknown release times => exclude or conservative documented upper bound. Store append-only revisions, dead/delisted entities and rejected/failed records; never backfill future labels.
+Domain join: Future settlement calendar known at announcement; accepted amount only after result; settlement completion not assumed before issue.
+Use linearmodels, statsmodels, polars behind typed interfaces; batch input keyed by stable domain IDs and decision timestamp, not latest snapshot. Exclude records with uncertain rights. Output decision_id, predicted_target/interval or action proposal, eligible capacity, reason, baseline delta, cost estimate and evidence refs.
+Alternative: retain Age/tenor fixed effects and trailing specialness if candidate fails; report negative evidence, do not add complexity to rescue holdout. Key risks: Anticipation, unscheduled reopening, simultaneous buybacks, no quote. Review domain math with independent validator before collecting private records.

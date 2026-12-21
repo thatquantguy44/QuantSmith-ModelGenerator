@@ -1,0 +1,12 @@
+# 19 — Treasury Auction Bidder-Allotment Surprise and Curve Hedge
+
+**B — Domestic/global quant | US rates | Priority 89/100 | Proposal only**
+
+1. Source: - [Public foundation](https://www.treasurydirect.gov/auctions/announcements-data-results/announcement-results-press-releases/) — Historical auction announcements/results archive; bidder categories need field verification.
+   - [Public foundation](https://www.treasurydirect.gov/auctions/when-auctions-happen/schedule-auction-reopenings/) — Reopening increases outstanding amount under existing CUSIP; auction and issue dates differ.
+2. Freeze decision snapshot: At official result dissemination; when-issued reference quote strictly pre-result; execute only next feasible quote. Validate auction_id, tenor, offering, competitive category accepted amounts, result time, when-issued price, curve quotes.
+3. Register H1 Composition surprise improves next-session duration-neutral curve shock RMSE by 10% over auction tail and bid-to-cover alone. before holdout.
+4. Baseline Tail, bid-to-cover and lagged curve; then Composition residual ridge/local projection; challenger Compositional log-ratio hierarchical panel with regime changes only on development set.
+5. Evaluate RMSE, tail risk, transaction-cost-adjusted hedge error, run Noncompetitive included in denominator, classification changes, result timestamp leak, compare same rights/feasibility and costs.
+6. Report confidence intervals, failures, Illustrative only: 24-month all-in research/engineering/data/maintenance cost $125k; launch month 6; annual net operating benefit $90k, assumption $450m hypothetical eligible hedge exposure × 2 bp annual net value. Benefit after direct execution frictions but before project costs. Base ROI = (annual benefit × (24−delay)/12 − cost)/cost = +8.0%; 50% realization -46.0%; zero benefit −100%; break-even annual benefit $83.3k. Not measured P&L or forecast; validate actual eligible volume, adoption, costs and overlap before approval.
+7. Reviewer approves further research or archives negative result. No automatic execution. BLOCKED for empirical validation: When-issued quotes and intraday executable yield curves; Approved hedge constraints and costs. No entitlement, data licence, code, dependency lock, model fit, test, shadow run or production deployment verified. Synthetic fixtures may be constructed separately; no financial inference from them.

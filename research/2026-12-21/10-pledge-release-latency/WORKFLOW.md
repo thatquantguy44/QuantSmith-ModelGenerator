@@ -1,0 +1,12 @@
+# 10 — Post-Maturity Pledge Release Latency and Reuse Readiness
+
+**A — Securities finance | US collateral financing | Priority 88/100 | Proposal only**
+
+1. Source: - [Public foundation](https://dtcclearning.com/products-and-services/fixed-income-clearing/clearing-fund-management-cfm.html) — FICC deposit/withdrawal/substitution interface is documented; member records are not public.
+   - [Public foundation](https://dtcclearning.com/products-and-services/fixed-income-clearing/gsd/dvp-service/8199-dvp-repo-collateral-substitutions.html) — DVP repo collateral substitution is subject to communication and availability rules.
+2. Freeze decision snapshot: Decision at maturity/request; only final confirmations unlock inventory; late amendments update state prospectively. Validate lot_id, obligation_id, maturity_at, withdrawal_request_at, confirmation_at, restriction_status, balance.
+3. Register H1 Release-aware forecasts reduce false available inventory by 30% and weighted idle collateral value-hours by 10% at zero unauthorized allocations. before holdout.
+4. Baseline Assume maturity releases collateral; then Survival model plus hard availability state machine; challenger Semi-Markov release process with constrained preplanning only on development set.
+5. Evaluate Brier, false-ready rate, idle USD-hours, zero illegal allocations, run Maturity without release, rejected withdrawal, collateral reuse rights unclear, compare same rights/feasibility and costs.
+6. Report confidence intervals, failures, Illustrative only: 24-month all-in research/engineering/data/maintenance cost $115k; launch month 4; annual net operating benefit $100k, assumption 1,000 avoidable replacement/idle incidents × $100 net per year. Benefit after direct execution frictions but before project costs. Base ROI = (annual benefit × (24−delay)/12 − cost)/cost = +44.9%; 50% realization -27.5%; zero benefit −100%; break-even annual benefit $69.0k. Not measured P&L or forecast; validate actual eligible volume, adoption, costs and overlap before approval.
+7. Reviewer approves further research or archives negative result. No automatic execution. BLOCKED for empirical validation: Custody SLA and market carry curves; Approved custody release logs and legal rights. No entitlement, data licence, code, dependency lock, model fit, test, shadow run or production deployment verified. Synthetic fixtures may be constructed separately; no financial inference from them.

@@ -1,0 +1,6 @@
+# 20 — Bilateral Portfolio Position Valuation Residual and Flow Bounds
+
+**B — Domestic/global quant | Global developed/emerging equity and bond allocation | Priority 88/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.bilateral_portfolio_valuation.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=bilateral-portfolio-valuation; decision_at ISO-8601 UTC; domain_keys and units for holder_economy, issuer_economy, asset_class, position, valuation_currency, release_vintage, return proxies; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing Use semiannual/annual observations only after IMF publication; December 2025 availability update Oct 7 2026; returns within reference window known at report publication.
+Example future command (not executable today): python -m qmg.run --project bilateral-portfolio-valuation --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Mirror double counting, FX sign, missing positions, offshore residence versus nationality. No trading API.

@@ -1,0 +1,13 @@
+# 16 — Peru Anchovy Quota Realization and Fishmeal Feed-Cost Risk
+
+**B — Domestic/global quant | Peru fisheries / global aquaculture equities | Priority 92/100 | Proposal only**
+
+1. Source: - [Public foundation](https://www.gob.pe/institucion/produce/noticias/1373721-produce-autoriza-inicio-de-la-primera-temporada-de-pesca-de-anchoveta-con-una-cuota-de-1-91-millones-de-toneladas) — Apr 1 2026 north-central first-season allowable catch announcement; quota is not realized landings.
+   - [Public foundation](https://www.gob.pe/institucion/produce/noticias/1384773-produce-fortalece-la-sostenibilidad-de-la-anchoveta-mediante-monitoreo-en-tiempo-real-y-cierres-preventivos) — Apr 28 notice discusses adaptive temporary closures and reported landings; preserve announcement versions.
+   - [Public foundation](https://dataweb.usitc.gov/) — Public aggregate trade and tariff data; June revisions and no firm-level transactions.
+2. Freeze decision snapshot: Use original quota/closure announcements and released catches; no subsequent closure or final catch in features. Validate season, region, quota_version, closure notice time, catch tonnes, yield, fishmeal price, importer exposure.
+3. Register H1 Closure-adjusted supply forecasts improve seasonal fishmeal import-cost MAE by 10% versus quota-only baseline. before holdout.
+4. Baseline Announced quota × historical average yield; then Constrained cumulative catch state model; challenger Stochastic seasonal closure and yield model only on development set.
+5. Evaluate Supply MAE, import-cost MAE, mass-balance violations, run Quota change, juvenile closure, unit mismatch, missing catch not zero, compare same rights/feasibility and costs.
+6. Report confidence intervals, failures, Illustrative only: 24-month all-in research/engineering/data/maintenance cost $135k; launch month 7; annual net operating benefit $85k, assumption $425m hypothetical monitored feed-cost exposure × 2 bp net annual value. Benefit after direct execution frictions but before project costs. Base ROI = (annual benefit × (24−delay)/12 − cost)/cost = -10.8%; 50% realization -55.4%; zero benefit −100%; break-even annual benefit $95.3k. Not measured P&L or forecast; validate actual eligible volume, adoption, costs and overlap before approval.
+7. Reviewer approves further research or archives negative result. No automatic execution. BLOCKED for empirical validation: Fishmeal spot/contracts and feed company consumption; Approved commodity hedging constraints/exposures. No entitlement, data licence, code, dependency lock, model fit, test, shadow run or production deployment verified. Synthetic fixtures may be constructed separately; no financial inference from them.

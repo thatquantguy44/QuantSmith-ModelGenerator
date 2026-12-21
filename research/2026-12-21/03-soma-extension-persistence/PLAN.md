@@ -1,0 +1,9 @@
+# 03 — SOMA Loan Extension Persistence and Scarcity Duration
+
+**A — Securities finance | US Treasury securities lending | Priority 95/100 | Proposal only**
+
+## Architecture
+Raw source adapter → immutable revision ledger → domain feature/constraint builder → Lagged specialness and ordinary auction demand → Panel quantile regression with extension share → Hierarchical duration-state model with interval-censored episodes challenger → independent evaluator. Domain fields: CUSIP, operation_type, accepted_par, extension_par, extension_fee, released_at, GC/specific repo rate. Each record also carries source_id, version, observed_at, published_at, available_at, ingested_at, rights_scope, hash and units. available_at = latest of legitimate release, authorized availability and ingestion (or documented historical reconstruction); require <= decision_at. Unknown release times => exclude or conservative documented upper bound. Store append-only revisions, dead/delisted entities and rejected/failed records; never backfill future labels.
+Domain join: Only after operation results disseminate; exclude exercises and use licensed quotes timestamped before prediction; later labels withheld.
+Use polars, statsmodels, scipy behind typed interfaces; batch input keyed by stable domain IDs and decision timestamp, not latest snapshot. Exclude records with uncertain rights. Output decision_id, predicted_target/interval or action proposal, eligible capacity, reason, baseline delta, cost estimate and evidence refs.
+Alternative: retain Lagged specialness and ordinary auction demand if candidate fails; report negative evidence, do not add complexity to rescue holdout. Key risks: Exercise mixed into extensions, zero amounts, missing quotes not zero. Review domain math with independent validator before collecting private records.

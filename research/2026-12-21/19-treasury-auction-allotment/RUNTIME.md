@@ -1,0 +1,6 @@
+# 19 — Treasury Auction Bidder-Allotment Surprise and Curve Hedge
+
+**B — Domestic/global quant | US rates | Priority 89/100 | Proposal only**
+
+Proposed modules (not implemented): qmg.projects.treasury_auction_allotment.adapter, features, baseline, candidate, evaluate; qmg_core.pit, sources, economics, evidence. Input config: project=treasury-auction-allotment; decision_at ISO-8601 UTC; domain_keys and units for auction_id, tenor, offering, competitive category accepted amounts, result time, when-issued price, curve quotes; source_manifest, horizon, train_end, validation_end, holdout_end, seed, cost_config, rights_scope=approved. Timing At official result dissemination; when-issued reference quote strictly pre-result; execute only next feasible quote.
+Example future command (not executable today): python -m qmg.run --project treasury-auction-allotment --config approved.yaml --mode shadow. Outputs run_manifest.json, prediction_or_action_proposals.parquet, evaluation.json and abstentions.jsonl, kept in approved environment. Hard-fail unauthorized fields, missing clocks, invalid constraints and Noncompetitive included in denominator, classification changes, result timestamp leak. No trading API.
