@@ -1,0 +1,8 @@
+# 10 — SFT leverage disclosure measurement-basis normalization
+
+Category: A — Securities finance | Geography: Global bank balance sheets
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (Pillar 3 LR2, accounting reconciliation, reporting basis and public release timestamps) -> rights and as-of check (quarterly after actual publication; no backfill of changed basis) -> hypothesis (98% basis extraction precision; 20% fewer adjudicated false rank changes; no invented daily exposure) -> independent baseline (rank raw disclosed SFT exposure ratios) -> candidate (evidence-backed basis classification and matched panel) -> negative fixtures (quarter-end switches to averaging; unchanged economics with changed convention) -> locked evaluation -> economics -> review. Any missing availability or mixing jurisdictions, retroactive reporting bases, missing banks triggers quarantine. Compare partially identified comparable rankings only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.

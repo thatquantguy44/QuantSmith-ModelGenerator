@@ -1,0 +1,8 @@
+# 05 — Dual-class equity relative borrow scarcity
+
+Category: A — Securities finance | Geography: US equity lending
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Phase 0 (weeks 1–2 proposed): confirm historical share classes, rights, prices, lending fees and short interest vintages and clock (after recorded fee/price availability before next session); stop if no lawful historical sample or credible label. Phase 1 (weeks 3–5): synthetic nonfungible classes; issuer conversion announced after decision, independent baseline lagged rights-adjusted price gap and liquidity, immutable vintages. Gate: no constraint or temporal failure. Phase 2: paired fixed-effects regression, then hierarchical panel with class-specific supply shocks only if increment justified; target 10% lower five-day gap MAE; sign stability in issuer holdout; no causal claim without exogenous supply. Phase 3: shadow and independent economics review; assumed launch after 7 months, not a commitment. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Stop if rights unavailable, no reliable labels, or break-even economics not supported. No deployment approval.

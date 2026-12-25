@@ -1,0 +1,8 @@
+# 05 — Dual-class equity relative borrow scarcity
+
+Category: A — Securities finance | Geography: US equity lending
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (historical share classes, rights, prices, lending fees and short interest vintages) -> rights and as-of check (after recorded fee/price availability before next session) -> hypothesis (10% lower five-day gap MAE; sign stability in issuer holdout; no causal claim without exogenous supply) -> independent baseline (lagged rights-adjusted price gap and liquidity) -> candidate (paired fixed-effects regression) -> negative fixtures (nonfungible classes; issuer conversion announced after decision) -> locked evaluation -> economics -> review. Any missing availability or merger class conversion, current-only share class universe, short interest as borrow volume triggers quarantine. Compare hierarchical panel with class-specific supply shocks only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.

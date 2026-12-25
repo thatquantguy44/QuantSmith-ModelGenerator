@@ -1,0 +1,7 @@
+# 16 — US closing auction imbalance-aware execution allocation
+
+Category: B — Domestic/global quant | Geography: US equities microstructure
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_closing_auction_allocation: adapter.py for timestamped imbalance messages, quotes, closing auction prints, fees, eligible order outcomes; features.py for min_x E[C_pre(Q-x)+C_cross(x)+k unfilled] + lambda ES(loss); Q signed order size, x auction allocation same sign with |x|<=|Q|, participation and deadlines enforced; model impact and fill separately.; baseline.py for fixed percentage auction allocation; candidate.py for constrained quantile impact model; eval.py for 5% lower all-in implementation shortfall; fill noninferiority within 2pp, no cutoff breaches; fixtures.py for late message, halt, no auction fill. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = only messages known before venue-specific submission cutoff; no final cross price as feature. Proposed future command (NOT implemented): python -m research_closing_auction_allocation evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

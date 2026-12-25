@@ -1,0 +1,7 @@
+# 18 — US gas takeaway network binding capacity
+
+Category: B — Domestic/global quant | Geography: US commodities
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_us_gas_takeaway_network: adapter.py for EIA pipeline vintages, in-service dates, production, demand, regional prices, outage and firm capacity where licensed; features.py for min_f sum_e c_e f_e + sum_n p_n u_n; flow conservation A f+s+u=d, 0<=f_e<=K_e effective capacity, u>=0 unmet demand; dual node price gap proxy, not executable quote.; baseline.py for production and seasonal price history; candidate.py for min-cost network flow plus residual regression; eval.py for 10% lower basis MAE; mass balance and capacity constraints always pass; fixtures.py for announced but not commissioned segment; outage; disconnected node. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = daily/weekly after published operational status; forecast next-week Waha basis. Proposed future command (NOT implemented): python -m research_us_gas_takeaway_network evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

@@ -1,0 +1,7 @@
+# 17 — Korean won 24-hour session price discovery
+
+Category: B — Domestic/global quant | Geography: Korea FX
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_korea_fx_session_reform: adapter.py for BOK reform notices, synchronized spot/NDF quotes and fees, calendar, macro releases; features.py for delta p_on,t=alpha(p_off,t-1-p_on,t-1-basis_t)+sum beta_k delta p_t-k+e; p synchronized log spot-equivalent quotes, basis adjusts NDF maturity/carry; only executable overlapping sessions; no cross-venue parity assumption.; baseline.py for fixed local-session hedge timing; candidate.py for session-specific error-correction model; eval.py for 10% lower out-of-sample hedge slippage RMSE at comparable fill and size; placebo reform dates; fixtures.py for holiday session, zero depth, noncomparable NDF maturity. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = timestamp by receipt, decide at pre-specified overlapping windows; regime dates frozen. Proposed future command (NOT implemented): python -m research_korea_fx_session_reform evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

@@ -1,0 +1,8 @@
+# 16 — US closing auction imbalance-aware execution allocation
+
+Category: B — Domestic/global quant | Geography: US equities microstructure
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (timestamped imbalance messages, quotes, closing auction prints, fees, eligible order outcomes) -> rights and as-of check (only messages known before venue-specific submission cutoff; no final cross price as feature) -> hypothesis (5% lower all-in implementation shortfall; fill noninferiority within 2pp, no cutoff breaches) -> independent baseline (fixed percentage auction allocation) -> candidate (constrained quantile impact model) -> negative fixtures (late message, halt, no auction fill) -> locked evaluation -> economics -> review. Any missing availability or future imbalance updates, assuming own order has no impact, selection of filled orders triggers quarantine. Compare offline policy evaluation with conservative fill bounds only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.

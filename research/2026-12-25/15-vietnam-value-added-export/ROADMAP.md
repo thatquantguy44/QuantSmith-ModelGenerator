@@ -1,0 +1,8 @@
+# 15 — Vietnam domestic value-added export exposure
+
+Category: B — Domestic/global quant | Geography: Vietnam/Asian macro and equities
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Phase 0 (weeks 1–2 proposed): confirm OECD TiVA vintages, Vietnam sector exports and production, FX and issuer geography and clock (after monthly exports with latest published TiVA only; quarterly output forecast); stop if no lawful historical sample or credible label. Phase 1 (weeks 3–5): synthetic gross exports rise with lower domestic share; missing sector mapping, independent baseline gross export growth, immutable vintages. Gate: no constraint or temporal failure. Phase 2: fixed-vintage value-added weighted export panel, then state-space bounds for changing input mix only if increment justified; target 10% lower industrial value-added growth MAE; sensitivity to stale weights. Phase 3: shadow and independent economics review; assumed launch after 7 months, not a commitment. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Stop if rights unavailable, no reliable labels, or break-even economics not supported. No deployment approval.

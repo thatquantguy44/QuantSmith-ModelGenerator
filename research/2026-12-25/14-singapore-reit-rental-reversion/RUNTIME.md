@@ -1,0 +1,7 @@
+# 14 — Singapore REIT lease-expiry rental reversion
+
+Category: B — Domestic/global quant | Geography: Singapore real estate equities
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_singapore_reit_rental_reversion: adapter.py for SGX quarterly lease expiry schedules, rent reversion, occupancy, property type and NOI; features.py for Delta NOI=sum_b A_b p_b (r_new,b-r_old,b)(1-d_b) - incentives - incremental expenses; A expiring area, p renewal/reletting probability, d downtime fraction, r annual rent per area; 0<=p,d<=1.; baseline.py for lagged NOI and current occupancy; candidate.py for lease-cohort cash-flow bridge; eval.py for 10% lower next-year NOI MAE; >=98% evidence mapping precision; fixtures.py for zero expiry despite higher spot rents; vacancy and incentives. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = after issuer announcement; next four quarters forecast. Proposed future command (NOT implemented): python -m research_singapore_reit_rental_reversion evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

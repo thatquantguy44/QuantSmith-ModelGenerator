@@ -1,0 +1,8 @@
+# 07 — Repo benchmark same-day revision reconciliation
+
+Category: A — Securities finance | Geography: US floating repo
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (initial/revised benchmark timestamps, contract fixing policy, principal and accrual days) -> rights and as-of check (first publication then authorized revision window; replay as-of invoice cutoff) -> hypothesis (100% seeded prohibited revisions detected; 20% lower verified adjustment costs) -> independent baseline (overwrite fixing with latest observation) -> candidate (bitemporal decimal rate revision ledger) -> negative fixtures (revision after cutoff; contract first-fixing-only; duplicate revision event) -> locked evaluation -> economics -> review. Any missing availability or final-vintage overwrite, missing original snapshots, revisions after invoice lock triggers quarantine. Compare versioned policy automaton with independent replay only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.

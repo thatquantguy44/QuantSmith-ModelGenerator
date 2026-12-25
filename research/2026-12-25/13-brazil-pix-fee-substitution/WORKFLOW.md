@@ -1,0 +1,8 @@
+# 13 — Brazil Pix payment substitution and bank fee income
+
+Category: B — Domestic/global quant | Geography: Brazil financial equities
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (BCB Pix transactions, traditional payment volume, bank fee segment filings, bank customer counts) -> rights and as-of check (monthly/quarterly after actual release, predict next-quarter comparable fee income) -> hypothesis (10% lower fee-income MAE; causal language only with credible exogeneity and placebo tests) -> independent baseline (lagged fee growth and economic activity) -> candidate (fixed-effects exposure panel) -> negative fixtures (Pix increases while total payments grow; unknown bank exposure) -> locked evaluation -> economics -> review. Any missing availability or national totals assigned to firms, missing baseline payment categories, survivorship triggers quarantine. Compare staggered adoption/shift-share design with pretrends only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.

@@ -1,0 +1,7 @@
+# 07 — Repo benchmark same-day revision reconciliation
+
+Category: A — Securities finance | Geography: US floating repo
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_repo_fixing_revision_ledger: adapter.py for initial/revised benchmark timestamps, contract fixing policy, principal and accrual days; features.py for Delta A=sum_d N_d alpha_d (r_final,d-r_used,d) 1{contract permits revision}; N principal, alpha year fraction, r versioned rate; final selection follows contract and timestamp, not always latest.; baseline.py for overwrite fixing with latest observation; candidate.py for bitemporal decimal rate revision ledger; eval.py for 100% seeded prohibited revisions detected; 20% lower verified adjustment costs; fixtures.py for revision after cutoff; contract first-fixing-only; duplicate revision event. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = first publication then authorized revision window; replay as-of invoice cutoff. Proposed future command (NOT implemented): python -m research_repo_fixing_revision_ledger evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

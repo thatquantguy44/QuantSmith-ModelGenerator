@@ -1,0 +1,8 @@
+# 14 — Singapore REIT lease-expiry rental reversion
+
+Category: B — Domestic/global quant | Geography: Singapore real estate equities
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Phase 0 (weeks 1–2 proposed): confirm SGX quarterly lease expiry schedules, rent reversion, occupancy, property type and NOI and clock (after issuer announcement; next four quarters forecast); stop if no lawful historical sample or credible label. Phase 1 (weeks 3–5): synthetic zero expiry despite higher spot rents; vacancy and incentives, independent baseline lagged NOI and current occupancy, immutable vintages. Gate: no constraint or temporal failure. Phase 2: lease-cohort cash-flow bridge, then hierarchical competing-risk renewal and vacancy model only if increment justified; target 10% lower next-year NOI MAE; >=98% evidence mapping precision. Phase 3: shadow and independent economics review; assumed launch after 5 months, not a commitment. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Stop if rights unavailable, no reliable labels, or break-even economics not supported. No deployment approval.

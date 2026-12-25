@@ -1,0 +1,8 @@
+# 17 — Korean won 24-hour session price discovery
+
+Category: B — Domestic/global quant | Geography: Korea FX
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (BOK reform notices, synchronized spot/NDF quotes and fees, calendar, macro releases) -> rights and as-of check (timestamp by receipt, decide at pre-specified overlapping windows; regime dates frozen) -> hypothesis (10% lower out-of-sample hedge slippage RMSE at comparable fill and size; placebo reform dates) -> independent baseline (fixed local-session hedge timing) -> candidate (session-specific error-correction model) -> negative fixtures (holiday session, zero depth, noncomparable NDF maturity) -> locked evaluation -> economics -> review. Any missing availability or asynchronous stale quotes, future session returns, simultaneous reforms triggers quarantine. Compare regime-switching price discovery with matched control currencies only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.
