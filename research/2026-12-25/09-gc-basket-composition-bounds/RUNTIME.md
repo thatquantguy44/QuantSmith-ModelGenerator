@@ -1,0 +1,7 @@
+# 09 — General-collateral basket latent composition bounds
+
+Category: A — Securities finance | Geography: European sovereign GC repo
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_gc_basket_composition_bounds: adapter.py for versioned basket eligibility, public sovereign terms, yields, verified concentration caps, aggregate basket volume; features.py for min/max sum_i w_i d_i subject w_i>=0, sum w=1, w_i<=cap_i if verified, i in approved basket; d_i duration or stressed loss per unit; absent caps use broad simplex.; baseline.py for equal-weight basket duration; candidate.py for linear-program exposure bounds; eval.py for 90%+ interval coverage on labeled holdout and 10% better interval score than broad simplex; abstain if no coverage evidence; fixtures.py for all collateral on one eligible bond; no caps; missing basket rule. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = at basket quote or stress review; use effective published basket rules. Proposed future command (NOT implemented): python -m research_gc_basket_composition_bounds evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

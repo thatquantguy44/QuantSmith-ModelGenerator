@@ -1,0 +1,7 @@
+# 15 — Vietnam domestic value-added export exposure
+
+Category: B — Domestic/global quant | Geography: Vietnam/Asian macro and equities
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_vietnam_value_added_export: adapter.py for OECD TiVA vintages, Vietnam sector exports and production, FX and issuer geography; features.py for DVA_t=sum_s e_st theta_s,v; e sector gross exports, theta latest then-known domestic value-added share in [0,1]; scenario intervals for stale theta; no firm-level inference from country shares.; baseline.py for gross export growth; candidate.py for fixed-vintage value-added weighted export panel; eval.py for 10% lower industrial value-added growth MAE; sensitivity to stale weights; fixtures.py for gross exports rise with lower domestic share; missing sector mapping. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = after monthly exports with latest published TiVA only; quarterly output forecast. Proposed future command (NOT implemented): python -m research_vietnam_value_added_export evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

@@ -1,0 +1,7 @@
+# 13 — Brazil Pix payment substitution and bank fee income
+
+Category: B — Domestic/global quant | Geography: Brazil financial equities
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_brazil_pix_fee_substitution: adapter.py for BCB Pix transactions, traditional payment volume, bank fee segment filings, bank customer counts; features.py for fee_it=alpha_i+beta exposure_i0*PixShare_t+gamma X_it+e; exposure fixed pre-period, PixShare comparable transaction share, X rate, activity and bank mix; fees normalized by active customers where disclosed.; baseline.py for lagged fee growth and economic activity; candidate.py for fixed-effects exposure panel; eval.py for 10% lower fee-income MAE; causal language only with credible exogeneity and placebo tests; fixtures.py for Pix increases while total payments grow; unknown bank exposure. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = monthly/quarterly after actual release, predict next-quarter comparable fee income. Proposed future command (NOT implemented): python -m research_brazil_pix_fee_substitution evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

@@ -1,0 +1,7 @@
+# 02 — TIPS collateral index-ratio convention replay
+
+Category: A — Securities finance | Geography: US Treasury collateral
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_tips_collateral_index_replay: adapter.py for CUSIP, ratio schedule/vintage, clean price, accrual convention, haircut, independent reference mark; features.py for V=q I (P+AI)/100 × (1-h); q original par, I published index ratio, P and AI unadjusted price and accrual per 100, h approved haircut. Reject adjusted inputs or unsupported convention; sum V>=required coverage.; baseline.py for nominal face value mark; candidate.py for typed decimal TIPS valuation adapter; eval.py for 100% seeded ratio errors; 25% fewer adjudicated false alerts; cent reconciliation; fixtures.py for I=1.25 and adjusted price input; deflation ratio below 1. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = before margin calculation; known future ratio only if already published. Proposed future command (NOT implemented): python -m research_tips_collateral_index_replay evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

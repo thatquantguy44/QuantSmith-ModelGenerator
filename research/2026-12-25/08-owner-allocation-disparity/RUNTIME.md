@@ -1,0 +1,7 @@
+# 08 — Beneficial-owner lending allocation disparity audit
+
+Category: A — Securities finance | Geography: US/global agency lending
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_owner_allocation_disparity: adapter.py for eligible owner inventory snapshot, request quantities, approved allocation policy, execution and fee outcomes; features.py for min_x sum_i |x_i/T_i - a_i| subject sum x=D, 0<=x_i<=available_i, mandate and indivisible lot constraints; T eligible opportunity size, a approved allocation target, D eligible demand; omit zero denominators.; baseline.py for approved FIFO or current documented rule; candidate.py for constrained allocation disparity audit; eval.py for 20% lower unexplained allocation disparity without reducing net contribution >2%; zero mandate violations; fixtures.py for owner ineligible despite supply; ties; odd lots. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = before award; replay eligibility and opportunity at decision. Proposed future command (NOT implemented): python -m research_owner_allocation_disparity evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

@@ -1,0 +1,8 @@
+# 19 — Norway petroleum fiscal FX conversion and NOK hedging
+
+Category: B — Domestic/global quant | Geography: Norway FX/global macro
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (Norges Bank monthly announcements and historical daily conversion schedule, FX quotes, oil and rates) -> rights and as-of check (at 10:00 Oslo last business day announcement or later; next eligible execution window) -> hypothesis (10% lower next-week hedge RMSE net spread; no attribution to intervention without identification) -> independent baseline (oil/rates/FX autoregression) -> candidate (announcement surprise regression) -> negative fixtures (unchanged announcement; month-end holiday; negative amount) -> locked evaluation -> economics -> review. Any missing availability or using next-month announcement early, sign inversion, inferred actual intraday order timing triggers quarantine. Compare state-dependent local projections with placebo dates only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.

@@ -1,0 +1,8 @@
+# 01 — Cleared repo adoption versus genuine migration
+
+Category: A — Securities finance | Geography: US Treasury repo
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (ISDA-Actrix monthly cleared ADV; harmonized OFR total and uncleared turnover, venue coverage and counting basis) -> rights and as-of check (monthly after actual report publication; predict next-month cleared share) -> hypothesis (10% lower next-month share MAE; 90% synthetic migration-bound coverage; do not identify participants) -> independent baseline (trailing cleared share) -> candidate (interval accounting + constrained panel) -> negative fixtures (No migration with identical observed turnover increase; incompatible gross/net definitions) -> locked evaluation -> economics -> review. Any missing availability or double-counted matched legs; inconsistent ADV denominators; unknown entry triggers quarantine. Compare optimal transport bounds with entry/exit scenarios only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.

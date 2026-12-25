@@ -1,0 +1,7 @@
+# 19 — Norway petroleum fiscal FX conversion and NOK hedging
+
+Category: B — Domestic/global quant | Geography: Norway FX/global macro
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_norway_government_fx: adapter.py for Norges Bank monthly announcements and historical daily conversion schedule, FX quotes, oil and rates; features.py for r_NOK,t+h=alpha+beta (F_t-E_{t-1}F_t)/ADV_t+gamma X_t+e; F signed announced daily conversion, ADV matched market turnover or omit normalization, X oil, rates, broad USD; use actual quote times.; baseline.py for oil/rates/FX autoregression; candidate.py for announcement surprise regression; eval.py for 10% lower next-week hedge RMSE net spread; no attribution to intervention without identification; fixtures.py for unchanged announcement; month-end holiday; negative amount. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = at 10:00 Oslo last business day announcement or later; next eligible execution window. Proposed future command (NOT implemented): python -m research_norway_government_fx evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

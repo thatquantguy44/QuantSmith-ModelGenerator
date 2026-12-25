@@ -1,0 +1,8 @@
+# 11 — Corporate interest-rate swap-adjusted debt exposure
+
+Category: B — Domestic/global quant | Geography: US equities and credit
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (debt and swap footnotes, benchmark, maturities, notional, cash interest expense, filing accession) -> rights and as-of check (after filing dissemination; next quarter forecast) -> hypothesis (10% lower next-quarter interest-expense MAE; >=98% evidence precision) -> independent baseline (reported floating debt share) -> candidate (evidence-backed reset-bucket bridge plus panel regression) -> negative fixtures (receive-fixed vs pay-fixed sign reversal; missing benchmark; expired swap) -> locked evaluation -> economics -> review. Any missing availability or notional mistaken for fair value, hedges expire, current restated filings triggers quarantine. Compare partial identification of missing swap schedules and scenario cash-flow model only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.

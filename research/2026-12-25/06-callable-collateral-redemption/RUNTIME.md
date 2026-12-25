@@ -1,0 +1,7 @@
+# 06 — Callable bond collateral early-redemption risk
+
+Category: A — Securities finance | Geography: US/Asian corporate repo collateral
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_callable_collateral_redemption: adapter.py for call schedules, notice timestamps, bond prices, eligible inventory, scenario issuer call probability; features.py for min_x sum_s p_s [k_s x_s + penalty max(0,R-V_s)] + carry(x); V_s surviving eligible collateral after scenario call, R coverage, x authorized replacement schedule; never count unconfirmed cash as collateral.; baseline.py for final maturity only; candidate.py for discrete-time call hazard plus scenario buffer; eval.py for 10% lower simulated coverage-shortfall expected shortfall at equal carry; no seeded breaches; fixtures.py for callable but not called; notice cancelled; ineligible cash. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = daily before collateral decision; confirmed calls only after notice. Proposed future command (NOT implemented): python -m research_callable_collateral_redemption evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

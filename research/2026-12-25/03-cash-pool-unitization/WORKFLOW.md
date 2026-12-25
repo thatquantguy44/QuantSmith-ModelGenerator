@@ -1,0 +1,8 @@
+# 03 — Cash collateral reinvestment pool unitization dilution
+
+Category: A — Securities finance | Geography: US securities lending
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (pool holdings, approved NAV marks, participant subscriptions/redemptions, cash accrual and fees) -> rights and as-of check (at authorized dealing cutoff, before allocating units; freeze NAV version) -> hypothesis (100% seeded wealth transfers found; 20% lower reconciliation expense; zero unexplained units) -> independent baseline (allocate return by end-of-day cash balance) -> candidate (decimal unit ledger with cash flow timing) -> negative fixtures (same-day contribution at stale NAV; negative redemption exceeding units) -> locked evaluation -> economics -> review. Any missing availability or backdated subscriptions, corrected NAV, treating unavailable pool marks as known triggers quarantine. Compare uncertainty bounds on stale NAV + event replay only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.

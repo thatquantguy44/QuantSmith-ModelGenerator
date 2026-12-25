@@ -1,0 +1,8 @@
+# 06 — Callable bond collateral early-redemption risk
+
+Category: A — Securities finance | Geography: US/Asian corporate repo collateral
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Data (call schedules, notice timestamps, bond prices, eligible inventory, scenario issuer call probability) -> rights and as-of check (daily before collateral decision; confirmed calls only after notice) -> hypothesis (10% lower simulated coverage-shortfall expected shortfall at equal carry; no seeded breaches) -> independent baseline (final maturity only) -> candidate (discrete-time call hazard plus scenario buffer) -> negative fixtures (callable but not called; notice cancelled; ineligible cash) -> locked evaluation -> economics -> review. Any missing availability or using actual call date early, survivor-only bond master, confusion of notice and redemption triggers quarantine. Compare robust survival-driven replacement optimization only on development fold, then use a fresh holdout if selection changes. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+Output: signed research report and manifest, no automated execution.

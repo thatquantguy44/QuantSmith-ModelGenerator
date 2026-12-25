@@ -1,0 +1,8 @@
+# 17 — Korean won 24-hour session price discovery
+
+Category: B — Domestic/global quant | Geography: Korea FX
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Primary comparison: fixed local-session hedge timing versus session-specific error-correction model; acceptance 10% lower out-of-sample hedge slippage RMSE at comparable fill and size; placebo reform dates. Report metric units, sample count, coverage, abstention, paired loss difference and confidence interval; for deterministic validation report exact mismatches and seeded detection recall. Negative fixtures: holiday session, zero depth, noncomparable NDF maturity; separately inject future vintage and delisted/terminated entity, confirm no leakage or survivor exclusion. Stress asynchronous stale quotes, future session returns, simultaneous reforms, missingness and cost assumptions; test economic viability at 50% benefit and twice assumed marginal friction. Independent reviewer must reproduce baseline and candidate on locked holdout. For statistical comparisons use paired time-block bootstrap, require point estimate meeting target and 95% interval excluding no improvement; correct across 20 preregistered primary hypotheses (Holm). If insufficient power, report inconclusive and stop rather than optimize thresholds. For deterministic tests require all hard invariants, mutation tests and exact expected synthetic outputs. Shadow mode only for at least 30 eligible sessions or two publication cycles, longer if rare events; no automatic trades.
+No-go on any hard violation, unverified access, unreliable labels, negative economics at approved scale, or failure of primary gate. No tests run.

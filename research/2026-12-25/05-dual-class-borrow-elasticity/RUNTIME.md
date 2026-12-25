@@ -1,0 +1,7 @@
+# 05 — Dual-class equity relative borrow scarcity
+
+Category: A — Securities finance | Geography: US equity lending
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_dual_class_borrow_elasticity: adapter.py for historical share classes, rights, prices, lending fees and short interest vintages; features.py for g_it=log(P_A/P_B)-v_it; g_{t+5}=alpha+beta(f_A-f_B)_t+gamma X_t+e; v is predetermined rights/ratio adjustment, f annual fees, X liquidity and voting-event controls; no cross-class delivery unless authorized.; baseline.py for lagged rights-adjusted price gap and liquidity; candidate.py for paired fixed-effects regression; eval.py for 10% lower five-day gap MAE; sign stability in issuer holdout; no causal claim without exogenous supply; fixtures.py for nonfungible classes; issuer conversion announced after decision. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = after recorded fee/price availability before next session. Proposed future command (NOT implemented): python -m research_dual_class_borrow_elasticity evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.

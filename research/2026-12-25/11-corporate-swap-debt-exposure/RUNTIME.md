@@ -1,0 +1,7 @@
+# 11 — Corporate interest-rate swap-adjusted debt exposure
+
+Category: B — Domestic/global quant | Geography: US equities and credit
+
+Status: research design only; executable implementation and empirical validation **BLOCKED** pending rights, vintage and label checks.
+
+Proposed module research_corporate_swap_debt_exposure: adapter.py for debt and swap footnotes, benchmark, maturities, notional, cash interest expense, filing accession; features.py for E_b=D_float,b+S_receive_fixed,b-S_pay_fixed,b; D and S are compatible benchmark reset notionals in bucket b; sign convention verified, no double count; scenario interest change=sum E_b delta r_b yearfraction.; baseline.py for reported floating debt share; candidate.py for evidence-backed reset-bucket bridge plus panel regression; eval.py for 10% lower next-quarter interest-expense MAE; >=98% evidence precision; fixtures.py for receive-fixed vs pay-fixed sign reversal; missing benchmark; expired swap. Shared qmg_core.pit, rights, economics and evidence contracts. Config fields: as_of_utc, source_manifest, universe, decision_clock, train_end, holdout_start, seed, costs, limits, output_dir; decision clock = after filing dissemination; next quarter forecast. Proposed future command (NOT implemented): python -m research_corporate_swap_debt_exposure evaluate --config config.synthetic.yaml --read-only. Exit nonzero on missing rights, invalid time or constraint violation; export metrics.json and manifest.json, no raw private records. BLOCKED: module, config, CLI and tests not implemented.
