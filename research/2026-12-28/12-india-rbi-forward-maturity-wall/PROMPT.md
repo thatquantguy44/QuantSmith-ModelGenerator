@@ -1,0 +1,7 @@
+# India RBI forward FX maturity-wall and hedge risk
+
+Q27-12 | B — Domestic & Global Markets | India INR and local rates
+
+Reusable prompt (parameters: `{decision_at}`, `{horizon}`, `{source_manifest}`, `{risk_limits}`, `{cost_model}`, `{holdout_ids}`):
+
+Act as a read-only India INR and local rates quantitative researcher. Investigate Spot FX intervention alone omits outstanding forward commitments; test whether near-term maturity mix improves currency liquidity risk forecasts. Use z_t=(S_short,<=1m - S_long,<=1m)/max(reserves_t,epsilon); Q_tau(|r_INR,t+h|)=a+b*z_t+c*X_t; S USD forward sale/purchase stocks (positive magnitudes), reserves in USD, r INR return; do not equate net forward stock with imminent cash settlement. Evaluate Lagged INR volatility, spot intervention and rates against Release-aligned quantile panel/time-series model; challenge with State-space maturity roll-down with unknown new trades bounded only if preregistered. Respect At monthly bulletin publication, not reference month-end; daily hold-last-vintage features. and guard against Intervention endogeneity, revised data and sign/maturity mismatches. Run the negative fixture A large long forward position must reverse the signed pressure measure, not be treated as sale. Report evidence IDs, mathematical assumptions, primary metric and gate (10% lower one-month tail pinball loss; cost-adjusted hedge RMSE improvement without higher gross exposure.), net economics, uncertainty and explicit BLOCKED fields. Never trade, claim legal permission, invent data or publish restricted records.

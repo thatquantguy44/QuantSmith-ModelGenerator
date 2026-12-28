@@ -1,0 +1,9 @@
+# Split-rating collateral eligibility transition
+
+Q27-07 | A — Securities Finance | US/EU corporate bond collateral
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require Public filings and aggregate repo context; no validated multi-agency historical rating series. and access path for Timestamped rating announcements, bond prices, eligibility feeds. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Current approved composite rating only; negative fixture Two agencies disagree and mandate uses lower rating; engine must obey mandate not average. must pass before candidate.
+Phase 2 (weeks 7–12): Ordered rating transition model with disagreement features; evaluate on frozen decisions. Go gate 10% lower stressed forced-substitution cost at comparable carry; zero seeded eligibility breaches.
+Phase 3 (months 4–7): optional Multi-agency correlated transition scenarios and robust replacement allocation, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 7 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

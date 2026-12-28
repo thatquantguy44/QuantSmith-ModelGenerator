@@ -1,0 +1,5 @@
+# Repo margin dispute undisputed-portion payment policy
+
+Q27-03 | A — Securities Finance | US and European bilateral repo
+
+Proposed packages: simpy / scipy / decimal; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `repo_undisputed_margin_partial.ingest(manifest, cutoff)` -> typed records; `repo_undisputed_margin_partial.decide(records, risk_limits)` -> recommendation/abstention; `repo_undisputed_margin_partial.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Reference valuations and payment charges; permissioned Call versions, approved undisputed amounts, settlement confirmations and agreement-specific deadlines excluded from public repo. Synthetic fixture: A revised call arrives after a partial payment; only residual authorized payment is permitted. CLI example in RUNTIME is proposed, not installed.

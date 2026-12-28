@@ -1,0 +1,9 @@
+# Treasury futures cheapest-to-deliver switch-aware DV01 hedge
+
+Q27-16 | B — Domestic & Global Markets | US rates futures and bond portfolios
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require CME publishes conversion factors, Treasury security metadata; synchronized cash/futures execution quotes required. and access path for Executable bond/futures quotes, carry/financing curve and margin assumptions. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Current CTD DV01 hedge; negative fixture Scenario shifts CTD to different duration; single-bond assumption must fail fixture. must pass before candidate.
+Phase 2 (weeks 7–12): Scenario CTD selection and integer hedge sizing; evaluate on frozen decisions. Go gate 10% lower hedge P&L RMSE at comparable cost and margin; zero position cap breaches.
+Phase 3 (months 4–7): optional Robust multi-key-rate hedge across delivery option regimes, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 7 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

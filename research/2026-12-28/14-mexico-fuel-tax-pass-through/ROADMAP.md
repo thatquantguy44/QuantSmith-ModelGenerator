@@ -1,0 +1,9 @@
+# Mexico fuel excise stimulus and inflation pass-through
+
+Q27-14 | B — Domestic & Global Markets | Mexico macro, local inflation-linked rates and FX
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require Official decree for Dec 5–11 confirms grade-specific stimulus and rates; full vintage archive and CPI inputs still to assemble. and access path for Local inflation swap/bond executable quotes, wholesale fuel series if licensed. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Oil/FX and lagged headline inflation; negative fixture Diesel stimulus must not be applied to gasoline or wrong effective week. must pass before candidate.
+Phase 2 (weeks 7–12): Distributed lag by fuel grade and region; evaluate on frozen decisions. Go gate 10% lower next-month fuel CPI RMSE; causal pass-through only with credible instruments/pretrends.
+Phase 3 (months 4–5): optional State-dependent local projections with policy response endogeneity checks, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 5 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

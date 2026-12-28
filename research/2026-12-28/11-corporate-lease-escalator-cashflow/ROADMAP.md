@@ -1,0 +1,9 @@
+# US operating-lease CPI escalator exposure
+
+Q27-11 | B — Domestic & Global Markets | US retail and logistics equities/credit
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require EDGAR filings available; clause granularity and issuer coverage uncertain, XBRL alone insufficient. and access path for Issuer estimates and historical equity/credit prices. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Lagged rent expense and headline CPI; negative fixture Fixed rent with no CPI clause must not be labeled floating; unknown cap returns interval. must pass before candidate.
+Phase 2 (weeks 7–12): Evidence-backed lease cohort cash-flow bridge; evaluate on frozen decisions. Go gate 10% lower next-year rent cash-flow MAE at >=60% issuer coverage; 98% clause extraction precision.
+Phase 3 (months 4–4): optional Partial-ID hierarchical panel with reset and cap/floor uncertainty, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 4 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

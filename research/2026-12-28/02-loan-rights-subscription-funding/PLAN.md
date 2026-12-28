@@ -1,0 +1,11 @@
+# Loaned-share rights subscription funding optimizer
+
+Q27-02 | A — Securities Finance | US equities / transferable and nontransferable rights
+
+## Architecture and contract
+Adapter loan_rights_subscription_funding.ingest maps Public terms and DTC workflow do not establish borrower obligations or owner elections. into timestamped records; separate licensed adapter for Corporate action feed, rights quotes and settlement fees; permissioned Approved elections, contract rights, actual rights and cash balances stays outside the public project. Define typed schema raw(source_id, entity_id, observed_at, published_at, available_at, version, field, value, unit, rights, hash), decisions(decision_id, decision_at, entity_id, eligible_set_hash), outcomes(decision_id, outcome_at, label, unit, adjudication_version). Domain feature adapter builds only the inputs named in: max sum_s p_s [x(P_s-K)+z R_s]-costs; b*x+z<=Q; K*x<=C; x,z integer nonnegative, x shares subscribed, b rights/share, z rights sold, Q confirmed rights, K subscription price, C approved funding, R_s right sale value, P_s resulting share value. Only owner-authorized actions; uncertain oversubscription not available.
+
+Store observed_at, published_at, ingested_at, available_at=max(published_at, ingested_at), source_id, version, entity_id, units, rights and content hash. Require available_at <= decision_at; keep raw vintages immutable; unknown timestamps/units/rights block features. Fit transformations only on training. Preserve delisted, rejected, failed and withdrawn observations where legally permitted. No restricted or internal records in this public repository.
+Clock: After announcement version and owner instruction are received, before applicable rights cutoff; later allotment excluded.
+Implement baseline Manual exercise/sale workflow using announced deadline first, then Integer allocation with rights and cash conservation. Challenger Scenario model with oversubscription uncertainty and late delivery risk only after simple model survives holdout; otherwise stop. Domain-specific failure: Nontransferable rights and oversubscription rejected when not explicitly approved.
+Data acquisition, schema validation and real runtime remain BLOCKED.

@@ -1,0 +1,5 @@
+# India RBI forward FX maturity-wall and hedge risk
+
+Q27-12 | B — Domestic & Global Markets | India INR and local rates
+
+Proposed packages: statsmodels / scikit-learn / polars; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `india_rbi_forward_maturity_wall.ingest(manifest, cutoff)` -> typed records; `india_rbi_forward_maturity_wall.decide(records, risk_limits)` -> recommendation/abstention; `india_rbi_forward_maturity_wall.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Timestamped INR spot/forward executable spreads and volatility; permissioned Approved hedge book optional for shadow allocation excluded from public repo. Synthetic fixture: A large long forward position must reverse the signed pressure measure, not be treated as sale. CLI example in RUNTIME is proposed, not installed.

@@ -1,0 +1,5 @@
+# Taiwan export orders production-location bridge
+
+Q27-15 | B — Domestic & Global Markets | Taiwan macro and Asian electronics equities
+
+Proposed packages: polars / statsmodels / scipy; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `taiwan_export_order_production_geography.ingest(manifest, cutoff)` -> typed records; `taiwan_export_order_production_geography.decide(records, risk_limits)` -> recommendation/abstention; `taiwan_export_order_production_geography.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Issuer segment revenue and historical equity returns; permissioned Optional approved exposure for risk decisions excluded from public repo. Synthetic fixture: A new production share cannot be applied to prior decision vintages. CLI example in RUNTIME is proposed, not installed.

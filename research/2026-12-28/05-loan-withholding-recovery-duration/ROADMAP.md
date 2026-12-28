@@ -1,0 +1,9 @@
+# Securities-loan withholding recovery cash duration
+
+Q27-05 | A — Securities Finance | US-source distributions / cross-border owners
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require IRS guidance describes substitute payments and withholding; no refund eligibility or timing for any specific owner. and access path for Tax event reference feed and official FX marks. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Rank by gross withheld amount; negative fixture Unverified treaty documentation must return abstention, even if historical recovery is high. must pass before candidate.
+Phase 2 (weeks 7–12): Competing-risk recovery timing and evidence-based priority; evaluate on frozen decisions. Go gate 10% more verified recovered PV per review hour at equal staffing; zero seeded ineligible claims recommended.
+Phase 3 (months 4–6): optional Robust interval recovery with administrative censoring and tax review, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 6 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

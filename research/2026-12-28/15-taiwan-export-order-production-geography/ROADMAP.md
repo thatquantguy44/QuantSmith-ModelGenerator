@@ -1,0 +1,9 @@
+# Taiwan export orders production-location bridge
+
+Q27-15 | B — Domestic & Global Markets | Taiwan macro and Asian electronics equities
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require MOEA annual survey reports production geography; monthly sector order and output history still to collect. and access path for Issuer segment revenue and historical equity returns. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Aggregate export orders growth; negative fixture A new production share cannot be applied to prior decision vintages. must pass before candidate.
+Phase 2 (weeks 7–12): Frozen-vintage production-location weighted orders; evaluate on frozen decisions. Go gate 10% lower three-month industrial production RMSE versus raw orders; sector holdout stability.
+Phase 3 (months 4–5): optional Hierarchical measurement-error model with bounds on changing production shares, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 5 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

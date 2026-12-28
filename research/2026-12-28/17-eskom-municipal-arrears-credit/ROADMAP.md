@@ -1,0 +1,9 @@
+# South Africa municipal arrears-to-sovereign contingent risk
+
+Q27-17 | B — Domestic & Global Markets | South Africa utility credit and sovereign rates
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require Government Dec 14 announcement reports arrears at September 30; not guarantee calls or municipal-level payment history. and access path for Eskom and sovereign executable bond spreads, issuer financial history. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Lagged Eskom debt and sovereign spread; negative fixture Debt relief writeoff changes arrears but produces no immediate cash receipt. must pass before candidate.
+Phase 2 (weeks 7–12): Evidence-backed arrears bridge and scenario cash deficit; evaluate on frozen decisions. Go gate 10% lower next-report liquidity shortfall MAE; no unsupported guarantee recognition; sparse labels inconclusive.
+Phase 3 (months 4–6): optional Hierarchical municipal collection transition and partial-ID guarantee draw, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 6 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

@@ -1,0 +1,9 @@
+# Money-fund repo maturity-headroom pricing
+
+Q27-01 | A — Securities Finance | US government money funds / Treasury repo
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require N-MFP monthly snapshots and rule text; no contemporaneous fund orders or executable quotes. and access path for Tenor-specific executable repo quotes and asset liquidity classes. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Highest eligible net yield with static buffer; negative fixture A demand repo notice period differs from economic expected holding period; invalid classification must block allocation. must pass before candidate.
+Phase 2 (weeks 7–12): Linear program with dual prices for separate WAM/WAL and liquidity limits; evaluate on frozen decisions. Go gate 5% lower modeled opportunity cost at equal liquidity; zero rule/mandate violations in replay and stress.
+Phase 3 (months 4–5): optional Scenario optimization under redemption and future rate uncertainty, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 5 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

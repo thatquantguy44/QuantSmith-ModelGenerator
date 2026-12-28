@@ -1,0 +1,5 @@
+# South Africa municipal arrears-to-sovereign contingent risk
+
+Q27-17 | B — Domestic & Global Markets | South Africa utility credit and sovereign rates
+
+Proposed packages: statsmodels / polars / scipy; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `eskom_municipal_arrears_credit.ingest(manifest, cutoff)` -> typed records; `eskom_municipal_arrears_credit.decide(records, risk_limits)` -> recommendation/abstention; `eskom_municipal_arrears_credit.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Eskom and sovereign executable bond spreads, issuer financial history; permissioned Optional approved credit exposures and guarantee terms excluded from public repo. Synthetic fixture: Debt relief writeoff changes arrears but produces no immediate cash receipt. CLI example in RUNTIME is proposed, not installed.

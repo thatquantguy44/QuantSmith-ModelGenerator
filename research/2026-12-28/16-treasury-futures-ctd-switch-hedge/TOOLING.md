@@ -1,0 +1,5 @@
+# Treasury futures cheapest-to-deliver switch-aware DV01 hedge
+
+Q27-16 | B — Domestic & Global Markets | US rates futures and bond portfolios
+
+Proposed packages: numpy / scipy / cvxpy; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `treasury_futures_ctd_switch_hedge.ingest(manifest, cutoff)` -> typed records; `treasury_futures_ctd_switch_hedge.decide(records, risk_limits)` -> recommendation/abstention; `treasury_futures_ctd_switch_hedge.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Executable bond/futures quotes, carry/financing curve and margin assumptions; permissioned Approved bond risk exposure and hedge limits excluded from public repo. Synthetic fixture: Scenario shifts CTD to different duration; single-bond assumption must fail fixture. CLI example in RUNTIME is proposed, not installed.
