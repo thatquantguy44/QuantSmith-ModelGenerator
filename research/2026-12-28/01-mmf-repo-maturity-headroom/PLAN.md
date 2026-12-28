@@ -1,0 +1,11 @@
+# Money-fund repo maturity-headroom pricing
+
+Q27-01 | A — Securities Finance | US government money funds / Treasury repo
+
+## Architecture and contract
+Adapter mmf_repo_maturity_headroom.ingest maps N-MFP monthly snapshots and rule text; no contemporaneous fund orders or executable quotes. into timestamped records; separate licensed adapter for Tenor-specific executable repo quotes and asset liquidity classes; permissioned Authorized cash forecast, fund mandate, holdings and approved classification stays outside the public project. Define typed schema raw(source_id, entity_id, observed_at, published_at, available_at, version, field, value, unit, rights, hash), decisions(decision_id, decision_at, entity_id, eligible_set_hash), outcomes(decision_id, outcome_at, label, unit, adjudication_version). Domain feature adapter builds only the inputs named in: max sum_j x_j r_j d_j/365 - costs; sum x_j = cash; sum x_j m_j + existing WAM numerator <= WAM_limit*A; impose analogous WAL and daily/weekly liquidity inequalities. x_j cash, r_j annual yield, d_j actual accrual days, m_j rule-specific maturity days, A total assets. Existing holdings and liquidity classifications are fixed at decision; no legal limit inferred.
+
+Store observed_at, published_at, ingested_at, available_at=max(published_at, ingested_at), source_id, version, entity_id, units, rights and content hash. Require available_at <= decision_at; keep raw vintages immutable; unknown timestamps/units/rights block features. Fit transformations only on training. Preserve delisted, rejected, failed and withdrawn observations where legally permitted. No restricted or internal records in this public repository.
+Clock: At each quote decision; holdings effective and ingested by cutoff; N-MFP only after public dissemination, not month-end.
+Implement baseline Highest eligible net yield with static buffer first, then Linear program with dual prices for separate WAM/WAL and liquidity limits. Challenger Scenario optimization under redemption and future rate uncertainty only after simple model survives holdout; otherwise stop. Domain-specific failure: A demand repo notice period differs from economic expected holding period; invalid classification must block allocation.
+Data acquisition, schema validation and real runtime remain BLOCKED.

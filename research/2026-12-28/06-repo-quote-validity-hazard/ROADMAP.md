@@ -1,0 +1,9 @@
+# Repo firm-quote validity and execution timing
+
+Q27-06 | A — Securities Finance | US Treasury repo RFQ
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require Aggregate repo rates are context only, not RFQ histories or executable offers. and access path for Timestamped executable quotes where licensed. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Lowest displayed eligible rate at decision; negative fixture Quote canceled before decision must be excluded even if price remains in screen cache. must pass before candidate.
+Phase 2 (weeks 7–12): Competing-risk quote expiration/rejection survival; evaluate on frozen decisions. Go gate 5% lower all-in execution cost at fill noninferiority within 2 percentage points; no invalid quote selections.
+Phase 3 (months 4–7): optional Conservative policy evaluation with logged propensities and market regimes, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 7 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

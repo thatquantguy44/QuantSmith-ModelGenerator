@@ -1,0 +1,5 @@
+# VIX settlement SOQ versus opening-index hedge basis
+
+Q27-19 | B — Domestic & Global Markets | US volatility derivatives
+
+Proposed packages: numpy / statsmodels / scipy; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `vix_soq_opening_basis.ingest(manifest, cutoff)` -> typed records; `vix_soq_opening_basis.decide(records, risk_limits)` -> recommendation/abstention; `vix_soq_opening_basis.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Timestamped SPX options, VIX futures, auction order and opening quote histories; permissioned Approved hedge exposure and order limits for shadow validation excluded from public repo. Synthetic fixture: A delayed opening option may not have a pre-auction executable price; abstain instead of forward fill. CLI example in RUNTIME is proposed, not installed.

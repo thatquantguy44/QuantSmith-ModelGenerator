@@ -1,0 +1,5 @@
+# Indonesia biodiesel mandate palm oil exportable surplus
+
+Q27-20 | B — Domestic & Global Markets | Indonesia / Malaysian palm oil, global edible-oil and commodity FX risk
+
+Proposed packages: scipy / polars / statsmodels; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `indonesia_biodiesel_export_wedge.ingest(manifest, cutoff)` -> typed records; `indonesia_biodiesel_export_wedge.decide(records, risk_limits)` -> recommendation/abstention; `indonesia_biodiesel_export_wedge.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Executable palm/soy oil futures, freight and FX prices; permissioned Optional approved commodity hedge limits excluded from public repo. Synthetic fixture: Mandate is 50% but realized blend lower: model must not force announced demand. CLI example in RUNTIME is proposed, not installed.

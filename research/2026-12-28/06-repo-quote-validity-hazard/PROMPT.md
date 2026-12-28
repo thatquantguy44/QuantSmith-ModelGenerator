@@ -1,0 +1,7 @@
+# Repo firm-quote validity and execution timing
+
+Q27-06 | A — Securities Finance | US Treasury repo RFQ
+
+Reusable prompt (parameters: `{decision_at}`, `{horizon}`, `{source_manifest}`, `{risk_limits}`, `{cost_model}`, `{holdout_ids}`):
+
+Act as a read-only US Treasury repo RFQ quantitative researcher. Investigate A displayed attractive rate may expire before execution; estimate probability of executable acceptance and select quote timing within authorized rules. Use min_j E[C_j*I(fill)+(C_alt+penalty)*I(no fill)]; P(fill|age,size,tenor,market) via survival; C dollars for same notional/horizon, age measured from actual quote receipt; size <= firm quote size, current validity required. Evaluate Lowest displayed eligible rate at decision against Competing-risk quote expiration/rejection survival; challenge with Conservative policy evaluation with logged propensities and market regimes only if preregistered. Respect At RFQ decision before quote expires; do not use eventual execution status as feature. and guard against Selection of accepted quotes only, unobserved dealer responses and stale indicative quotes. Run the negative fixture Quote canceled before decision must be excluded even if price remains in screen cache. Report evidence IDs, mathematical assumptions, primary metric and gate (5% lower all-in execution cost at fill noninferiority within 2 percentage points; no invalid quote selections.), net economics, uncertainty and explicit BLOCKED fields. Never trade, claim legal permission, invent data or publish restricted records.

@@ -1,0 +1,9 @@
+# India RBI forward FX maturity-wall and hedge risk
+
+Q27-12 | B — Domestic & Global Markets | India INR and local rates
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require RBI describes monthly outstanding forward maturity buckets; actual execution/roll dates unavailable. and access path for Timestamped INR spot/forward executable spreads and volatility. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Lagged INR volatility, spot intervention and rates; negative fixture A large long forward position must reverse the signed pressure measure, not be treated as sale. must pass before candidate.
+Phase 2 (weeks 7–12): Release-aligned quantile panel/time-series model; evaluate on frozen decisions. Go gate 10% lower one-month tail pinball loss; cost-adjusted hedge RMSE improvement without higher gross exposure.
+Phase 3 (months 4–5): optional State-space maturity roll-down with unknown new trades bounded, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 5 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

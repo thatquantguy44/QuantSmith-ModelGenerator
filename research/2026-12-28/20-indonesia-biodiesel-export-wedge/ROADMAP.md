@@ -1,0 +1,9 @@
+# Indonesia biodiesel mandate palm oil exportable surplus
+
+Q27-20 | B — Domestic & Global Markets | Indonesia / Malaysian palm oil, global edible-oil and commodity FX risk
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require USDA Aug 5 2026 GAIN report describes B50 and forecasts domestic use; forecast is not realized demand. and access path for Executable palm/soy oil futures, freight and FX prices. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Seasonal production and export growth; negative fixture Mandate is 50% but realized blend lower: model must not force announced demand. must pass before candidate.
+Phase 2 (weeks 7–12): Vintage material-balance scenario model; evaluate on frozen decisions. Go gate 10% lower quarterly export-volume MAE and 10% lower spread MAE if licensed; physical balance zero violations.
+Phase 3 (months 4–6): optional Stochastic policy compliance, subsidy and substitution model, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 6 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

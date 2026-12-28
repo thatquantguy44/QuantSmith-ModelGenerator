@@ -1,0 +1,5 @@
+# Agent-versus-principal stock-loan capacity route
+
+Q27-04 | A — Securities Finance | US securities lending
+
+Proposed packages: cvxpy / scipy / pydantic; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `agency_principal_capacity_route.ingest(manifest, cutoff)` -> typed records; `agency_principal_capacity_route.decide(records, risk_limits)` -> recommendation/abstention; `agency_principal_capacity_route.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Executable loan quotes and market financing marks; permissioned Approved role and principal mapping, capacity, indemnity terms, risk limits excluded from public repo. Synthetic fixture: Agent intermediary and two disclosed principals have different approved capacity; cannot pool absent authorization. CLI example in RUNTIME is proposed, not installed.

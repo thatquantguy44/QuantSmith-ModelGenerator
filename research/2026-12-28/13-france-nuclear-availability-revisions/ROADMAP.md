@@ -1,0 +1,9 @@
+# French nuclear availability revision and power hedge
+
+Q27-13 | B — Domestic & Global Markets | France and adjacent European power markets
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require RTE public generation is verified; archival timestamped planned availability messages remain an acquisition gate. and access path for Forward power quotes, outage announcement archive if licensed, fuel/CO2 curves. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Seasonal spread plus lagged actual nuclear generation; negative fixture An outage extension announced after decision cannot alter earlier forecast. must pass before candidate.
+Phase 2 (weeks 7–12): Release-aligned availability revision local projections; evaluate on frozen decisions. Go gate 10% lower forward spread MAE on held-out winters; 5% lower hedge RMSE after spreads.
+Phase 3 (months 4–7): optional Scenario dispatch with correlated outage durations and load uncertainty, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 7 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

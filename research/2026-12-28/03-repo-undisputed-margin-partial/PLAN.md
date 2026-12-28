@@ -1,0 +1,11 @@
+# Repo margin dispute undisputed-portion payment policy
+
+Q27-03 | A — Securities Finance | US and European bilateral repo
+
+## Architecture and contract
+Adapter repo_undisputed_margin_partial.ingest maps Policy report is general margin background, not a repo contractual rule; public aggregates omit disputes. into timestamped records; separate licensed adapter for Reference valuations and payment charges; permissioned Call versions, approved undisputed amounts, settlement confirmations and agreement-specific deadlines stays outside the public project. Define typed schema raw(source_id, entity_id, observed_at, published_at, available_at, version, field, value, unit, rights, hash), decisions(decision_id, decision_at, entity_id, eligible_set_hash), outcomes(decision_id, outcome_at, label, unit, adjudication_version). Domain feature adapter builds only the inputs named in: min sum_t (k_t y_t + p_t U_t + c_t z_t); U_t=max(0,M_t-sum_{u<=t} y_u); 0<=sum y<=authorized cumulative obligation; y cash transfers, M independently confirmed amount due, U uncovered due, z transfer count, k funding cost, p exposure penalty. Disputed incremental amount only after authorized resolution; mandatory deadlines hard.
+
+Store observed_at, published_at, ingested_at, available_at=max(published_at, ingested_at), source_id, version, entity_id, units, rights and content hash. Require available_at <= decision_at; keep raw vintages immutable; unknown timestamps/units/rights block features. Fit transformations only on training. Preserve delisted, rejected, failed and withdrawn observations where legally permitted. No restricted or internal records in this public repository.
+Clock: At receipt of each authorized call or resolution event; payment initiation is not confirmation.
+Implement baseline All-or-nothing dispute workflow first, then Event-sourced constrained payment scheduler. Challenger Robust stochastic resolution-time optimization with idempotent transfer keys only after simple model survives holdout; otherwise stop. Domain-specific failure: A revised call arrives after a partial payment; only residual authorized payment is permitted.
+Data acquisition, schema validation and real runtime remain BLOCKED.

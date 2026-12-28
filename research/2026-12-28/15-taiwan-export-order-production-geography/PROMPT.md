@@ -1,0 +1,7 @@
+# Taiwan export orders production-location bridge
+
+Q27-15 | B — Domestic & Global Markets | Taiwan macro and Asian electronics equities
+
+Reusable prompt (parameters: `{decision_at}`, `{horizon}`, `{source_manifest}`, `{risk_limits}`, `{cost_model}`, `{holdout_ids}`):
+
+Act as a read-only Taiwan macro and Asian electronics equities quantitative researcher. Investigate Export orders received by domestic firms can be fulfilled offshore; distinguish local production demand from overseas order growth. Use D_t=sum_s O_s,t*w_s,v; O product-sector order value, w latest published domestic production share in [0,1]; foreign component O-D. Predict industrial output growth with distributed lags; no firm allocation from aggregate shares. Evaluate Aggregate export orders growth against Frozen-vintage production-location weighted orders; challenge with Hierarchical measurement-error model with bounds on changing production shares only if preregistered. Respect Use survey only after June 30 2026 publication or earlier respective vintage; monthly orders at actual release. and guard against Backfilling new annual weights, selection of surviving manufacturers, orders canceled. Run the negative fixture A new production share cannot be applied to prior decision vintages. Report evidence IDs, mathematical assumptions, primary metric and gate (10% lower three-month industrial production RMSE versus raw orders; sector holdout stability.), net economics, uncertainty and explicit BLOCKED fields. Never trade, claim legal permission, invent data or publish restricted records.

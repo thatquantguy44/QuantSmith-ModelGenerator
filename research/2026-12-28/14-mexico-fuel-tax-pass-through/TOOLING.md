@@ -1,0 +1,5 @@
+# Mexico fuel excise stimulus and inflation pass-through
+
+Q27-14 | B — Domestic & Global Markets | Mexico macro, local inflation-linked rates and FX
+
+Proposed packages: statsmodels / polars / scipy; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `mexico_fuel_tax_pass_through.ingest(manifest, cutoff)` -> typed records; `mexico_fuel_tax_pass_through.decide(records, risk_limits)` -> recommendation/abstention; `mexico_fuel_tax_pass_through.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Local inflation swap/bond executable quotes, wholesale fuel series if licensed; permissioned Optional approved inflation hedge limits excluded from public repo. Synthetic fixture: Diesel stimulus must not be applied to gasoline or wrong effective week. CLI example in RUNTIME is proposed, not installed.

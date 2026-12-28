@@ -1,0 +1,9 @@
+# Repo margin dispute undisputed-portion payment policy
+
+Q27-03 | A — Securities Finance | US and European bilateral repo
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require Policy report is general margin background, not a repo contractual rule; public aggregates omit disputes. and access path for Reference valuations and payment charges. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and All-or-nothing dispute workflow; negative fixture A revised call arrives after a partial payment; only residual authorized payment is permitted. must pass before candidate.
+Phase 2 (weeks 7–12): Event-sourced constrained payment scheduler; evaluate on frozen decisions. Go gate 15% lower overdue undisputed dollar-hours; zero seeded duplicate/unauthorized payments; no missed hard deadlines.
+Phase 3 (months 4–5): optional Robust stochastic resolution-time optimization with idempotent transfer keys, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 5 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

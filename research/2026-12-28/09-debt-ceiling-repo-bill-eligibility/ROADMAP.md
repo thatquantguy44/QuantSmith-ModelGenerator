@@ -1,0 +1,9 @@
+# Debt-ceiling bill maturity collateral substitution premium
+
+Q27-09 | A — Securities Finance | US Treasury bill repo / money markets
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require Auction metadata and aggregate repo rates; Fed 2017 paper studies cash bill yields, not proposed repo acceptance effect. and access path for Issue-level repo rates, timestamped eligible collateral lists. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and GC rate and residual maturity; negative fixture A bill maturity inside later revised window but outside then-known window must not be relabeled. must pass before candidate.
+Phase 2 (weeks 7–12): Matched bill panel with date fixed effects; evaluate on frozen decisions. Go gate 10% lower issue-spread MAE in held-out debt-limit episode; otherwise inconclusive, no causal claim without pretrend/placebo support.
+Phase 3 (months 4–8): optional Partial-ID event study with X-date intervals and episode holdouts, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 8 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

@@ -1,0 +1,5 @@
+# French nuclear availability revision and power hedge
+
+Q27-13 | B — Domestic & Global Markets | France and adjacent European power markets
+
+Proposed packages: statsmodels / scipy / xarray; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `france_nuclear_availability_revisions.ingest(manifest, cutoff)` -> typed records; `france_nuclear_availability_revisions.decide(records, risk_limits)` -> recommendation/abstention; `france_nuclear_availability_revisions.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Forward power quotes, outage announcement archive if licensed, fuel/CO2 curves; permissioned Optional approved utility hedge exposure excluded from public repo. Synthetic fixture: An outage extension announced after decision cannot alter earlier forecast. CLI example in RUNTIME is proposed, not installed.

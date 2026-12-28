@@ -1,0 +1,5 @@
+# Repo firm-quote validity and execution timing
+
+Q27-06 | A — Securities Finance | US Treasury repo RFQ
+
+Proposed packages: lifelines / scikit-learn / polars; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `repo_quote_validity_hazard.ingest(manifest, cutoff)` -> typed records; `repo_quote_validity_hazard.decide(records, risk_limits)` -> recommendation/abstention; `repo_quote_validity_hazard.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Timestamped executable quotes where licensed; permissioned Firm/indicative flags, quote lifecycle, accept/reject and approved workflow logs excluded from public repo. Synthetic fixture: Quote canceled before decision must be excluded even if price remains in screen cache. CLI example in RUNTIME is proposed, not installed.

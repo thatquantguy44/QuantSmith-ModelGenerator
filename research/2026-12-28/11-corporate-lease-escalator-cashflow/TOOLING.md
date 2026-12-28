@@ -1,0 +1,5 @@
+# US operating-lease CPI escalator exposure
+
+Q27-11 | B — Domestic & Global Markets | US retail and logistics equities/credit
+
+Proposed packages: polars / statsmodels / pydantic; shared Polars/Arrow for typed tables, DuckDB for as-of audit, Pydantic for contracts, pytest/Hypothesis for tests. No dependency versions are asserted installed. Lock plan: select Python 3.11 environment, resolve compatible exact transitive versions and hashes in a separate lockfile, audit licenses/CVEs, archive lock hash with run, independently reproduce before execution. Domain adapter `corporate_lease_escalator_cashflow.ingest(manifest, cutoff)` -> typed records; `corporate_lease_escalator_cashflow.decide(records, risk_limits)` -> recommendation/abstention; `corporate_lease_escalator_cashflow.evaluate(decisions, outcomes)` -> paired loss and violations. Inputs: Issuer estimates and historical equity/credit prices; permissioned Optional approved portfolio exposure for shadow decisions excluded from public repo. Synthetic fixture: Fixed rent with no CPI clause must not be labeled floating; unknown cap returns interval. CLI example in RUNTIME is proposed, not installed.

@@ -1,0 +1,9 @@
+# Agent-versus-principal stock-loan capacity route
+
+Q27-04 | A — Securities Finance | US securities lending
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require FINRA role disclosure guidance and public filings provide context, not permission or actual role economics. and access path for Executable loan quotes and market financing marks. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Highest approved fee; negative fixture Agent intermediary and two disclosed principals have different approved capacity; cannot pool absent authorization. must pass before candidate.
+Phase 2 (weeks 7–12): Role-aware constrained contribution frontier; evaluate on frozen decisions. Go gate 5% higher net contribution at equal approved risk budget; all seeded capacity/role breaches rejected.
+Phase 3 (months 4–7): optional Distributionally robust routing with role-specific legal exposure scenarios, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 7 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.

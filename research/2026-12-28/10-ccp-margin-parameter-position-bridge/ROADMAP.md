@@ -1,0 +1,9 @@
+# Cleared SFT margin parameter-versus-position change attribution
+
+Q27-10 | A — Securities Finance | US/EU cleared securities financing
+
+Phase 0 (weeks 1–2, proposed): source rights, coverage, sample power; require BIS transparency policy and public repo aggregates; not access to CCP calculator parameters. and access path for Authorized margin calculator access and market data. Stop if unavailable or economics unsupported.
+Phase 1 (weeks 3–6): synthetic adapter and Explain change using notional change only; negative fixture If old model executable unavailable, label residual rather than invent old valuation. must pass before candidate.
+Phase 2 (weeks 7–12): Two-factor symmetric attribution and versioned margin adapter; evaluate on frozen decisions. Go gate Exact attribution on supported synthetic cases, 10% lower margin-change MAE and 20% fewer unexplained review dollars.
+Phase 3 (months 4–7): optional Multi-factor Shapley bridge with bounded residuals and stress simulation, only if baseline advantage survives. Freeze baseline, primary metric and threshold before seeing holdout. Use chronological expanding training, validation and untouched final test; purge overlapping label windows, cluster or time-block bootstrap paired loss differences where meaningful, control batch-wide multiple testing with Holm when comparable p-values exist. Go only if practical gate met, uncertainty supports improvement and hard constraints pass. Inadequate power = inconclusive; fail = stop/revise in a new preregistration, not relax gate. Deterministic checks use exhaustive/property-generated fixtures where feasible. Shadow recommendations read-only for at least 30 eligible decisions or 60 days, longer if power requires; no automatic execution.
+Launch month 7 is a hypothetical economics assumption, not a commitment. All phases BLOCKED until prerequisites and independent review.
