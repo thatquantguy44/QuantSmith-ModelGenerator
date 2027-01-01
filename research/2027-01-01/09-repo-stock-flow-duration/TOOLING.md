@@ -1,0 +1,4 @@
+# TOOLING — Repo outstanding-to-turnover dwell-time bounds
+A — Securities finance | European repo | 09 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; numpy, scipy, Polars; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `dwell_bounds.load(as_of, source_manifest)` returns versioned sample_id, snapshot_date, stock, flow_window, entry_turnover, side_basis, release_date, tenor; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.

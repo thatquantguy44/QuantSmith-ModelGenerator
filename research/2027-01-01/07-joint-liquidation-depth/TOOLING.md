@@ -1,0 +1,4 @@
+# TOOLING — Shared collateral liquidation depth budget
+A — Securities finance | US corporate bond repo | 07 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; cvxpy, scipy, Polars; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `joint_depth.load(as_of, source_manifest)` returns versioned scenario_id, bond_id, depth_bucket, holdings_by_netting_set, liquidation_deadline, spread, recovery; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.

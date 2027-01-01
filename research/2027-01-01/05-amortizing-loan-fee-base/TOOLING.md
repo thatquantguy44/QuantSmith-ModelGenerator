@@ -1,0 +1,4 @@
+# TOOLING — Amortizing agency MBS loan fee base
+A — Securities finance | US agency MBS securities lending | 05 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; decimal, Polars, Hypothesis; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `factor_fee.load(as_of, source_manifest)` returns versioned pool_id, original_face, factor_version, published_at, effective_date, quote_basis, fee, accrual_basis; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.

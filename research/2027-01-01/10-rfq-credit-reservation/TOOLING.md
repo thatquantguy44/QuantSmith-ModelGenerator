@@ -1,0 +1,4 @@
+# TOOLING — Concurrent SFT RFQ credit reservation races
+A — Securities finance | US repo and stock loan | 10 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; DuckDB, z3-solver, Hypothesis; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `credit_reservations.load(as_of, source_manifest)` returns versioned credit_scope, quote_id, expiry_ts, exposure_delta, reservation_status, event_version, limit_version; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.

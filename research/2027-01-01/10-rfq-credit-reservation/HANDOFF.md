@@ -1,0 +1,4 @@
+# HANDOFF — Concurrent SFT RFQ credit reservation races
+A — Securities finance | US repo and stock loan | 10 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed market quote context optional; permissioned credit policy and lifecycle records; synthetic first. Counting accepted trades and reserved quote twice; out-of-order acknowledgements; quote cancellation not final. Medium difficulty; high synthetic feasibility. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: Zero seeded limit overshoots; 20% fewer false rejections at no increased actual limit breaches; synthetic p99 <100 ms target.

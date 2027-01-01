@@ -1,0 +1,4 @@
+# HANDOFF — Securities-loan package cross-subsidy frontier
+A — Securities finance | US equities lending | 03 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed fees and reference prices; permissioned complete bundle offers, eligibility, rejected quotes. Only winning packages observed; invented independent leg fills; selection bias. High difficulty; synthetic optimization feasible. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 5% higher net package contribution at same fill rate (within 2 pp), zero capacity violations.

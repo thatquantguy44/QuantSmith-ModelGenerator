@@ -1,0 +1,4 @@
+# HANDOFF — Korea contract-asset conversion and cash realization
+B — Domestic/global quant | Korean industrial equities | 12 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed equity returns and historical issuer master; permissioned analyst labeled footnotes. Revisions; confusing billing with cash; survivorship of contractors; KRW units. Medium difficulty; public extraction prototype feasible. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower next-four-quarter cash conversion MAE; 98% evidence precision.

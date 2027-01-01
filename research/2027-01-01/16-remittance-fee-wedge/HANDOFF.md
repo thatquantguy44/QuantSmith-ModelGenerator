@@ -1,0 +1,4 @@
+# HANDOFF — Remittance fee wedge and recipient-currency cash receipts
+B — Domestic/global quant | Emerging-market FX, Mexico/Central America | 16 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed FX and corridor transaction aggregates; permissioned fee incidence and actual receipts if obtainable. Survey quote not transaction; official flows may already net costs; route selection. High difficulty; target data blocked. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower next-quarter comparable net-receipt forecast MAE; if target unavailable stop, no tradable FX claim.

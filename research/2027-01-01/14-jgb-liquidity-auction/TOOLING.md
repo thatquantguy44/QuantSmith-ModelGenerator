@@ -1,0 +1,4 @@
+# TOOLING — JGB liquidity-enhancement auction off-the-run liquidity
+B — Domestic/global quant | Japan rates | 14 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; linearmodels, statsmodels, Polars; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `jgb_liquidity.load(as_of, source_manifest)` returns versioned JGB_issue, auction_bucket, announced_size, awarded_face, result_ts, float, bid_ask; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.

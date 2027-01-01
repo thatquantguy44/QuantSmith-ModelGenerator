@@ -1,0 +1,4 @@
+# HANDOFF — Brazil earmarked credit and bank monetary pass-through
+B — Domestic/global quant | Brazil bank equities and rates | 20 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed bank fundamentals, prices and curves; permissioned analyst mapping of credit type and liabilities. Origination rate not portfolio yield; composition effects; missing exited banks. Medium-high difficulty; monitor conditional on exposure data. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower next-quarter bank NII MAE; stable out-of-bank and policy-regime holdouts.

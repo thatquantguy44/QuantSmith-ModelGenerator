@@ -1,0 +1,4 @@
+# HANDOFF — Asset retirement obligation discount-rate unwind
+B — Domestic/global quant | US energy and industrial credit | 11 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed historical bond spreads and issuer mapping; permissioned analyst adjudication, optional portfolio limits. Mergers, disposals, classification changes and missing closed issuers; accretion not cash. Medium difficulty; public disclosure prototype high feasibility. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower next-year cash settlement MAE; ≥98% audited extraction precision, ≥60% issuer coverage.

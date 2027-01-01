@@ -1,0 +1,4 @@
+# HANDOFF — US employer formation cohort and small-business credit
+B — Domestic/global quant | US macro and regional banks | 13 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed regional bank equity and credit data; permissioned analyst exposure mappings. Revised seasonal factors; cohort labels mature after holdout; overlapping high-propensity categories. Medium difficulty; high public research feasibility. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower next-four-quarter employer formation RMSE; secondary bank credit MAE improvement preregistered.

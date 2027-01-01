@@ -1,0 +1,4 @@
+# TOOLING — Open repo asymmetric notice-option pricing
+A — Securities finance | US/UK repo | 01 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; SimPy, lifelines, scipy; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `notice_hazard.load(as_of, source_manifest)` returns versioned trade_id, notice_days_by_party, quote_at, termination_notice_at, cash_due_at, replacement_rate; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.

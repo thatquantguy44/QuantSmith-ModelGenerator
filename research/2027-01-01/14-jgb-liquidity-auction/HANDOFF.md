@@ -1,0 +1,4 @@
+# HANDOFF — JGB liquidity-enhancement auction off-the-run liquidity
+B — Domestic/global quant | Japan rates | 14 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed issue-level prices, quotes, float histories; permissioned execution cost estimates optional. Endogenous targeting of illiquid bonds; missing quote days; future float. High difficulty; market-data dependent. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower five-session spread MAE; causal interpretation requires pretrend and allocation identification.

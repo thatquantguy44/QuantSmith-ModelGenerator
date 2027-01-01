@@ -1,0 +1,4 @@
+# HANDOFF — Loaned bond consent-fee entitlement reconciliation
+A — Securities finance | US corporate bond lending | 08 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed corporate-action notifications and bond terms; permissioned loan agreement, owner authorization, consent confirmations. Assuming lender receives issuer fee automatically; revoked consent; post-deadline amendments. Medium difficulty; synthetic prototype feasible. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 100% seeded unauthorized claims rejected; 25% fewer false entitlement breaks.
