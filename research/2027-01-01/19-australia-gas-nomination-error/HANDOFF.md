@@ -1,0 +1,4 @@
+# HANDOFF — Australia gas nomination-to-flow imbalance
+B — Domestic/global quant | Australian energy markets | 19 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed gas balancing prices and hub quotes; permissioned nomination version history if public archive absent. Historical overwrites, changing nominations, outage notices after decision. High difficulty; first-vintage archive blocked. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower next-day pinball loss; 5% lower modeled imbalance cost with zero capacity violations.

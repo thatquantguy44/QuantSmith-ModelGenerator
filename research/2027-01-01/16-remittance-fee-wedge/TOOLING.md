@@ -1,0 +1,4 @@
+# TOOLING — Remittance fee wedge and recipient-currency cash receipts
+B — Domestic/global quant | Emerging-market FX, Mexico/Central America | 16 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; statsmodels, scipy, Polars; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `remit_wedge.load(as_of, source_manifest)` returns versioned corridor, survey_quote_date, release_ts, cost_component, flow, fx, fee_incidence; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.

@@ -1,0 +1,4 @@
+# HANDOFF — US refinery capacity denominator and product-yield risk
+B — Domestic/global quant | US energy commodities and equities | 15 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed product futures and executable spreads; permissioned exposure/cost scenarios optional. Latest capacity denominator, future output, processing gain mishandling. Medium difficulty; public physical model feasible. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower four-week distillate output MAE; secondary crack hedge only after cost test.

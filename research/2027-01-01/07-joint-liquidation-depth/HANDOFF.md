@@ -1,0 +1,4 @@
+# HANDOFF — Shared collateral liquidation depth budget
+A — Securities finance | US corporate bond repo | 07 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed executable bond depth/quotes; permissioned synthetic or approved aggregate collateral closeout quantities. Survivorship of liquid issues; double-counting dealer quotes; unrealizable fills. High difficulty; risk scenario engine only. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower stressed closeout loss forecast MAE with zero aggregate depth violations.

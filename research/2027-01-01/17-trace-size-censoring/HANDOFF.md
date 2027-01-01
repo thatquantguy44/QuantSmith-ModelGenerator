@@ -1,0 +1,4 @@
+# HANDOFF — TRACE capped trade-size liquidity inference
+B — Domestic/global quant | US corporate bond execution | 17 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed uncapped historical TRACE and executable quotes; permissioned execution parent orders and fills. Using later uncapped volume as feature; cancellations; changed thresholds; print ≠ order depth. High difficulty; historical full-size access blocked. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower size distribution CRPS on licensed uncapped holdout; 5% lower cost in defensible replay at fill noninferiority 2 pp.

@@ -1,0 +1,4 @@
+# HANDOFF — Collateral FX payment-versus-payment principal window
+A — Securities finance | Global cross-currency SFT | 02 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed FX execution and settlement fee schedules; permissioned payment finality records and legal route eligibility. Using instruction time as finality; assuming all pairs PvP eligible; matched sample selection. Read-only risk monitor; high difficulty; contract approval required. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 15% lower exposure dollar-hours at ≤2% execution-cost increase; zero unauthorized routes.

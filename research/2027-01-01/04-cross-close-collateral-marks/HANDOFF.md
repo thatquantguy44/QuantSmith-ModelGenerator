@@ -1,0 +1,4 @@
+# HANDOFF — Asynchronous collateral close-to-close margin basis
+A — Securities finance | US/Asia cross-border repo | 04 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed timestamped prices, FX and proxies; permissioned official marks and alert adjudication. Future market close leakage; stale FX; proxy hedge error during holidays. Medium-high difficulty; diagnostic only. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower synchronized mark MAE and 20% fewer false diagnostic alerts; no official margin suppression.

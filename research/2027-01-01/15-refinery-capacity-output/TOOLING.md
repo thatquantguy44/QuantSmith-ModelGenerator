@@ -1,0 +1,4 @@
+# TOOLING — US refinery capacity denominator and product-yield risk
+B — Domestic/global quant | US energy commodities and equities | 15 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; statsmodels, Polars, numpy; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `refinery_yield.load(as_of, source_manifest)` returns versioned PADD, capacity_vintage, utilization, input_bpd, product_output, publication_ts; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.

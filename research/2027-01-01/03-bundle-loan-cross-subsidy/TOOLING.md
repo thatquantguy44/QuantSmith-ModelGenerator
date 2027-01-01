@@ -1,0 +1,4 @@
+# TOOLING — Securities-loan package cross-subsidy frontier
+A — Securities finance | US equities lending | 03 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; HiGHS, scipy, Polars; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `bundle_solver.load(as_of, source_manifest)` returns versioned package_id, leg_security, quantity, fee, quote_at, indivisible_flag, eligible_inventory, acceptance; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.

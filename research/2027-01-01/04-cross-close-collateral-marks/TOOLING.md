@@ -1,0 +1,4 @@
+# TOOLING — Asynchronous collateral close-to-close margin basis
+A — Securities finance | US/Asia cross-border repo | 04 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; statsmodels, Polars, numpy; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `async_marks.load(as_of, source_manifest)` returns versioned instrument_id, close_ts, price, FX_ts, proxy_ticks, official_mark_at, collateral_qty; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.

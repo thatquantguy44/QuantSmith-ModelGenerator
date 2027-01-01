@@ -1,0 +1,4 @@
+# HANDOFF — Open repo asymmetric notice-option pricing
+A — Securities finance | US/UK repo | 01 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed tenor quotes; permissioned notices, cash obligations and contract terms. Informative termination; counterfactual quote selection; do not infer absent notice as perpetual maturity. Funding desk advisory; high difficulty; live data blocked. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 5% lower realized or defensibly replayed all-in funding cost; no extra missed cash needs.

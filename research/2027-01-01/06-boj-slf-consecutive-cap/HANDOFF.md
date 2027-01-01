@@ -1,0 +1,4 @@
+# HANDOFF — BOJ SLF consecutive-use ceiling and scarcity
+A — Securities finance | Japan government bond repo | 06 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed JGB specific repo and GC rates; permissioned facility-eligibility histories if ever accessible. Treating public issue run as individual participant run; policy endogeneity; exempt rolls. Medium-high difficulty; public structural monitor feasible. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 10% lower five-session pinball loss; stable across issue holdouts; no causal claim absent identification.

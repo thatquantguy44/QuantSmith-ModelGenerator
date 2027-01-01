@@ -1,0 +1,4 @@
+# HANDOFF — Repo outstanding-to-turnover dwell-time bounds
+A — Securities finance | European repo | 09 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed matched trade and outstanding series; permissioned matched turnover and daily stock snapshots. Double-counted repos, unmatched sample, estimated turnover, renewal counted as new entry. Medium difficulty; public methodology prototype, point estimate blocked. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 90% synthetic interval coverage and 10% better interval score than naive ratio; no marketwide point estimate when scopes differ.

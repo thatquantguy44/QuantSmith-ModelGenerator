@@ -1,0 +1,4 @@
+# HANDOFF — Amortizing agency MBS loan fee base
+A — Securities finance | US agency MBS securities lending | 05 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Delivered design documents, not code. Next owner: domain researcher and independent model validator. Reproduce by freezing source URL, rights, hash, decision cutoff, seed, split and package lock in manifest. Specific missing inputs: licensed current-par prices and bond master; permissioned loan fee terms and actual billing adjustments. Latest factor backfill; price already factor adjusted; missing zero-balance pools. Medium difficulty; high synthetic prototype feasibility. No backtest, dependency lock, empirical ROI or deployment. BLOCKED until rights and data coverage established; synthetic fixture work can begin locally. Acceptance: 100% seeded convention errors caught and ≥25% lower adjudicated absolute fee error; cent-level reconciliation.

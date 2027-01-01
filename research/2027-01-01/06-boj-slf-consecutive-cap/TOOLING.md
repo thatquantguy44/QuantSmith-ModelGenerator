@@ -1,0 +1,4 @@
+# TOOLING — BOJ SLF consecutive-use ceiling and scarcity
+A — Securities finance | Japan government bond repo | 06 | DESIGN ONLY — implementation/empirical validation BLOCKED.
+
+Proposed Python 3.11 environment; statsmodels, Polars, scipy; use shared Arrow/Parquet temporal adapter, deterministic seed, pytest fixtures and evidence JSON. Candidate adapter `slf_cap.load(as_of, source_manifest)` returns versioned issue_id, public_operation_date, accepted_qty, rule_version, publication_ts, specific_repo_rate; `fit(train, config)`, `evaluate(test, baseline, costs)` return typed diagnostics. Require hashes, UTC timestamps and fail-closed schema. Dependency pin plan: resolve exact versions in isolated test environment, run compatibility/security checks, generate hashed lock (e.g., uv lock), commit lock only after testing; none resolved or installed. No live endpoints or credential paths.
